@@ -345,7 +345,7 @@ const no = () => pad(++sec);
     <div class="mt-6 grid gap-6 lg:grid-cols-2">
       {
         toolCards.map((c) => (
-          <div class="flex flex-col border border-ink bg-surface">
+          <div class="flex min-w-0 flex-col border border-ink bg-surface">
             <a href={href(lang, c.path)} class="group block border-b border-ink p-5 transition-colors hover:bg-mark/60 sm:p-6">
               <span class="label">{c.label}</span>
               <span class="display mt-2 block text-2xl sm:text-3xl">

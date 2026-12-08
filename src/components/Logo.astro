@@ -1,5 +1,6 @@
 ---
-// Brand mark: square brackets around a highlighter block, a blank waiting to be filled.
+// Brand mark: the FillPrompt app icon (shared look with the other MYISLEBOX sites) and the name,
+// with "Prompt" on the site's yellow marker.
 interface Props {
   size?: number;
 }
@@ -7,16 +8,18 @@ const { size = 26 } = Astro.props;
 ---
 
 <span class="inline-flex items-center gap-2">
-  <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true">
-    <rect x="12.5" y="11" width="7" height="10" fill="#ffd83d"></rect>
-    <path
-      d="M12 6.5H7.5v19H12M20 6.5h4.5v19H20"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="3"
-      stroke-linecap="square"></path>
-  </svg>
+  <img src="/brand-icon.webp" width={size} height={size} alt="" class="shrink-0 rounded-[22%]" decoding="async" />
   <span class="font-display text-[19px] font-extrabold leading-none tracking-[-0.03em]">
-    fillprompt<span class="font-mono text-[12px] font-medium tracking-normal opacity-60">.com</span>
+    fill<span class="logo-mark">prompt</span><span class="font-mono text-[12px] font-medium tracking-normal opacity-60">.com</span>
   </span>
 </span>
+
+<style>
+  .logo-mark {
+    margin-left: 1px;
+    padding: 0 0.12em;
+    border-radius: 3px;
+    background: #ffd34d;
+    color: #17161a;
+  }
+</style>

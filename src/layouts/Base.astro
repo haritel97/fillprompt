@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
 import SideNav from '../components/SideNav.astro';
+import IsleboxBar from '../components/IsleboxBar.astro';
 import { ui, href, barePath, type Lang } from '../i18n';
 import { SITE, url } from '../lib/seo';
 
@@ -21,6 +22,16 @@ const image = Astro.props.image ?? new URL('/og.png', Astro.site).href;
 const t = ui[lang];
 const REPO_SLUG = 'haritel97/fillprompt';
 const REPO = `https://github.com/${REPO_SLUG}`;
+// The sister sites in the MYISLEBOX network, listed in the footer.
+const SISTERS: [string, string][] = [
+  ['MyPDF', 'https://mypdf.my'],
+  ['MyImage', 'https://myimage.my'],
+  ['MyStudio', 'https://mystudio.my'],
+  ['MyKit', 'https://mykit.my'],
+  ['MyWords', 'https://mykit.my/word'],
+  ['MySheets', 'https://mykit.my/excel'],
+  ['MySlide', 'https://mykit.my/powerpoint'],
+];
 // Long titles drop the site suffix so the page's own words fit in a search result.
 const fullTitle = title.includes('fillprompt') || title.length > 48 ? title : `${title} · fillprompt.com`;
 // No trailing slash: the host redirects /images/ to /images, and the canonical must name the final URL.
@@ -139,6 +150,7 @@ const ld = graphs.map((g) => JSON.stringify(g).replace(/</g, '\\u003c'));
   </head>
   <body class="flex min-h-screen flex-col" data-repo={REPO_SLUG}>
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:bg-mark focus:px-3 focus:py-2 focus:text-sm focus:font-bold">{t.skip}</a>
+    <IsleboxBar />
     <header class="sticky top-0 z-20 border-b border-ink bg-paper">
       <div class="wrap flex h-14 items-center gap-4 sm:gap-6">
         <button
@@ -152,7 +164,9 @@ const ld = graphs.map((g) => JSON.stringify(g).replace(/</g, '\\u003c'));
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
         </button>
         <a href={href(lang, '/')} aria-label={`fillprompt.com, ${t.home}`}><Logo /></a>
-        <form action={href(lang, '/search')} class="ml-auto hidden items-center sm:flex" role="search">
+        {/* The home page has its own big search in the hero, so the header one is left out there. */}
+        {bare === '/' && <span class="ml-auto hidden sm:block" aria-hidden="true" />}
+        <form action={href(lang, '/search')} class:list={['ml-auto hidden items-center', bare !== '/' && 'sm:flex']} role="search">
           <input
             type="search"
             name="q"
@@ -236,7 +250,7 @@ const ld = graphs.map((g) => JSON.stringify(g).replace(/</g, '\\u003c'));
     </main>
 
     <footer class="mt-24 bg-ink text-paper">
-      <div class="wrap grid gap-10 py-12 md:grid-cols-[1.4fr_1fr_1fr]">
+      <div class="wrap grid gap-10 py-12 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
         <div>
           <Logo size={30} />
           <p class="mt-4 max-w-sm text-sm leading-relaxed text-paper/70">{t.footer.blurb}</p>
@@ -263,6 +277,13 @@ const ld = graphs.map((g) => JSON.stringify(g).replace(/</g, '\\u003c'));
             <li><a class="hover:text-mark" href={href(lang, '/privacy')}>{t.footer.privacy}</a></li>
             <li><a class="hover:text-mark" href={href(lang, '/donate')}><span class="text-hot" aria-hidden="true">♥</span> {t.footer.donate}</a></li>
             <li class="gh-only" hidden><a class="hover:text-mark" href={REPO} target="_blank" rel="noopener">{t.github.source}</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-mono text-[11px] uppercase tracking-[0.14em] text-paper/50">{t.footer.network}</p>
+          <ul class="mt-3 space-y-2 text-sm">
+            {SISTERS.map(([name, link]) => <li><a class="hover:text-mark" href={link}>{name}</a></li>)}
+            <li><a class="hover:text-mark" href="https://myislebox.com/">{t.footer.allSites}</a></li>
           </ul>
         </div>
       </div>
@@ -332,6 +353,8 @@ const ld = graphs.map((g) => JSON.stringify(g).replace(/</g, '\\u003c'));
         const collapse = document.getElementById('side-collapse');
         const syncSide = () => {
           const mini = root.dataset.side === 'mini';
+          // Icons only: the folded Claude Code group has no heading to open it by, so open it.
+          if (mini) document.querySelectorAll('.site-aside .side-fold').forEach((d) => (d.open = true));
           const label = mini ? collapse.dataset.expand : collapse.dataset.collapse;
           collapse.setAttribute('aria-label', label);
           collapse.title = label;

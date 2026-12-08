@@ -110,6 +110,8 @@ const en = {
     privacy: 'Privacy',
     donate: 'Support this site',
     strip: 'Free · no account · open source',
+    network: 'More free tools',
+    allSites: 'All sites on MYISLEBOX',
   },
 
   homeTitle: 'fillprompt.com · Ready-made AI prompts, free',

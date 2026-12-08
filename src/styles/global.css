@@ -239,6 +239,35 @@ mark {
   border-left: 1px solid var(--color-line);
 }
 @media (max-width: 639px) {
+  /* phones: four stats in one tight row instead of two tall rows */
+  #stats {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  #stats .stat {
+    padding: 0.75rem 0 0.75rem 0.5rem;
+    border-top: 0;
+  }
+  #stats .stat:first-child {
+    padding-left: 0;
+  }
+  #stats .stat + .stat {
+    border-left: 1px solid var(--color-line);
+  }
+  #stats .stat dd {
+    font-size: 1.25rem;
+  }
+  #stats .stat dt {
+    font-size: 10px;
+    letter-spacing: 0.06em;
+  }
+  #stats #copied-stat {
+    grid-column: 1 / -1;
+    padding-left: 0;
+    border-left: 0;
+    border-top: 1px solid var(--color-line);
+  }
+}
+@media (max-width: 639px) {
   .stat:nth-child(odd) {
     border-left: 0;
   }
@@ -325,6 +354,32 @@ mark {
 }
 [data-side='mini'] .site-aside .side-link {
   justify-content: center;
+}
+/* The folding Claude Code group: its heading is the button. */
+.side-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  list-style: none;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+  border: 1px solid transparent;
+}
+.side-summary::-webkit-details-marker {
+  display: none;
+}
+.side-summary:hover {
+  color: var(--color-ink);
+  border-color: var(--color-line);
+}
+.side-fold[open] > .side-summary svg {
+  transform: rotate(180deg);
+}
+/* Icons-only sidebar has no headings, so the folded group is always shown there. */
+[data-side='mini'] .site-aside .side-fold::details-content {
+  content-visibility: visible;
+  display: block;
 }
 [data-side='mini'] .site-aside .side-collapse svg {
   transform: rotate(180deg);
