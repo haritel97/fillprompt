@@ -677,6 +677,7 @@ const en = {
     body: 'This page does not exist or has been removed.',
     home: 'Back to home',
     search: 'Search prompts',
+    sections: 'Or jump straight to a section:',
   },
 
   aboutPage: (c: { prompts: number; sources: number; tools: number }) => ({

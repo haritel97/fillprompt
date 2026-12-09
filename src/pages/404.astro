@@ -2,6 +2,18 @@
 // The 404 page.
 import Base from '../layouts/Base.astro';
 import { ui, href, LANGS } from '../i18n';
+import { images, texts, videos, skills, communitySkills } from '../lib/data';
+import { templates } from '../lib/templates';
+import { mcpServers } from '../lib/tools';
+
+const sections = [
+  { path: '/images', label: (t: (typeof ui)['en']) => t.side.images, count: images.length },
+  { path: '/videos', label: (t: (typeof ui)['en']) => t.side.videos, count: videos.length },
+  { path: '/text', label: (t: (typeof ui)['en']) => t.side.text, count: texts.length },
+  { path: '/mcp-servers', label: (t: (typeof ui)['en']) => t.side.mcpServers, count: mcpServers.length },
+  { path: '/skills', label: (t: (typeof ui)['en']) => t.side.skills, count: skills.length + communitySkills.length },
+  { path: '/templates', label: (t: (typeof ui)['en']) => t.side.templates, count: templates.length },
+];
 ---
 
 <Base lang="en" title={ui.en.notFound.title} noindex>
@@ -17,6 +29,14 @@ import { ui, href, LANGS } from '../i18n';
           <div class="mt-8 flex flex-wrap gap-3">
             <a href={href(l, '/')} class="btn">{ui[l].notFound.home}</a>
             <a href={href(l, '/search')} class="btn-line">{ui[l].notFound.search}</a>
+          </div>
+          <p class="mt-10 text-sm text-muted">{ui[l].notFound.sections}</p>
+          <div class="mt-3 flex flex-wrap gap-2">
+            {sections.map((s) => (
+              <a href={href(l, s.path)} class="chip">
+                {s.label(ui[l])} <span class="n">{s.count}</span>
+              </a>
+            ))}
           </div>
         </div>
       ))
