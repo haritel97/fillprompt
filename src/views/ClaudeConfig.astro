@@ -56,12 +56,12 @@ const tagsOf = (e: ConfigEntry) =>
     </div>
 
     <div class="mt-6 flex flex-wrap gap-2">
-      <a href={href(lang, base)} class:list={['chip', !cat && 'chip-on']}>
+      <a href={href(lang, base)} aria-current={!cat ? 'page' : undefined} class:list={['chip', !cat && 'chip-on']}>
         {t.all} <span class="n">{fmt(entries.length)}</span>
       </a>
       {
         categories.map((c) => (
-          <a href={href(lang, `${base}/category/${c.slug}`)} class:list={['chip', cat === c.slug && 'chip-on']}>
+          <a href={href(lang, `${base}/category/${c.slug}`)} aria-current={cat === c.slug ? 'page' : undefined} class:list={['chip', cat === c.slug && 'chip-on']}>
             {c.label} <span class="n">{fmt(c.count)}</span>
           </a>
         ))

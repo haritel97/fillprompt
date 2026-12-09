@@ -9,12 +9,12 @@ const { lang, active } = Astro.props;
 ---
 
 <div class="flex flex-wrap gap-2">
-  <a href={href(lang, '/images')} class:list={['chip', !active && 'chip-on']}>
+  <a href={href(lang, '/images')} aria-current={!active ? 'page' : undefined} class:list={['chip', !active && 'chip-on']}>
     {ui[lang].all} <span class="n">{fmt(images.length)}</span>
   </a>
   {
     catSlugs.map((slug) => (
-      <a href={href(lang, `/category/${slug}`)} class:list={['chip', active === slug && 'chip-on']}>
+      <a href={href(lang, `/category/${slug}`)} aria-current={active === slug ? 'page' : undefined} class:list={['chip', active === slug && 'chip-on']}>
         {categoryLabels[lang][slug]} <span class="n">{fmt(catCounts[slug])}</span>
       </a>
     ))

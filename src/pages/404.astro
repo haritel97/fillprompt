@@ -2,7 +2,7 @@
 // The 404 page.
 import Base from '../layouts/Base.astro';
 import { ui, href, LANGS } from '../i18n';
-import { images, texts, videos, skills, communitySkills } from '../lib/data';
+import { images, texts, videos, skills, communitySkills, fmt } from '../lib/data';
 import { templates } from '../lib/templates';
 import { mcpServers } from '../lib/tools';
 
@@ -34,7 +34,7 @@ const sections = [
           <div class="mt-3 flex flex-wrap gap-2">
             {sections.map((s) => (
               <a href={href(l, s.path)} class="chip">
-                {s.label(ui[l])} <span class="n">{s.count}</span>
+                {s.label(ui[l])} <span class="n">{fmt(s.count)}</span>
               </a>
             ))}
           </div>
