@@ -4,13 +4,19 @@ Notable changes to [fillprompt.com](https://fillprompt.com) and this repository.
 
 ## Unreleased
 
-- Claude Code agents (`/agents`, 422 subagents) and commands (`/commands`, 343 slash commands) from claude-code-templates, with install commands.
-- Tabs across the tool catalogs, a Claude Code group in the sidebar, and links from MCP servers and plugins to their company's page.
-- About page (`/about`): what fillprompt is, where its content comes from, who runs it and how to help.
-- Privacy page (`/privacy`): what the site stores, measures and loads from other sites.
-- This changelog.
-- Companies (`/companies`): one page each for Google, NVIDIA, Anthropic, OpenAI, AWS and 10 more, with their MCP servers, Claude Code plugins, agent skills and prompts for their models.
-- Google and NVIDIA sources: six official Google Cloud MCP servers, NVIDIA's Claude Code plugin marketplace (BioNeMo, DOCA, FLARE, TAO) and skill repositories from Google Gemini and NVIDIA.
+## 1.2.0 (9 December 2026)
+
+Pages by company, Claude Code agents and commands, and the first outside contributions since 1.1.0. [Release notes](https://github.com/haritel97/fillprompt/releases/tag/v1.2.0).
+
+- **Companies:** `/companies` with a page each for Google, NVIDIA, Anthropic, OpenAI, AWS and 10 more: their MCP servers, Claude Code plugins, agent skills and prompts for their models.
+- **Google and NVIDIA sources:** six official Google Cloud MCP servers, NVIDIA's Claude Code plugin marketplace (BioNeMo, DOCA, FLARE, TAO) and skill repositories from Google Gemini and NVIDIA.
+- **Catalogs:** 422 Claude Code agents (`/agents`) and 343 slash commands (`/commands`) with install commands; 1,050 MCP servers, 320 plugins and 236 skills.
+- **Navigation and look:** tabs across the tool catalogs, a Claude Code group in the sidebar, links from MCP servers and plugins to their company, a tidier header, sidebar and footer, and the light theme by default.
+- **Accessibility:** the selected filter chip is announced to screen readers on every list page.
+- **Pages:** About, Privacy and this changelog; the 404 page links to the main sections.
+- **Project:** three CodeQL alerts fixed; tests for model logos.
+
+Thanks to @CYQ111999 for their first contributions.
 
 ## 1.1.0 (7 December 2026)
 
