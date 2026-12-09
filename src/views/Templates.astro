@@ -54,12 +54,12 @@ const stars = (n: number) => (n >= 1000 ? `${(n / 1000).toFixed(n >= 10000 ? 0 :
       <div>
         <p class="label">{m.byFramework}</p>
         <div class="mt-2 flex flex-wrap gap-2">
-          <a href={href(lang, '/templates')} class:list={['chip', !label && 'chip-on']}>
+          <a href={href(lang, '/templates')} aria-current={!label ? 'page' : undefined} class:list={['chip', !label && 'chip-on']}>
             {t.all} <span class="n">{fmt(templates.length)}</span>
           </a>
           {
             frameworks.map((k) => (
-              <a href={href(lang, `/templates/framework/${k}`)} class:list={['chip', fw === k && 'chip-on']}>
+              <a href={href(lang, `/templates/framework/${k}`)} aria-current={fw === k ? 'page' : undefined} class:list={['chip', fw === k && 'chip-on']}>
                 {FRAMEWORK_LABELS[k]} <span class="n">{fmt(frameworkCounts[k])}</span>
               </a>
             ))
@@ -71,7 +71,7 @@ const stars = (n: number) => (n >= 1000 ? `${(n / 1000).toFixed(n >= 10000 ? 0 :
         <div class="mt-2 flex flex-wrap gap-2">
           {
             uses.map((k) => (
-              <a href={href(lang, `/templates/use/${k}`)} class:list={['chip', use === k && 'chip-on']}>
+              <a href={href(lang, `/templates/use/${k}`)} aria-current={use === k ? 'page' : undefined} class:list={['chip', use === k && 'chip-on']}>
                 {USE_LABELS[k]} <span class="n">{fmt(useCounts[k])}</span>
               </a>
             ))

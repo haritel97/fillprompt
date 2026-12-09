@@ -46,12 +46,12 @@ const crumbs: [string, string][] = cat ? [[m.title, '/mcp-servers'], [label, `/m
     </p>
 
     <div class="mt-6 flex flex-wrap gap-2">
-      <a href={href(lang, '/mcp-servers')} class:list={['chip', !cat && 'chip-on']}>
+      <a href={href(lang, '/mcp-servers')} aria-current={!cat ? 'page' : undefined} class:list={['chip', !cat && 'chip-on']}>
         {t.all} <span class="n">{fmt(mcpServers.length)}</span>
       </a>
       {
         top.map((c) => (
-          <a href={href(lang, `/mcp-servers/category/${c.slug}`)} class:list={['chip', cat === c.slug && 'chip-on']}>
+          <a href={href(lang, `/mcp-servers/category/${c.slug}`)} aria-current={cat === c.slug ? 'page' : undefined} class:list={['chip', cat === c.slug && 'chip-on']}>
             {c.label} <span class="n">{fmt(c.count)}</span>
           </a>
         ))
@@ -66,7 +66,7 @@ const crumbs: [string, string][] = cat ? [[m.title, '/mcp-servers'], [label, `/m
       <div class="mt-2 flex flex-wrap gap-2">
         {
           rest.map((c) => (
-            <a href={href(lang, `/mcp-servers/category/${c.slug}`)} class:list={['chip', cat === c.slug && 'chip-on']}>
+            <a href={href(lang, `/mcp-servers/category/${c.slug}`)} aria-current={cat === c.slug ? 'page' : undefined} class:list={['chip', cat === c.slug && 'chip-on']}>
               {c.label} <span class="n">{fmt(c.count)}</span>
             </a>
           ))

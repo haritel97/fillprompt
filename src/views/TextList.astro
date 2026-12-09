@@ -61,12 +61,12 @@ const crumbs: [string, string][] = current
       <div>
         <p class="label">{tt.byModel}</p>
         <div class="mt-2 flex flex-wrap gap-2">
-          <a href={href(lang, '/text')} class:list={['chip', !label && 'chip-on']}>
+          <a href={href(lang, '/text')} aria-current={!label ? 'page' : undefined} class:list={['chip', !label && 'chip-on']}>
             {t.all} <span class="n">{fmt(texts.length)}</span>
           </a>
           {
             textModels.map((m) => (
-              <a href={href(lang, `/text-model/${m.slug}`)} class:list={['chip', m.slug === model && 'chip-on']}>
+              <a href={href(lang, `/text-model/${m.slug}`)} aria-current={m.slug === model ? 'page' : undefined} class:list={['chip', m.slug === model && 'chip-on']}>
                 <ModelLogo model={m.label} />{m.label} <span class="n">{fmt(m.count)}</span>
               </a>
             ))
@@ -78,7 +78,7 @@ const crumbs: [string, string][] = current
         <div class="mt-2 flex flex-wrap gap-2">
           {
             TEXT_FILTERS.filter((f) => textFilterCounts[f]).map((f) => (
-              <a href={href(lang, `/text-type/${f}`)} class:list={['chip', f === type && 'chip-on']}>
+              <a href={href(lang, `/text-type/${f}`)} aria-current={f === type ? 'page' : undefined} class:list={['chip', f === type && 'chip-on']}>
                 {typeLabel(f)} <span class="n">{fmt(textFilterCounts[f])}</span>
               </a>
             ))
@@ -90,7 +90,7 @@ const crumbs: [string, string][] = current
         <div class="mt-2 flex flex-wrap gap-2">
           {
             textTopics.map((x) => (
-              <a href={href(lang, `/text-topic/${x.slug}`)} class:list={['chip', x.slug === topic && 'chip-on']}>
+              <a href={href(lang, `/text-topic/${x.slug}`)} aria-current={x.slug === topic ? 'page' : undefined} class:list={['chip', x.slug === topic && 'chip-on']}>
                 {x.label} <span class="n">{fmt(x.count)}</span>
               </a>
             ))

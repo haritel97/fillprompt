@@ -61,12 +61,12 @@ const crumbs: [string, string][] = current
 
     <p class="label mt-6">{tv.byModel}</p>
     <div class="mt-2 flex flex-wrap gap-2">
-      <a href={href(lang, '/videos')} class:list={['chip', !current && 'chip-on']}>
+      <a href={href(lang, '/videos')} aria-current={!current ? 'page' : undefined} class:list={['chip', !current && 'chip-on']}>
         {t.all} <span class="n">{fmt(videos.length)}</span>
       </a>
       {
         videoModels.map((m) => (
-          <a href={href(lang, `/video-model/${m.slug}`)} class:list={['chip', m.slug === model && 'chip-on']}>
+          <a href={href(lang, `/video-model/${m.slug}`)} aria-current={m.slug === model ? 'page' : undefined} class:list={['chip', m.slug === model && 'chip-on']}>
             <ModelLogo model={m.label} />{m.label} <span class="n">{fmt(m.count)}</span>
           </a>
         ))

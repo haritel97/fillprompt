@@ -74,11 +74,11 @@ const description = current
         <>
           <p class="label mt-6">{ti.byModel}</p>
           <div class="mt-2 flex flex-wrap gap-2">
-            <a href={href(lang, '/images')} class:list={['chip', !current && 'chip-on']}>
+            <a href={href(lang, '/images')} aria-current={!current ? 'page' : undefined} class:list={['chip', !current && 'chip-on']}>
               {t.all} <span class="n">{fmt(images.length)}</span>
             </a>
             {imageModels.map((m) => (
-              <a href={href(lang, `/image-model/${m.slug}`)} class:list={['chip', m.slug === model && 'chip-on']}>
+              <a href={href(lang, `/image-model/${m.slug}`)} aria-current={m.slug === model ? 'page' : undefined} class:list={['chip', m.slug === model && 'chip-on']}>
                 <ModelLogo model={m.label} />{m.label} <span class="n">{fmt(m.count)}</span>
               </a>
             ))}

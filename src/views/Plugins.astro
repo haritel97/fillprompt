@@ -46,12 +46,12 @@ const crumbs: [string, string][] = cat ? [[m.title, '/plugins'], [label, `/plugi
     </div>
 
     <div class="mt-6 flex flex-wrap gap-2">
-      <a href={href(lang, '/plugins')} class:list={['chip', !cat && 'chip-on']}>
+      <a href={href(lang, '/plugins')} aria-current={!cat ? 'page' : undefined} class:list={['chip', !cat && 'chip-on']}>
         {t.all} <span class="n">{fmt(plugins.length)}</span>
       </a>
       {
         pluginCategories.map((c) => (
-          <a href={href(lang, `/plugins/category/${c.slug}`)} class:list={['chip', cat === c.slug && 'chip-on']}>
+          <a href={href(lang, `/plugins/category/${c.slug}`)} aria-current={cat === c.slug ? 'page' : undefined} class:list={['chip', cat === c.slug && 'chip-on']}>
             {c.label} <span class="n">{fmt(c.count)}</span>
           </a>
         ))
