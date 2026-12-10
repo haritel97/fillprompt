@@ -1,7 +1,7 @@
 // Pages for the companies behind AI models and tools (/companies): their MCP servers, Claude Code
 // plugins and agent skills, and the prompts for their models, gathered from the other catalogs.
 // Which company owns what is set in company-rules.mjs.
-import { COMPANIES, MIN_ITEMS, MIN_PROMPTS, ownerOf } from './company-rules.mjs';
+import { COMPANIES, MIN_ITEMS, MIN_PROMPTS, ownerOf, ownsPlugin } from './company-rules.mjs';
 import { communitySkills, imageModels, videoModels, textModels, skills, type CommunitySkill } from './data';
 import { mcpServers, plugins, type McpServer, type Plugin } from './tools';
 
@@ -44,7 +44,7 @@ const build = (c: (typeof COMPANIES)[number]): Company => {
     site: c.site,
     logo: c.logo,
     mcp: mcpServers.filter((s) => owns(s.url)).sort(byStars),
-    plugins: c.by ? plugins.filter((p) => c.by!.test(p.by)).sort(byStars) : [],
+    plugins: plugins.filter((p) => ownsPlugin(c, p)).sort(byStars),
     skills: communitySkills.filter((s) => c.owners.includes(s.by.toLowerCase())).sort(byStars),
     officialSkills: c.skills ? skills.length : 0,
     models,

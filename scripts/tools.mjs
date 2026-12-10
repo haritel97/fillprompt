@@ -2,7 +2,7 @@
 // Every entry links to its own repository; nothing is copied, and each keeps its license.
 // - MCP servers: punkpeye/awesome-mcp-servers (MIT), with its categories, enriched with GitHub stars and license.
 // - Plugins: anthropics/claude-plugins-official (Apache-2.0), the official Claude Code plugin marketplace,
-//   and company marketplaces listed in MARKETS (NVIDIA/skills, Apache-2.0).
+//   and the other marketplaces listed in MARKETS, each open source (MIT, Apache-2.0 or CC-BY-SA-4.0).
 // - A few official MCP servers that awesome-mcp-servers does not list yet (EXTRA_MCP).
 // Needs a GitHub token: GITHUB_TOKEN, else the one `gh auth token` prints.
 // Usage: node scripts/tools.mjs
@@ -190,7 +190,15 @@ async function mcpServers() {
 
 // ---------- Claude Code plugins ----------
 // Marketplaces to list, the official one first. A plugin from another marketplace needs that marketplace added first.
-const MARKETS = ['anthropics/claude-plugins-official', 'NVIDIA/skills'];
+const MARKETS = [
+  'anthropics/claude-plugins-official',
+  'NVIDIA/skills', // Apache-2.0
+  'wshobson/agents', // MIT
+  'alirezarezvani/claude-skills', // MIT
+  'trailofbits/skills', // CC-BY-SA-4.0
+  'karanb192/claude-code-hooks', // MIT
+  'obra/superpowers-marketplace', // MIT
+];
 
 async function marketplace(repo) {
   const mkt = await (await fetch(`${RAW}/${repo}/main/.claude-plugin/marketplace.json`)).json();
@@ -219,7 +227,9 @@ async function plugins() {
   const lists = [];
   for (const repo of MARKETS) lists.push(await marketplace(repo));
   const MARKET = lists[0][0].marketplace;
-  const list = lists.flat();
+  // A plugin listed by more than one marketplace keeps the entry from the first one (the official one first).
+  const seen = new Set();
+  const list = lists.flat().filter((p) => !p.url || !seen.has(p.url.toLowerCase().replace(/\/tree\/[^/]+/, '')) && seen.add(p.url.toLowerCase().replace(/\/tree\/[^/]+/, '')));
   const details = await repos([...new Set(list.map((p) => p.repo).filter(Boolean))]);
   const out = list
     .filter((p) => p.desc && p.url)

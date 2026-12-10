@@ -4,6 +4,11 @@ Notable changes to [fillprompt.com](https://fillprompt.com) and this repository.
 
 ## Unreleased
 
+- **Plugins:** 606 Claude Code plugins (from 320) from seven marketplaces: the official one, NVIDIA, wshobson/agents, alirezarezvani/claude-skills, Trail of Bits, karanb192/claude-code-hooks and obra/superpowers-marketplace.
+- **Companies:** a Trail of Bits page with its security plugins and skills.
+- **Skills:** Trail of Bits skills and Every's Compound Engineering plugin in the community skills.
+- **MCP:** `search_prompts` and `random_prompt` filter text prompts by topic (#87, thanks @jay23606); five text prompts moved to the right topic (#88).
+
 ## 1.2.0 (9 December 2026)
 
 Pages by company, Claude Code agents and commands, and the first outside contributions since 1.1.0. [Release notes](https://github.com/haritel97/fillprompt/releases/tag/v1.2.0).
