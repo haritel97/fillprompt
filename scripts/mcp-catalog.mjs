@@ -5,6 +5,7 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { gzipSync } from 'node:zlib';
 import path from 'node:path';
+import { topicOf } from '../src/lib/text-topics.mjs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -84,6 +85,7 @@ function buildFilters(kinds, categories) {
       categories: of('text', (x) => x.tags),
       models: of('text', (x) => [x.model]),
       sources: of('text', (x) => [x.source]),
+      topics: of('text', (x) => [x.topic]),
     },
   };
 }
@@ -101,6 +103,7 @@ function buildKind(kind, rows, map) {
       title: x.title,
       model: x.model,
       tags: x.tags,
+      ...(x.topic ? { topic: x.topic } : {}),
       source: x.source,
       likes: x.likes || 0,
       preview: clip(x.desc || x.prompt, kind === 'text' ? 140 : 180),
@@ -173,6 +176,7 @@ export async function buildMcpCatalog() {
       prompt: t.prompt,
       model: t.model,
       tags: [t.type, ...(t.forDevs ? ['developer'] : [])],
+      topic: topicOf({ title: t.title, desc: t.desc, prompt: t.prompt, type: t.type, forDevs: t.forDevs, source: t.source }),
       likes: 0,
       media: [],
       author: t.author,

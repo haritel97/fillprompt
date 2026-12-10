@@ -99,23 +99,25 @@ async function hydrate(kind, slug) {
 
 const norm = (s) => words(s || '').join(' ');
 
-/** The type, model, category and source filters search() and random() share: a test for one item. */
-function filter({ type, model, category, source }) {
+/** The type, model, category, topic and source filters search() and random() share: a test for one item. */
+function filter({ type, model, category, topic, source }) {
   const m = norm(model);
   const c = norm(category);
+  const t = norm(topic);
   const src = norm(source);
   return (x) =>
     (!type || x.kind === type) &&
     (!m || norm(x.model).includes(m)) &&
-    (!c || x.tags.some((t) => norm(t) === c)) &&
+    (!c || x.tags.some((tag) => norm(tag) === c)) &&
+    (!t || norm(x.topic) === t) &&
     (!src || norm(x.source) === src);
 }
 
 /** Ranked search: title hits weigh most, then category/model, summary and prompt text. */
-export async function search({ query = '', type, model, category, source, limit = 8 }) {
+export async function search({ query = '', type, model, category, topic, source, limit = 8 }) {
   const items = await rowsFor(type);
   const terms = [...new Set(words(query))];
-  const keep = filter({ type, model, category, source });
+  const keep = filter({ type, model, category, topic, source });
   const sourceName = (key) => {
     const name = meta().sources?.[key]?.name;
     return name ? ' ' + words(name).join(' ') + ' ' : '';
@@ -148,8 +150,8 @@ export async function search({ query = '', type, model, category, source, limit 
 }
 
 /** One prompt picked at random from those that pass the same filters as search(); undefined if none do. */
-export async function random({ type, model, category, source } = {}, pick = Math.random) {
-  const matches = (await rowsFor(type)).filter(filter({ type, model, category, source }));
+export async function random({ type, model, category, topic, source } = {}, pick = Math.random) {
+  const matches = (await rowsFor(type)).filter(filter({ type, model, category, topic, source }));
   if (!matches.length) return;
   const hit = matches[Math.floor(pick() * matches.length)];
   return hydrate(hit.kind, hit.slug);
@@ -200,6 +202,7 @@ export const summary = (x) => {
     type: x.kind,
     model: x.model,
     tags: x.tags,
+    ...(x.topic ? { topic: x.topic } : {}),
     source: x.source,
     ...(src?.name ? { collection: src.name } : {}),
     ...(x.source ? { collectionUrl: `${SITE}/source/${x.source}` } : {}),
