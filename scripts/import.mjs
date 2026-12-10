@@ -637,6 +637,13 @@ export const SOURCES = {
     license: 'MIT',
     licenseUrl: 'https://github.com/github/awesome-copilot/blob/main/LICENSE',
   },
+  patrickjs: {
+    name: 'Awesome CursorRules',
+    by: 'PatrickJS',
+    url: 'https://github.com/PatrickJS/awesome-cursorrules',
+    license: 'CC0 1.0',
+    licenseUrl: 'https://github.com/PatrickJS/awesome-cursorrules/blob/main/LICENSE',
+  },
   cursorrules: {
     name: 'Awesome Cursor Rules (MDC)',
     by: 'sanjeed5',
@@ -1469,6 +1476,7 @@ const TEXT_REPOS = {
   'repo-adedayoagarau_content-design-prompt-library': ['adedayoagarau/content-design-prompt-library', null],
   'repo-AICMO_AiCMO-Marketing-Prompt-Collection': ['AICMO/AiCMO-Marketing-Prompt-Collection', null],
   'repo-sanjeed5_awesome-cursor-rules-mdc': ['sanjeed5/awesome-cursor-rules-mdc', 'rules-mdc'],
+  'repo-PatrickJS_awesome-cursorrules': ['PatrickJS/awesome-cursorrules', 'rules'],
   'repo-github_awesome-copilot': ['github/awesome-copilot', ['/instructions/', '/agents/']],
   // Over 1 GB with its sample pictures: only the prompts and style files are checked out.
   'repo-VigoZhao_AI-Visual-Prompt-Cookbook': ['VigoZhao/AI-Visual-Prompt-Cookbook', ['/docs/copy-prompts/', '/styles/*/style.json']],
@@ -1997,6 +2005,53 @@ async function importCursorRules() {
   return out;
 }
 
+/**
+ * PatrickJS's Cursor rules: one .mdc file per stack or way of working (rules/*.mdc), named like
+ * "astro-typescript-cursorrules-prompt-file.mdc" and often cut short. The name, without the "cursorrules"
+ * and "prompt file" words, becomes the title; a stack that sanjeed5's library rules also cover gets "(stack)".
+ */
+async function importPatrickjsRules(taken) {
+  const repo = 'PatrickJS/awesome-cursorrules';
+  const root = path.join(SRC, 'repo-PatrickJS_awesome-cursorrules', 'rules');
+  if (!(await exists(root))) return [];
+  const clean = (file) => {
+    const t = file.replace(/\.mdc$/, '').split('-').filter(Boolean);
+    const out = [];
+    for (let i = 0; i < t.length; i++) {
+      const w = t[i].toLowerCase();
+      if (w === 'cursor' && /^(ai|rules?)$/.test(t[i + 1] || '')) {
+        i++;
+        continue;
+      }
+      if (/^(cursorrules?|cursurrules|cursor|prompt|file)$/.test(w)) continue;
+      // The file name is often cut inside "cursorrules-prompt-file"
+      if (i === t.length - 1 && out.length && ['cursorrules', 'prompt', 'file'].some((x) => x.startsWith(w))) continue;
+      out.push(t[i]);
+    }
+    return out.join('-');
+  };
+  const out = [];
+  for (const file of (await readdir(root)).filter((f) => f.endsWith('.mdc')).sort()) {
+    const { data, body } = frontMatter(await readFile(path.join(root, file), 'utf8'));
+    const prompt = body.trim();
+    if (prompt.length < 400) continue;
+    const name = humanize(clean(file));
+    out.push(
+      textEntry({
+        title: `${name} Cursor rules${taken.has(name.toLowerCase()) ? ' (stack)' : ''}`,
+        desc: data.description || '',
+        prompt,
+        type: 'rules',
+        forDevs: true,
+        model: 'Any model',
+        source: 'patrickjs',
+        sourceUrl: blobUrl(repo, `rules/${file}`),
+      }),
+    );
+  }
+  return out;
+}
+
 /** wuyoscar's GPT Image gallery: "### No. N · Title", its image, metadata with the author, and a ```text prompt. */
 async function importWuyoscar() {
   const repo = 'wuyoscar/GPT-Image2-Skill';
@@ -2188,6 +2243,7 @@ function importYoumindGemini(md) {
 
 async function importAllTexts() {
   const chat = importPromptsChat(await read('promptschat.csv'));
+  const cursorRules = await importCursorRules();
   const added = [
     ...(await importAgentFiles({
       repoDir: 'repo-VoltAgent_awesome-claude-code-subagents',
@@ -2257,7 +2313,8 @@ async function importAllTexts() {
     ...(await importYao()),
     ...(await importContentDesign()),
     ...(await importAicmo()),
-    ...(await importCursorRules()),
+    ...cursorRules,
+    ...(await importPatrickjsRules(new Set(cursorRules.map((x) => x.title.replace(/ Cursor rules$/, '').toLowerCase())))),
     ...(await importCopilot()),
   ];
   return { chat, added };
