@@ -1,5 +1,5 @@
 ---
-// Claude Code plugins from the official marketplace: all of them or one category (`cat`), with the install command.
+// Claude Code plugins from the marketplaces in scripts/tools.mjs: all of them or one category (`cat`), with the install command.
 import Base from '../layouts/Base.astro';
 import CatalogTabs from '../components/CatalogTabs.astro';
 import Pagination from '../components/Pagination.astro';
@@ -21,6 +21,8 @@ const label = cat ? pluginCategoryLabel(cat) : '';
 const suffix = page.currentPage > 1 ? `, ${t.page(page.currentPage)}` : '';
 const title = (cat ? m.catMetaTitle(label) : m.metaTitle) + suffix;
 const description = cat ? m.catMetaDesc(page.total, label) : m.metaDesc(plugins.length);
+// The other marketplaces, each with its license, for the note at the foot of the page
+const markets = [...new Map(plugins.filter((p) => p.addMarketplace).map((p) => [p.addMarketplace.replace('/plugin marketplace add ', ''), p.license])).entries()];
 const crumbs: [string, string][] = cat ? [[m.title, '/plugins'], [label, `/plugins/category/${cat}`]] : [[m.title, '/plugins']];
 ---
 
@@ -92,8 +94,13 @@ const crumbs: [string, string][] = cat ? [[m.title, '/plugins'], [label, `/plugi
 
     <p class="mt-10 border-t border-ink pt-4 text-sm text-muted">
       {m.note}{' '}
-      <a href="https://github.com/anthropics/claude-plugins-official" target="_blank" rel="noopener noreferrer" class="link">anthropics/claude-plugins-official</a> (Apache-2.0) {m.andNvidia}{' '}
-      <a href="https://github.com/NVIDIA/skills" target="_blank" rel="noopener noreferrer" class="link">NVIDIA/skills</a> (Apache-2.0).
+      <a href="https://github.com/anthropics/claude-plugins-official" target="_blank" rel="noopener noreferrer" class="link">anthropics/claude-plugins-official</a> (Apache-2.0) {m.andMore}{' '}
+      {markets.map(([repo, license], i) => (
+        <>
+          <a href={`https://github.com/${repo}`} target="_blank" rel="noopener noreferrer" class="link">{repo}</a>
+          {license ? ` (${license})` : ''}{i < markets.length - 1 ? ', ' : '.'}{' '}
+        </>
+      ))}
     </p>
   </div>
 </Base>

@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { COMPANIES, MIN_ITEMS, MIN_PROMPTS, ownerOf } from '../src/lib/company-rules.mjs';
+import { COMPANIES, MIN_ITEMS, MIN_PROMPTS, ownerOf, ownsPlugin } from '../src/lib/company-rules.mjs';
 
 const read = async (f) => JSON.parse(await readFile(new URL(`../src/data/${f}`, import.meta.url), 'utf8'));
 const { servers } = await read('mcp-servers.json');
@@ -14,7 +14,7 @@ const prompts = [...(await read('image-prompts.json')), ...(await read('video-pr
 const count = (c) => ({
   tools:
     servers.filter((s) => c.owners.includes(ownerOf(s.url))).length +
-    (c.by ? plugins.filter((p) => c.by.test(p.by)).length : 0) +
+    plugins.filter((p) => ownsPlugin(c, p)).length +
     community.filter((s) => c.owners.includes(s.by.toLowerCase())).length +
     (c.skills ? skills.length : 0),
   prompts: c.models ? prompts.filter((p) => c.models.test(p.model)).length : 0,
@@ -35,11 +35,13 @@ test('ownerOf reads the GitHub owner of a repository URL', () => {
   assert.equal(ownerOf('https://example.com/x'), '');
 });
 
-test('Google, NVIDIA, Anthropic and OpenAI have enough to get a page', () => {
-  for (const slug of ['google', 'nvidia', 'anthropic', 'openai']) {
+test('Google, NVIDIA, Anthropic, OpenAI and Trail of Bits have enough to get a page', () => {
+  for (const slug of ['google', 'nvidia', 'anthropic', 'openai', 'trail-of-bits']) {
     const n = count(COMPANIES.find((c) => c.slug === slug));
     assert.ok(n.tools >= MIN_ITEMS || n.prompts >= MIN_PROMPTS, `${slug}: ${JSON.stringify(n)}`);
   }
+  const tob = count(COMPANIES.find((c) => c.slug === 'trail-of-bits'));
+  assert.ok(tob.tools >= 40, `trail-of-bits: plugins from its own marketplace count, ${JSON.stringify(tob)}`);
   const google = count(COMPANIES.find((c) => c.slug === 'google'));
   assert.ok(google.tools >= 10 && google.prompts > 100, `google: ${JSON.stringify(google)}`);
 });

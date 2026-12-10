@@ -177,6 +177,8 @@ const COMMUNITY = {
     'janestreet/agent_skills',
     'nidhinjs/prompt-master',
     'Jeffallan/claude-skills',
+    'EveryInc/compound-engineering-plugin',
+    'trailofbits/skills',
     'huggingface/skills',
     'diet103/claude-code-infrastructure-showcase',
     'automazeio/ccpm',
@@ -308,7 +310,7 @@ const COMMUNITY = {
     'daymade/claude-code-skills',
   ],
 };
-const OPEN = new Set(['MIT', 'Apache-2.0', 'CC0-1.0', 'CC-BY-4.0', 'BSD-2-Clause', 'BSD-3-Clause', 'ISC']);
+const OPEN = new Set(['MIT', 'Apache-2.0', 'CC0-1.0', 'CC-BY-4.0', 'CC-BY-SA-4.0', 'BSD-2-Clause', 'BSD-3-Clause', 'ISC']);
 
 export const SOURCES = {
   jau123: {

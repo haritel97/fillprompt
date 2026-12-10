@@ -32,6 +32,17 @@ test('plugins have an install command for their marketplace', () => {
   assert.equal(new Set(plugins.map((p) => p.slug)).size, plugins.length);
 });
 
+test('plugins come from every marketplace in MARKETS, each plugin once', async () => {
+  const src = await readFile(new URL('../scripts/tools.mjs', import.meta.url), 'utf8');
+  const markets = [...src.match(/const MARKETS = \[([^\]]+)\]/)[1].matchAll(/'([\w.-]+\/[\w.-]+)'/g)].map((m) => m[1]);
+  assert.ok(markets.length >= 7, `only ${markets.length} marketplaces`);
+  const added = new Set(plugins.map((p) => p.addMarketplace.replace('/plugin marketplace add ', '')));
+  for (const repo of markets.slice(1)) assert.ok(added.has(repo), `no plugins from ${repo}`);
+  // A plugin two marketplaces list shows once, from the first of them.
+  const code = plugins.map((p) => p.url.toLowerCase().replace(/\/tree\/[^/]+/, ''));
+  assert.equal(new Set(code).size, code.length);
+});
+
 test('hooks and settings have an install command, the JSON they add and a source link', async () => {
   const cfg = await read('claude-config.json');
   assert.ok(cfg.hooks.length > 40, `only ${cfg.hooks.length} hooks`);

@@ -225,6 +225,15 @@
     "url": "https://github.com/phuryn/pm-skills"
   },
   {
+    "name": "compound-engineering-plugin",
+    "by": "EveryInc",
+    "description": "Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more",
+    "license": "MIT",
+    "stars": 26401,
+    "topic": "coding",
+    "url": "https://github.com/EveryInc/compound-engineering-plugin"
+  },
+  {
     "name": "video-shotcraft",
     "by": "Vincentwei1021",
     "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
@@ -520,6 +529,15 @@
     "stars": 8929,
     "topic": "research",
     "url": "https://github.com/Master-cai/Research-Paper-Writing-Skills"
+  },
+  {
+    "name": "skills",
+    "by": "trailofbits",
+    "description": "Trail of Bits skills for security research, vulnerability detection, and audit workflows",
+    "license": "CC-BY-SA-4.0",
+    "stars": 8755,
+    "topic": "coding",
+    "url": "https://github.com/trailofbits/skills"
   },
   {
     "name": "ccpm",
