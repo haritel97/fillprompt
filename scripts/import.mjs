@@ -42,6 +42,7 @@ const FILES = {
   'jau123.json': `${RAW}/jau123/nanobanana-trending-prompts/main/prompts/prompts.json`,
   'youmind.md': `${RAW}/YouMind-OpenLab/awesome-nano-banana-pro-prompts/main/README.md`,
   'zerolu.md': `${RAW}/ZeroLu/awesome-nanobanana-pro/main/README.md`,
+  'picotrex.md': `${RAW}/PicoTrex/Awesome-Nano-Banana-images/main/README_en.md`,
   'freestylefly.json': `${RAW}/freestylefly/awesome-gpt-image-2/main/data/cases.json`,
   'evolink.md': `${RAW}/Evolink-AI/awesome-gpt-image-2-API-Prompts/main/README.md`,
   'learnprompt-seedance.json': `${RAW}/LearnPrompt/awesome-seedance/main/data/cases.json`,
@@ -326,6 +327,13 @@ export const SOURCES = {
     url: 'https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts',
     license: 'CC BY 4.0',
     licenseUrl: 'https://creativecommons.org/licenses/by/4.0/',
+  },
+  picotrex: {
+    name: 'Awesome Nano Banana Images',
+    by: 'PicoTrex',
+    url: 'https://github.com/PicoTrex/Awesome-Nano-Banana-images',
+    license: 'Apache 2.0',
+    licenseUrl: 'https://github.com/PicoTrex/Awesome-Nano-Banana-images/blob/main/LICENSE',
   },
   zerolu: {
     name: 'Awesome Nano Banana Pro',
@@ -797,6 +805,44 @@ function importYoumind(md, { model = 'Nano Banana Pro', source = 'youmind', pref
       source,
     };
   });
+}
+
+/**
+ * PicoTrex's Nano Banana gallery (English README): "### Example N: [Title](post) (by [@handle](...))" under a
+ * Nano Banana Pro or Nano Banana heading, then a table with the output picture (stored in the repository),
+ * an optional "**Input:**" note and the prompt in a code block.
+ */
+function importPicotrex(md) {
+  const repo = 'PicoTrex/Awesome-Nano-Banana-images';
+  const out = [];
+  const proEnd = md.search(/^## .*Nano Banana Examples/m);
+  // A few headings have no link on the title, no space before "(by" or a second credit after the author.
+  for (const m of md.matchAll(/^### (?:Example|Case) \d+: (?:\[([^\]]+)\]\(([^)]+)\)|([^(\n]+?))\s*(?:\(by \[@?([^\]]+)\](?:\(([^)\s]*)\))?[^\n]*)?\n([\s\S]*?)(?=^### |^## |(?![\s\S]))/gm)) {
+    const [, linked, post = '', plain, handle, link = '', body] = m;
+    const title = linked || plain;
+    const prompt = (body.match(/```[^\n]*\n([\s\S]*?)\n```/) || [])[1]?.trim() || '';
+    // The output picture, or a single picture of the input and output side by side ("case.jpg")
+    const images = [...body.matchAll(/<img[^>]*\ssrc="(images\/[^"]*\/(?:output[^"/]*|case\.\w+))"/g)].map((x) => `${RAW}/${repo}/main/${x[1]}`);
+    const input = (body.match(/^\*\*Input:\*\*\s*(.+)$/m) || [])[1]?.trim() || '';
+    out.push({
+      id: `pt${tweetId(post) || slugify(title)}`,
+      title: title.trim(),
+      desc: input ? `Input: ${input}` : '',
+      prompt,
+      images,
+      cats: [catFor(`${title} ${prompt.slice(0, 300)}`)],
+      model: proEnd > 0 && m.index < proEnd ? 'Nano Banana Pro' : 'Nano Banana',
+      author: handle ? `@${handle.replace(/^@/, '')}` : '',
+      // Their X profile from the handle (a few heading links point at someone else); a name with a space is an
+      // author on Weibo or Xiaohongshu, who keeps the profile link the heading gives.
+      authorUrl: handle && !/\s/.test(handle) ? `https://x.com/${handle.replace(/^@/, '')}` : /^https:\/\//.test(link) ? link : '',
+      sourceUrl: /^https?:/.test(post) ? post : '',
+      date: '',
+      likes: 0,
+      source: 'picotrex',
+    });
+  }
+  return out;
 }
 
 function importZerolu(md) {
@@ -2150,6 +2196,7 @@ let images = [
   ...(await importSongtianlun()),
   ...(await importImgedify()),
   ...(await importVigoCookbook()),
+  ...importPicotrex(await read('picotrex.md')),
 ];
 // Sample images that no longer load (checked by hand when the collection was added); those prompts are left out.
 const DEAD_IMAGES = new Set([
@@ -2169,7 +2216,7 @@ const seenKey = new Set();
 const promptKey = (p) => p.replace(/\s+/g, ' ').trim().slice(0, 300).toLowerCase();
 const seenPrompt = new Set();
 // Collections that repeat prompts already listed above (under another post, or none): match those on the text too.
-const REPOSTS = new Set([...ATLAS_SOURCES, 'wuyoscar', 'songtianlun', 'imgedify']);
+const REPOSTS = new Set([...ATLAS_SOURCES, 'wuyoscar', 'songtianlun', 'imgedify', 'picotrex']);
 images = images.filter((x) => {
   if (!x.prompt || x.prompt.length < 20 || !x.images.length || x.images.every((u) => DEAD_IMAGES.has(u) || ATLAS_DEAD.has(u))) return false;
   if (BLOCK.test(x.prompt) || BLOCK.test(x.title)) return false;
