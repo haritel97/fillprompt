@@ -62,3 +62,15 @@ test('GitHub Copilot instructions and agents come from github/awesome-copilot', 
   }
   assert.ok(meta.sources.copilot?.url === 'https://github.com/github/awesome-copilot');
 });
+
+test('PicoTrex Nano Banana prompts have a result picture from the repository and credit their author', () => {
+  const pico = images.filter((p) => p.source === 'picotrex');
+  assert.ok(pico.length >= 100, `only ${pico.length}`);
+  for (const p of pico) {
+    assert.match(p.model, /^Nano Banana( Pro)?$/, p.slug);
+    assert.match(p.images[0], /^https:\/\/raw\.githubusercontent\.com\/PicoTrex\/Awesome-Nano-Banana-images\/main\/images\/[^/]+\/(output[^/]*|case\.\w+)$/, p.slug);
+    assert.match(p.author, /^@\S/, p.slug);
+    assert.match(p.authorUrl, /^https:\/\//, p.slug);
+  }
+  assert.ok(meta.sources.picotrex?.license);
+});

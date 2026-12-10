@@ -24,7 +24,7 @@ Pick one, fill in the blanks, paste it into ChatGPT, Gemini, Claude or your vide
 
 | | Count | Written for |
 |---|---:|---|
-| Image prompts | 6,319 | Nano Banana, Nano Banana Pro, GPT Image, GPT Image 1.5, GPT Image 2, GPT Image 2.5, Seedream 4.5, Seedream 5.0 Pro and any image model |
+| Image prompts | 6,449 | Nano Banana, Nano Banana Pro, GPT Image, GPT Image 1.5, GPT Image 2, GPT Image 2.5, Seedream 4.5, Seedream 5.0 Pro and any image model |
 | Video prompts | 1,913 | Seedance, Seedance 2.0 and 2.5, Wan 3.0, HappyHorse, Gemini Omni, MiniMax Hailuo 3, Grok Imagine |
 | Text prompts | 10,084 | ChatGPT, Claude, Gemini, any model (roles, system prompts, agents), sorted into 11 topics such as coding, marketing, writing and career |
 | Website templates | 1,271 | Hugo, Jekyll, Astro, Next.js, Gatsby, HTML and more (links to their own repositories) |
@@ -151,6 +151,7 @@ Defined in `scripts/import.mjs` (`SOURCES`) and listed on the site's Credits pag
 | [jau123/nanobanana-trending-prompts](https://github.com/jau123/nanobanana-trending-prompts) | CC BY 4.0 | image prompts |
 | [YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) | CC BY 4.0 | image prompts |
 | [ZeroLu/awesome-nanobanana-pro](https://github.com/ZeroLu/awesome-nanobanana-pro) | MIT | image prompts |
+| [PicoTrex/Awesome-Nano-Banana-images](https://github.com/PicoTrex/Awesome-Nano-Banana-images) | Apache 2.0 | image prompts (Nano Banana and Nano Banana Pro, English edition; posts already listed from another collection are skipped) |
 | [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) | MIT | image prompts |
 | [Evolink-AI/awesome-gpt-image-2-API-Prompts](https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts) | CC0 1.0 | image prompts |
 | [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2) | CC BY 4.0 | image prompts |

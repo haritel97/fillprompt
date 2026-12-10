@@ -14,6 +14,13 @@
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     },
+    "picotrex": {
+      "name": "Awesome Nano Banana Images",
+      "by": "PicoTrex",
+      "url": "https://github.com/PicoTrex/Awesome-Nano-Banana-images",
+      "license": "Apache 2.0",
+      "licenseUrl": "https://github.com/PicoTrex/Awesome-Nano-Banana-images/blob/main/LICENSE"
+    },
     "zerolu": {
       "name": "Awesome Nano Banana Pro",
       "by": "ZeroLu",
