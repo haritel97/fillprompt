@@ -14,6 +14,17 @@ test('obvious prompts get the expected topic', () => {
   assert.equal(topicOf({ title: 'Zzz', desc: '' }), OTHER_TOPIC);
 });
 
+test('prompts that were in the wrong topic move to the right one', () => {
+  assert.equal(topicOf({ title: 'Stand-up Comedian', desc: '', prompt: 'I want you to act as a stand-up comedian and write a routine.' }), 'creative');
+  assert.equal(topicOf({ title: 'Pair Typefaces', desc: '', prompt: 'Suggest typefaces for my brand.' }), 'design');
+  assert.equal(topicOf({ title: 'Micro-SaaS "Vibecoder" Architect', desc: '', prompt: 'Architect an API for the app.' }), 'coding');
+  for (const title of ['Vibe Coding with Modern Designs and SEO', 'Landing Page Vibe Coding']) {
+    const prompt = texts.find(p => p.title === title);
+    assert.ok(prompt, title);
+    assert.equal(topicOf(prompt), 'coding', title);
+  }
+});
+
 test('type and collection rules win over keywords', () => {
   assert.equal(topicOf({ title: 'Write a story', type: 'rules' }), 'coding');
   assert.equal(topicOf({ title: 'Write a story', type: 'text', forDevs: true }), 'coding');
