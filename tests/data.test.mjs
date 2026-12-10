@@ -48,3 +48,17 @@ test('prompt redirects point at prompts that exist', () => {
     assert.ok(!slugs.has(r.source.replace('/prompt/', '')), `${r.source} still exists, so the redirect would hide it`);
   }
 });
+
+test('GitHub Copilot instructions and agents come from github/awesome-copilot', () => {
+  const copilot = texts.filter((t) => t.source === 'copilot');
+  const rules = copilot.filter((t) => t.type === 'rules');
+  const agents = copilot.filter((t) => t.type === 'agent');
+  assert.ok(rules.length >= 100 && agents.length >= 100, `rules ${rules.length}, agents ${agents.length}`);
+  assert.equal(rules.length + agents.length, copilot.length);
+  for (const t of copilot) {
+    assert.match(t.sourceUrl, /^https:\/\/github\.com\/github\/awesome-copilot\/blob\/main\/(instructions\/.+\.instructions|agents\/.+\.agent)\.md$/, t.slug);
+    assert.match(t.title, / (Copilot instructions|agent \(GitHub Copilot\))$/, t.slug);
+    assert.ok(t.forDevs && t.prompt.length >= 400, t.slug);
+  }
+  assert.ok(meta.sources.copilot?.url === 'https://github.com/github/awesome-copilot');
+});
