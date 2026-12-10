@@ -598,6 +598,13 @@ export const SOURCES = {
     license: 'Apache 2.0',
     licenseUrl: 'https://github.com/AICMO/AiCMO-Marketing-Prompt-Collection/blob/main/LICENSE',
   },
+  copilot: {
+    name: 'Awesome GitHub Copilot',
+    by: 'GitHub',
+    url: 'https://github.com/github/awesome-copilot',
+    license: 'MIT',
+    licenseUrl: 'https://github.com/github/awesome-copilot/blob/main/LICENSE',
+  },
   cursorrules: {
     name: 'Awesome Cursor Rules (MDC)',
     by: 'sanjeed5',
@@ -1306,6 +1313,7 @@ const TEXT_REPOS = {
   'repo-adedayoagarau_content-design-prompt-library': ['adedayoagarau/content-design-prompt-library', null],
   'repo-AICMO_AiCMO-Marketing-Prompt-Collection': ['AICMO/AiCMO-Marketing-Prompt-Collection', null],
   'repo-sanjeed5_awesome-cursor-rules-mdc': ['sanjeed5/awesome-cursor-rules-mdc', 'rules-mdc'],
+  'repo-github_awesome-copilot': ['github/awesome-copilot', ['/instructions/', '/agents/']],
   // Over 1 GB with its sample pictures: only the prompts and style files are checked out.
   'repo-VigoZhao_AI-Visual-Prompt-Cookbook': ['VigoZhao/AI-Visual-Prompt-Cookbook', ['/docs/copy-prompts/', '/styles/*/style.json']],
 };
@@ -1771,6 +1779,40 @@ async function importAicmo() {
 }
 
 /** Cursor rules: one .mdc file per library or framework, front matter then the rules. */
+/** GitHub's awesome-copilot: custom instructions (coding rules a repository gives Copilot) and custom agents. */
+async function importCopilot() {
+  const root = path.join(SRC, 'repo-github_awesome-copilot');
+  if (!(await exists(root))) return [];
+  const out = [];
+  const kinds = [
+    ['instructions', '.instructions.md', 'rules', 'Copilot instructions'],
+    ['agents', '.agent.md', 'agent', 'agent (GitHub Copilot)'],
+  ];
+  for (const [dir, ext, type, suffix] of kinds) {
+    if (!(await exists(path.join(root, dir)))) continue;
+    for (const file of (await readdir(path.join(root, dir))).filter((x) => x.endsWith(ext)).sort()) {
+      const { data, body } = frontMatter(await readFile(path.join(root, dir, file), 'utf8'));
+      if (body.length < 400) continue;
+      const base = file.slice(0, -ext.length);
+      // Agents carry a name; instructions only their file name, such as "nextjs-tailwind" or "CSharpExpert".
+      const name = (type === 'agent' && data.name) || humanize(base.replace(/([a-z])([A-Z])/g, '$1-$2'));
+      out.push(
+        textEntry({
+          title: `${name.replace(/\s+(agent|instructions)$/i, '')} ${suffix}`,
+          desc: data.description,
+          prompt: body,
+          type,
+          forDevs: true,
+          model: 'Any model',
+          source: 'copilot',
+          sourceUrl: blobUrl('github/awesome-copilot', `${dir}/${file}`),
+        }),
+      );
+    }
+  }
+  return out;
+}
+
 async function importCursorRules() {
   const root = path.join(SRC, 'repo-sanjeed5_awesome-cursor-rules-mdc', 'rules-mdc');
   if (!(await exists(root))) return [];
@@ -2060,6 +2102,7 @@ async function importAllTexts() {
     ...(await importContentDesign()),
     ...(await importAicmo()),
     ...(await importCursorRules()),
+    ...(await importCopilot()),
   ];
   return { chat, added };
 }

@@ -4,7 +4,7 @@
     "by": "obra",
     "description": "An agentic skills framework & software development methodology that works.",
     "license": "MIT",
-    "stars": 335493,
+    "stars": 335886,
     "topic": "coding",
     "url": "https://github.com/obra/superpowers"
   },
@@ -13,7 +13,7 @@
     "by": "affaan-m",
     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
     "license": "MIT",
-    "stars": 320240,
+    "stars": 320731,
     "topic": "coding",
     "url": "https://github.com/affaan-m/ECC"
   },
@@ -22,7 +22,7 @@
     "by": "nextlevelbuilder",
     "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
     "license": "MIT",
-    "stars": 161701,
+    "stars": 162102,
     "topic": "design",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
   },
@@ -31,7 +31,7 @@
     "by": "Leonxlnx",
     "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
     "license": "MIT",
-    "stars": 127613,
+    "stars": 127915,
     "topic": "design",
     "url": "https://github.com/Leonxlnx/taste-skill"
   },
@@ -40,7 +40,7 @@
     "by": "addyosmani",
     "description": "Production-grade engineering skills for AI coding agents.",
     "license": "MIT",
-    "stars": 123808,
+    "stars": 123950,
     "topic": "coding",
     "url": "https://github.com/addyosmani/agent-skills"
   },
@@ -49,7 +49,7 @@
     "by": "heygen-com",
     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
     "license": "Apache-2.0",
-    "stars": 97972,
+    "stars": 98290,
     "topic": "motion",
     "url": "https://github.com/heygen-com/hyperframes"
   },
@@ -58,7 +58,7 @@
     "by": "mvanhorn",
     "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
     "license": "MIT",
-    "stars": 82830,
+    "stars": 83139,
     "topic": "research",
     "url": "https://github.com/mvanhorn/last30days-skill"
   },
@@ -67,7 +67,7 @@
     "by": "blader",
     "description": "Agent skill that removes signs of AI-generated writing from text",
     "license": "MIT",
-    "stars": 78829,
+    "stars": 79135,
     "topic": "writing",
     "url": "https://github.com/blader/humanizer"
   },
@@ -76,7 +76,7 @@
     "by": "Nutlope",
     "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
     "license": "MIT",
-    "stars": 68954,
+    "stars": 69191,
     "topic": "design",
     "url": "https://github.com/Nutlope/hallmark"
   },
@@ -85,7 +85,7 @@
     "by": "ayghri",
     "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
     "license": "MIT",
-    "stars": 65796,
+    "stars": 65933,
     "topic": "coding",
     "url": "https://github.com/ayghri/i-have-adhd"
   },
@@ -94,7 +94,7 @@
     "by": "coreyhaines31",
     "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
     "license": "MIT",
-    "stars": 65432,
+    "stars": 65594,
     "topic": "marketing",
     "url": "https://github.com/coreyhaines31/marketingskills"
   },
@@ -103,7 +103,7 @@
     "by": "emilkowalski",
     "description": "Skills for Designers and Engineers.",
     "license": "MIT",
-    "stars": 64127,
+    "stars": 64425,
     "topic": "design",
     "url": "https://github.com/emilkowalski/skills"
   },
@@ -112,7 +112,7 @@
     "by": "K-Dense-AI",
     "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
     "license": "MIT",
-    "stars": 60094,
+    "stars": 60170,
     "topic": "research",
     "url": "https://github.com/K-Dense-AI/scientific-agent-skills"
   },
@@ -121,7 +121,7 @@
     "by": "obsidianmd",
     "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
     "license": "MIT",
-    "stars": 57664,
+    "stars": 57854,
     "topic": "research",
     "url": "https://github.com/obsidianmd/obsidian-skills"
   },
@@ -130,7 +130,7 @@
     "by": "sickn33",
     "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
     "license": "MIT",
-    "stars": 51242,
+    "stars": 51293,
     "topic": "more",
     "url": "https://github.com/sickn33/agentic-awesome-skills"
   },
@@ -139,7 +139,7 @@
     "by": "Donchitos",
     "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
     "license": "MIT",
-    "stars": 42754,
+    "stars": 42836,
     "topic": "coding",
     "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
   },
@@ -148,7 +148,7 @@
     "by": "github",
     "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
     "license": "MIT",
-    "stars": 41982,
+    "stars": 42009,
     "topic": "more",
     "url": "https://github.com/github/awesome-copilot"
   },
@@ -157,7 +157,7 @@
     "by": "virgiliojr94",
     "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
     "license": "MIT",
-    "stars": 40078,
+    "stars": 40147,
     "topic": "research",
     "url": "https://github.com/virgiliojr94/book-to-skill"
   },
@@ -166,7 +166,7 @@
     "by": "VoltAgent",
     "description": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
     "license": "MIT",
-    "stars": 37956,
+    "stars": 37977,
     "topic": "more",
     "url": "https://github.com/VoltAgent/awesome-agent-skills"
   },
@@ -175,7 +175,7 @@
     "by": "AgriciDaniel",
     "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
     "license": "MIT",
-    "stars": 35289,
+    "stars": 35352,
     "topic": "marketing",
     "url": "https://github.com/AgriciDaniel/claude-seo"
   },
@@ -184,7 +184,7 @@
     "by": "davila7",
     "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
     "license": "MIT",
-    "stars": 34927,
+    "stars": 34947,
     "topic": "more",
     "url": "https://github.com/davila7/claude-code-templates"
   },
@@ -193,7 +193,7 @@
     "by": "zarazhangrui",
     "description": "Create beautiful slides on the web using a coding agent's frontend skills",
     "license": "MIT",
-    "stars": 34204,
+    "stars": 34259,
     "topic": "design",
     "url": "https://github.com/zarazhangrui/frontend-slides"
   },
@@ -202,7 +202,7 @@
     "by": "alirezarezvani",
     "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.",
     "license": "MIT",
-    "stars": 31110,
+    "stars": 31149,
     "topic": "more",
     "url": "https://github.com/alirezarezvani/claude-skills"
   },
@@ -211,7 +211,7 @@
     "by": "wheresryan22",
     "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
     "license": "MIT",
-    "stars": 30998,
+    "stars": 31083,
     "topic": "design",
     "url": "https://github.com/wheresryan22/anatomy"
   },
@@ -220,7 +220,7 @@
     "by": "phuryn",
     "description": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.",
     "license": "MIT",
-    "stars": 28659,
+    "stars": 28681,
     "topic": "marketing",
     "url": "https://github.com/phuryn/pm-skills"
   },
@@ -238,7 +238,7 @@
     "by": "Vincentwei1021",
     "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
     "license": "Apache-2.0",
-    "stars": 26113,
+    "stars": 26279,
     "topic": "motion",
     "url": "https://github.com/Vincentwei1021/video-shotcraft"
   },
@@ -247,7 +247,7 @@
     "by": "wanshuiyin",
     "description": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.",
     "license": "MIT",
-    "stars": 20656,
+    "stars": 20698,
     "topic": "research",
     "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep"
   },
@@ -256,7 +256,7 @@
     "by": "greensock",
     "description": "Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage.",
     "license": "MIT",
-    "stars": 19742,
+    "stars": 19776,
     "topic": "motion",
     "url": "https://github.com/greensock/gsap-skills"
   },
@@ -265,7 +265,7 @@
     "by": "hardikpandya",
     "description": "A skill file for removing AI tells from prose",
     "license": "MIT",
-    "stars": 19535,
+    "stars": 19550,
     "topic": "writing",
     "url": "https://github.com/hardikpandya/stop-slop"
   },
@@ -274,7 +274,7 @@
     "by": "muratcankoylan",
     "description": "A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effective context management.",
     "license": "MIT",
-    "stars": 18508,
+    "stars": 18510,
     "topic": "coding",
     "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering"
   },
@@ -283,7 +283,7 @@
     "by": "janestreet",
     "description": "Agent skills",
     "license": "MIT",
-    "stars": 18089,
+    "stars": 18198,
     "topic": "coding",
     "url": "https://github.com/janestreet/agent_skills"
   },
@@ -292,7 +292,7 @@
     "by": "google-labs-code",
     "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
     "license": "Apache-2.0",
-    "stars": 17566,
+    "stars": 17702,
     "topic": "design",
     "url": "https://github.com/google-labs-code/stitch-skills"
   },
@@ -301,7 +301,7 @@
     "by": "nidhinjs",
     "description": "A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention",
     "license": "MIT",
-    "stars": 16771,
+    "stars": 16792,
     "topic": "coding",
     "url": "https://github.com/nidhinjs/prompt-master"
   },
@@ -310,7 +310,7 @@
     "by": "ConardLi",
     "description": "ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.",
     "license": "MIT",
-    "stars": 16491,
+    "stars": 16537,
     "topic": "more",
     "url": "https://github.com/ConardLi/garden-skills"
   },
@@ -319,7 +319,7 @@
     "by": "kajisho5",
     "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
     "license": "MIT",
-    "stars": 15499,
+    "stars": 15695,
     "topic": "motion",
     "url": "https://github.com/kajisho5/ffmpeg-skill"
   },
@@ -328,7 +328,7 @@
     "by": "yusufkaraaslan",
     "description": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
     "license": "MIT",
-    "stars": 15459,
+    "stars": 15471,
     "topic": "coding",
     "url": "https://github.com/yusufkaraaslan/Skill_Seekers"
   },
@@ -337,7 +337,7 @@
     "by": "Orchestra-Research",
     "description": "Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an AI research agent with full horsepower. Maintained by Orchestra Research.",
     "license": "MIT",
-    "stars": 15137,
+    "stars": 15159,
     "topic": "research",
     "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs"
   },
@@ -346,7 +346,7 @@
     "by": "gamedev-skills",
     "description": "Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Checked on the real engines.",
     "license": "Apache-2.0",
-    "stars": 14172,
+    "stars": 14317,
     "topic": "coding",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills"
   },
@@ -355,7 +355,7 @@
     "by": "Jakeschincariol",
     "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
     "license": "MIT",
-    "stars": 12818,
+    "stars": 12901,
     "topic": "marketing",
     "url": "https://github.com/Jakeschincariol/instagram-agent-skill"
   },
@@ -364,7 +364,7 @@
     "by": "Jeffallan",
     "description": "72 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
     "license": "MIT",
-    "stars": 12643,
+    "stars": 12655,
     "topic": "coding",
     "url": "https://github.com/Jeffallan/claude-skills"
   },
@@ -373,7 +373,7 @@
     "by": "zubair-trabzada",
     "description": "GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for any website — citability scoring, AI crawler analysis, brand authority, schema markup, platform-specific optimization, and PDF reports. If you want learn how to sell this to real businesses, check out the skool community",
     "license": "MIT",
-    "stars": 12214,
+    "stars": 12228,
     "topic": "marketing",
     "url": "https://github.com/zubair-trabzada/geo-seo-claude"
   },
@@ -382,7 +382,7 @@
     "by": "patch-gg",
     "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
     "license": "MIT",
-    "stars": 12063,
+    "stars": 12164,
     "topic": "motion",
     "url": "https://github.com/patch-gg/pixelfx"
   },
@@ -391,7 +391,7 @@
     "by": "Ryze-AI-Adgent",
     "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
     "license": "MIT",
-    "stars": 11773,
+    "stars": 11779,
     "topic": "marketing",
     "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills"
   },
@@ -400,7 +400,7 @@
     "by": "oso95",
     "description": "A skill that turn any brand into a scrollable 3D world landing page",
     "license": "MIT",
-    "stars": 11740,
+    "stars": 11762,
     "topic": "design",
     "url": "https://github.com/oso95/scroll-world"
   },
@@ -409,7 +409,7 @@
     "by": "nicobailon",
     "description": "Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps",
     "license": "MIT",
-    "stars": 11676,
+    "stars": 11689,
     "topic": "design",
     "url": "https://github.com/nicobailon/visual-explainer"
   },
@@ -418,7 +418,7 @@
     "by": "AgriciDaniel",
     "description": "Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X): source-grounded audits, deterministic findings and evidence coverage, versioned JSON reports, and capability-gated account changes.",
     "license": "MIT",
-    "stars": 11671,
+    "stars": 11681,
     "topic": "marketing",
     "url": "https://github.com/AgriciDaniel/claude-ads"
   },
@@ -427,7 +427,7 @@
     "by": "huggingface",
     "description": "Give your agents the power of the Hugging Face ecosystem",
     "license": "Apache-2.0",
-    "stars": 11494,
+    "stars": 11495,
     "topic": "coding",
     "url": "https://github.com/huggingface/skills"
   },
@@ -436,7 +436,7 @@
     "by": "Agents365-ai",
     "description": "Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sources into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift diff, CI architecture tests, whiteboard derasterize, interactive HTML/PPTX/Mermaid exports.",
     "license": "MIT",
-    "stars": 11214,
+    "stars": 11236,
     "topic": "design",
     "url": "https://github.com/Agents365-ai/drawio-skill"
   },
@@ -445,7 +445,7 @@
     "by": "kaomei",
     "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
     "license": "MIT",
-    "stars": 10885,
+    "stars": 11076,
     "topic": "motion",
     "url": "https://github.com/kaomei/stickman-video-director"
   },
@@ -454,7 +454,7 @@
     "by": "RinDig",
     "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
     "license": "MIT",
-    "stars": 10578,
+    "stars": 10878,
     "topic": "coding",
     "url": "https://github.com/RinDig/icm-architect"
   },
@@ -463,7 +463,7 @@
     "by": "diet103",
     "description": "Examples of my Claude Code infrastructure with skill auto-activation, hooks, and agents",
     "license": "MIT",
-    "stars": 10060,
+    "stars": 10061,
     "topic": "coding",
     "url": "https://github.com/diet103/claude-code-infrastructure-showcase"
   },
@@ -472,34 +472,34 @@
     "by": "MengTo",
     "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
     "license": "MIT",
-    "stars": 9901,
+    "stars": 9991,
     "topic": "design",
     "url": "https://github.com/MengTo/Skills"
-  },
-  {
-    "name": "harness",
-    "by": "revfactory",
-    "description": "A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates the skills they use.",
-    "license": "Apache-2.0",
-    "stars": 9445,
-    "topic": "coding",
-    "url": "https://github.com/revfactory/harness"
   },
   {
     "name": "youtube-agent-skill",
     "by": "Jakeschincariol",
     "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
     "license": "MIT",
-    "stars": 9408,
+    "stars": 9490,
     "topic": "marketing",
     "url": "https://github.com/Jakeschincariol/youtube-agent-skill"
+  },
+  {
+    "name": "harness",
+    "by": "revfactory",
+    "description": "A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates the skills they use.",
+    "license": "Apache-2.0",
+    "stars": 9447,
+    "topic": "coding",
+    "url": "https://github.com/revfactory/harness"
   },
   {
     "name": "html-ppt-skill",
     "by": "lewislulu",
     "description": "HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for building professional HTML presentations",
     "license": "MIT",
-    "stars": 9393,
+    "stars": 9404,
     "topic": "design",
     "url": "https://github.com/lewislulu/html-ppt-skill"
   },
@@ -508,7 +508,7 @@
     "by": "ScrapeCreators",
     "description": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor, Codex, Gemini CLI.",
     "license": "MIT",
-    "stars": 9182,
+    "stars": 9245,
     "topic": "marketing",
     "url": "https://github.com/ScrapeCreators/social-media-research-skills"
   },
@@ -517,7 +517,7 @@
     "by": "kaankiziltug",
     "description": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
     "license": "MIT",
-    "stars": 8992,
+    "stars": 9050,
     "topic": "design",
     "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
@@ -526,7 +526,7 @@
     "by": "Master-cai",
     "description": "Skill package for ML/CV/NLP paper writing, curated and adapted from Prof. Peng Sida's open notes for Codex, Claude Code, and Gemini.",
     "license": "MIT",
-    "stars": 8929,
+    "stars": 8951,
     "topic": "research",
     "url": "https://github.com/Master-cai/Research-Paper-Writing-Skills"
   },
@@ -544,7 +544,7 @@
     "by": "automazeio",
     "description": "Project management skill system for Agents that uses GitHub Issues and Git worktrees for parallel agent execution.",
     "license": "MIT",
-    "stars": 8494,
+    "stars": 8495,
     "topic": "coding",
     "url": "https://github.com/automazeio/ccpm"
   },
@@ -553,34 +553,34 @@
     "by": "ningzimu",
     "description": "GPT-Image-2 PPT Generator Skill for Creating Image-Based PowerPoint Presentations in Codex and Other Skill-Compatible Agents",
     "license": "MIT",
-    "stars": 8471,
+    "stars": 8484,
     "topic": "design",
     "url": "https://github.com/ningzimu/codex-ppt-skill"
-  },
-  {
-    "name": "Waza",
-    "by": "tw93",
-    "description": "🥷 Engineering habits you already know, turned into skills AI assistants like Claude Code, Codex and Cursor can run.",
-    "license": "MIT",
-    "stars": 7712,
-    "topic": "coding",
-    "url": "https://github.com/tw93/Waza"
   },
   {
     "name": "architecture-diagram-generator",
     "by": "Cocoon-AI",
     "description": "Generate beautiful dark-themed system architecture diagrams as standalone HTML/SVG files. Works as a Claude AI skill.",
     "license": "MIT",
-    "stars": 7710,
+    "stars": 7717,
     "topic": "design",
     "url": "https://github.com/Cocoon-AI/architecture-diagram-generator"
+  },
+  {
+    "name": "Waza",
+    "by": "tw93",
+    "description": "🥷 Engineering habits you already know, turned into skills AI assistants like Claude Code, Codex and Cursor can run.",
+    "license": "MIT",
+    "stars": 7716,
+    "topic": "coding",
+    "url": "https://github.com/tw93/Waza"
   },
   {
     "name": "cheat-on-content",
     "by": "XBuilderLAB",
     "description": "You're reading this. The skill predicted it. A workflow that turns every post into a calibrated experiment—score, blind-predict, retro, evolve. The future doesn't reward effort, it rewards those who see the pattern first. 1M followers in a month — not luck, system.",
     "license": "MIT",
-    "stars": 7701,
+    "stars": 7705,
     "topic": "marketing",
     "url": "https://github.com/XBuilderLAB/cheat-on-content"
   },
@@ -589,7 +589,7 @@
     "by": "htdt",
     "description": "Skills for Claude Code, Codex and Antigravity to build games, and anything else a game engine renders well",
     "license": "MIT",
-    "stars": 7613,
+    "stars": 7619,
     "topic": "coding",
     "url": "https://github.com/htdt/godogen"
   },
@@ -598,7 +598,7 @@
     "by": "dickwu",
     "description": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
     "license": "MIT",
-    "stars": 7401,
+    "stars": 7584,
     "topic": "design",
     "url": "https://github.com/dickwu/apple-design-skill"
   },
@@ -607,16 +607,25 @@
     "by": "danyuchn",
     "description": "ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English.",
     "license": "MIT",
-    "stars": 7318,
+    "stars": 7339,
     "topic": "writing",
     "url": "https://github.com/danyuchn/asd-ste100-skill"
+  },
+  {
+    "name": "demolab",
+    "by": "google-gemini",
+    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "license": "Apache-2.0",
+    "stars": 6960,
+    "topic": "coding",
+    "url": "https://github.com/google-gemini/demolab"
   },
   {
     "name": "anysearch-skill",
     "by": "anysearch-ai",
     "description": "Unified real-time search engine skill for AI agents. Supports general web search, vertical domain search, parallel batch search, and full-page content extraction.",
     "license": "Apache-2.0",
-    "stars": 6955,
+    "stars": 6960,
     "topic": "research",
     "url": "https://github.com/anysearch-ai/anysearch-skill"
   },
@@ -625,7 +634,7 @@
     "by": "uditgoenka",
     "description": "Claude Autoresearch Skill — Autonomous goal-directed iteration for Claude Code. Inspired by Karpathy's autoresearch. Modify → Verify → Keep/Discard → Repeat forever.",
     "license": "MIT",
-    "stars": 6919,
+    "stars": 6924,
     "topic": "coding",
     "url": "https://github.com/uditgoenka/autoresearch"
   },
@@ -634,7 +643,7 @@
     "by": "czlonkowski",
     "description": "n8n skillset for Claude Code to build flawless n8n workflows",
     "license": "MIT",
-    "stars": 6776,
+    "stars": 6780,
     "topic": "coding",
     "url": "https://github.com/czlonkowski/n8n-skills"
   },
@@ -643,7 +652,7 @@
     "by": "SawyerHood",
     "description": "A Claude Skill to give your agent the ability to use a web browser",
     "license": "MIT",
-    "stars": 6775,
+    "stars": 6776,
     "topic": "coding",
     "url": "https://github.com/SawyerHood/dev-browser"
   },
@@ -652,7 +661,7 @@
     "by": "twostraws",
     "description": "SwiftUI agent skill for Claude Code, Codex, and other AI tools.",
     "license": "MIT",
-    "stars": 6734,
+    "stars": 6742,
     "topic": "coding",
     "url": "https://github.com/twostraws/SwiftUI-Agent-Skill"
   },
@@ -661,7 +670,7 @@
     "by": "0x0funky",
     "description": "Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts.",
     "license": "MIT",
-    "stars": 6685,
+    "stars": 6717,
     "topic": "motion",
     "url": "https://github.com/0x0funky/agent-sprite-forge"
   },
@@ -670,72 +679,72 @@
     "by": "mromidev",
     "description": "Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion",
     "license": "MIT",
-    "stars": 6663,
+    "stars": 6716,
     "topic": "motion",
     "url": "https://github.com/mromidev/claude-animated-shorts"
-  },
-  {
-    "name": "avoid-ai-writing",
-    "by": "conorbronsdon",
-    "description": "Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.",
-    "license": "MIT",
-    "stars": 6626,
-    "topic": "writing",
-    "url": "https://github.com/conorbronsdon/avoid-ai-writing"
   },
   {
     "name": "pstack",
     "by": "backnotprop",
     "description": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering",
     "license": "MIT",
-    "stars": 6553,
+    "stars": 6691,
     "topic": "coding",
     "url": "https://github.com/backnotprop/pstack"
   },
   {
-    "name": "skills",
-    "by": "dotnet",
-    "description": "Repository for skills to assist AI coding agents with .NET and C#",
+    "name": "avoid-ai-writing",
+    "by": "conorbronsdon",
+    "description": "Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.",
     "license": "MIT",
-    "stars": 6537,
-    "topic": "coding",
-    "url": "https://github.com/dotnet/skills"
+    "stars": 6642,
+    "topic": "writing",
+    "url": "https://github.com/conorbronsdon/avoid-ai-writing"
   },
   {
     "name": "blender-skills",
     "by": "arjun988",
     "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
     "license": "MIT",
-    "stars": 6531,
+    "stars": 6600,
     "topic": "motion",
     "url": "https://github.com/arjun988/blender-skills"
+  },
+  {
+    "name": "skills",
+    "by": "dotnet",
+    "description": "Repository for skills to assist AI coding agents with .NET and C#",
+    "license": "MIT",
+    "stars": 6540,
+    "topic": "coding",
+    "url": "https://github.com/dotnet/skills"
   },
   {
     "name": "linkedin-skills",
     "by": "sergebulaev",
     "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
     "license": "MIT",
-    "stars": 6509,
+    "stars": 6523,
     "topic": "marketing",
     "url": "https://github.com/sergebulaev/linkedin-skills"
-  },
-  {
-    "name": "demolab",
-    "by": "google-gemini",
-    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-    "license": "Apache-2.0",
-    "stars": 6393,
-    "topic": "coding",
-    "url": "https://github.com/google-gemini/demolab"
   },
   {
     "name": "founder-skill",
     "by": "Jakeschincariol",
     "description": "Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer agents. Free, MIT.",
     "license": "MIT",
-    "stars": 6341,
+    "stars": 6385,
     "topic": "marketing",
     "url": "https://github.com/Jakeschincariol/founder-skill"
+  },
+  {
+    "name": "scroll-craft",
+    "by": "nateherkai",
+    "description": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin.",
+    "license": "MIT",
+    "stars": 6181,
+    "topic": "design",
+    "url": "https://github.com/nateherkai/scroll-craft"
   },
   {
     "name": "SenseNova-Skills",
@@ -751,43 +760,34 @@
     "by": "antfu",
     "description": "Anthony Fu's curated collection of agent skills.",
     "license": "MIT",
-    "stars": 6134,
+    "stars": 6138,
     "topic": "coding",
     "url": "https://github.com/antfu/skills"
-  },
-  {
-    "name": "scroll-craft",
-    "by": "nateherkai",
-    "description": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin.",
-    "license": "MIT",
-    "stars": 6094,
-    "topic": "design",
-    "url": "https://github.com/nateherkai/scroll-craft"
-  },
-  {
-    "name": "appllama-skills",
-    "by": "Appllama",
-    "description": "A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.",
-    "license": "MIT",
-    "stars": 5882,
-    "topic": "coding",
-    "url": "https://github.com/Appllama/appllama-skills"
   },
   {
     "name": "100x-engineer-skill",
     "by": "DeadInternetStudios",
     "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
     "license": "MIT",
-    "stars": 5878,
+    "stars": 6011,
     "topic": "coding",
     "url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
+  },
+  {
+    "name": "appllama-skills",
+    "by": "Appllama",
+    "description": "A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.",
+    "license": "MIT",
+    "stars": 5903,
+    "topic": "coding",
+    "url": "https://github.com/Appllama/appllama-skills"
   },
   {
     "name": "blender-skills",
     "by": "EL4CTEO",
     "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
     "license": "MIT",
-    "stars": 5459,
+    "stars": 5586,
     "topic": "motion",
     "url": "https://github.com/EL4CTEO/blender-skills"
   },
@@ -796,7 +796,7 @@
     "by": "google-gemini",
     "description": "Skills for the Gemini API, SDK and model/agent interactions",
     "license": "Apache-2.0",
-    "stars": 5223,
+    "stars": 5253,
     "topic": "coding",
     "url": "https://github.com/google-gemini/gemini-skills"
   },
@@ -805,7 +805,7 @@
     "by": "aipoch",
     "description": "The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python/R execution and traceable artifacts for reproducible research on macOS, Windows and Linux.",
     "license": "Apache-2.0",
-    "stars": 5041,
+    "stars": 5045,
     "topic": "research",
     "url": "https://github.com/aipoch/open-science"
   },
@@ -814,7 +814,7 @@
     "by": "scenario-labs",
     "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
     "license": "MIT",
-    "stars": 4973,
+    "stars": 4990,
     "topic": "motion",
     "url": "https://github.com/scenario-labs/skills"
   },
@@ -823,7 +823,7 @@
     "by": "elvarofficial",
     "description": "A Claude Code skill that turns any machine into a 3D simulator you can take apart",
     "license": "MIT",
-    "stars": 4890,
+    "stars": 4953,
     "topic": "design",
     "url": "https://github.com/elvarofficial/teardown"
   },
@@ -832,7 +832,7 @@
     "by": "samuelgursky",
     "description": "MCP server integration for DaVinci Resolve Studio",
     "license": "MIT",
-    "stars": 4685,
+    "stars": 4702,
     "topic": "motion",
     "url": "https://github.com/samuelgursky/davinci-resolve-mcp"
   },
@@ -841,7 +841,7 @@
     "by": "UditAkhourii",
     "description": "ADHD — a skill for coding agents. Tree-of-thought with pruning, built on the Claude & Codex Agent SDK. Fans out parallel divergent thoughts under different cognitive frames, scores, prunes traps, deepens the survivors. The no-brainer skill for creative and interdisciplinary work.",
     "license": "MIT",
-    "stars": 4681,
+    "stars": 4683,
     "topic": "coding",
     "url": "https://github.com/UditAkhourii/adhd"
   },
@@ -850,7 +850,7 @@
     "by": "dexhunter",
     "description": "skill to create best prompts for generating videos with seedance2.0",
     "license": "MIT",
-    "stars": 4661,
+    "stars": 4671,
     "topic": "motion",
     "url": "https://github.com/dexhunter/seedance2-skill"
   },
@@ -859,7 +859,7 @@
     "by": "t3dotgg",
     "description": "The agent skills I use every day. Works with Claude Code and Codex.",
     "license": "MIT",
-    "stars": 4610,
+    "stars": 4619,
     "topic": "coding",
     "url": "https://github.com/t3dotgg/tstack"
   },
@@ -868,7 +868,7 @@
     "by": "oil-oil",
     "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。",
     "license": "MIT",
-    "stars": 4505,
+    "stars": 4531,
     "topic": "design",
     "url": "https://github.com/oil-oil/oil-ui"
   },
@@ -877,7 +877,7 @@
     "by": "plannotator",
     "description": "Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams.",
     "license": "MIT",
-    "stars": 4416,
+    "stars": 4422,
     "topic": "design",
     "url": "https://github.com/plannotator/effective-html"
   },
@@ -886,16 +886,25 @@
     "by": "NVIDIA",
     "description": "Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.",
     "license": "Apache-2.0",
-    "stars": 4411,
+    "stars": 4418,
     "topic": "coding",
     "url": "https://github.com/NVIDIA/skills"
+  },
+  {
+    "name": "motion-design-skill",
+    "by": "LottieFiles",
+    "description": "Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI",
+    "license": "MIT",
+    "stars": 4399,
+    "topic": "motion",
+    "url": "https://github.com/LottieFiles/motion-design-skill"
   },
   {
     "name": "notfair-plugin",
     "by": "nowork-studio",
     "description": "Open-source SEO, GEO, and marketing skills for AI agents.",
     "license": "MIT",
-    "stars": 4389,
+    "stars": 4393,
     "topic": "marketing",
     "url": "https://github.com/nowork-studio/notfair-plugin"
   },
@@ -904,25 +913,16 @@
     "by": "Jakeschincariol",
     "description": "Eleven free Claude skills that run a LinkedIn account: posts off 21 hook formulas, comments, replies, profile score, weekly plan, and a humanizer that strips the AI fingerprint and scores the draft before it goes out.",
     "license": "MIT",
-    "stars": 4357,
+    "stars": 4371,
     "topic": "marketing",
     "url": "https://github.com/Jakeschincariol/linkedin-agent-skill"
-  },
-  {
-    "name": "motion-design-skill",
-    "by": "LottieFiles",
-    "description": "Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI",
-    "license": "MIT",
-    "stars": 4353,
-    "topic": "motion",
-    "url": "https://github.com/LottieFiles/motion-design-skill"
   },
   {
     "name": "one-skill-to-rule-them-all",
     "by": "rebelytics",
     "description": "The meta-skill that improves your skills, including itself. Turns the corrections, judgement calls and repeated workflows of your sessions (autonomous or human-led) into small skill updates and new skill candidates, each with its evidence and reason. Nothing touches a skill until you approve it. Augmented Expertise in practice. CC BY 4.0.",
     "license": "CC-BY-4.0",
-    "stars": 4146,
+    "stars": 4153,
     "topic": "coding",
     "url": "https://github.com/rebelytics/one-skill-to-rule-them-all"
   },
@@ -931,7 +931,7 @@
     "by": "samber",
     "description": "🧑‍🎨 A collection of Golang agentic skills that works",
     "license": "MIT",
-    "stars": 4118,
+    "stars": 4120,
     "topic": "coding",
     "url": "https://github.com/samber/cc-skills-golang"
   },
@@ -940,7 +940,7 @@
     "by": "Nanako0129",
     "description": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture repair for fiction, venue-matched rules for professional prose. Based on StoryScope (arXiv:2604.03136).",
     "license": "MIT",
-    "stars": 4077,
+    "stars": 4079,
     "topic": "writing",
     "url": "https://github.com/Nanako0129/sepia"
   },
@@ -949,7 +949,7 @@
     "by": "bergside",
     "description": "List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex, Cursor, and other AI tools",
     "license": "MIT",
-    "stars": 3976,
+    "stars": 3995,
     "topic": "design",
     "url": "https://github.com/bergside/awesome-design-skills"
   },
@@ -958,7 +958,7 @@
     "by": "davepoon",
     "description": "A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and OpenClaw",
     "license": "MIT",
-    "stars": 3850,
+    "stars": 3851,
     "topic": "more",
     "url": "https://github.com/davepoon/buildwithclaude"
   },
@@ -967,7 +967,7 @@
     "by": "yanliudesign",
     "description": "One-ink editorial print image skill — warm paper, halftone photography, active negative space, and restrained typography.",
     "license": "MIT",
-    "stars": 3807,
+    "stars": 3815,
     "topic": "design",
     "url": "https://github.com/yanliudesign/mono-color-skill"
   },
@@ -981,47 +981,47 @@
     "url": "https://github.com/gotalab/cc-sdd"
   },
   {
-    "name": "axton-obsidian-visual-skills",
-    "by": "axtonliu",
-    "description": "Visual Skills Pack for Obsidian: generate Canvas, Excalidraw, and Mermaid diagrams from text with Claude Code",
-    "license": "MIT",
-    "stars": 3698,
-    "topic": "research",
-    "url": "https://github.com/axtonliu/axton-obsidian-visual-skills"
-  },
-  {
     "name": "reanimate",
     "by": "NiazMorshed2007",
     "description": "A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.",
     "license": "MIT",
-    "stars": 3663,
+    "stars": 3701,
     "topic": "motion",
     "url": "https://github.com/NiazMorshed2007/reanimate"
   },
   {
-    "name": "finance-skills",
-    "by": "himself65",
-    "description": "A collection of skills for AI financial analysis.",
+    "name": "axton-obsidian-visual-skills",
+    "by": "axtonliu",
+    "description": "Visual Skills Pack for Obsidian: generate Canvas, Excalidraw, and Mermaid diagrams from text with Claude Code",
     "license": "MIT",
-    "stars": 3661,
+    "stars": 3700,
     "topic": "research",
-    "url": "https://github.com/himself65/finance-skills"
+    "url": "https://github.com/axtonliu/axton-obsidian-visual-skills"
   },
   {
     "name": "bang-motion",
     "by": "bangtutorial",
     "description": "Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer styles that move like video, not slides. Single index.html output. Works with Claude Code, Codex, Gemini CLI, Cursor.",
     "license": "MIT",
-    "stars": 3650,
+    "stars": 3678,
     "topic": "motion",
     "url": "https://github.com/bangtutorial/bang-motion"
+  },
+  {
+    "name": "finance-skills",
+    "by": "himself65",
+    "description": "A collection of skills for AI financial analysis.",
+    "license": "MIT",
+    "stars": 3663,
+    "topic": "research",
+    "url": "https://github.com/himself65/finance-skills"
   },
   {
     "name": "ResumeSkills",
     "by": "Paramchoudhary",
     "description": "A collection of AI agent skills focused on resume optimization, job applications, and career development. Built for job seekers, career changers, and professionals who want Claude Code to help with resume writing, ATS optimization, interview prep, and strategic job search.",
     "license": "MIT",
-    "stars": 3548,
+    "stars": 3559,
     "topic": "writing",
     "url": "https://github.com/Paramchoudhary/ResumeSkills"
   },
@@ -1030,7 +1030,7 @@
     "by": "Alisa0808",
     "description": "Turn one topic into a finished Vox-style paper-collage explainer/ad video — automated end to end on Atlas Cloud + ffmpeg. An agent skill.",
     "license": "MIT",
-    "stars": 3510,
+    "stars": 3524,
     "topic": "motion",
     "url": "https://github.com/Alisa0808/vox-director"
   },
@@ -1039,7 +1039,7 @@
     "by": "erkamyaman",
     "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
     "license": "MIT",
-    "stars": 3475,
+    "stars": 3508,
     "topic": "design",
     "url": "https://github.com/erkamyaman/unslop-anything"
   },
@@ -1048,7 +1048,7 @@
     "by": "ciembor",
     "description": "AGENTS.md rules / skills for AI coding agents: Codex, Cursor & Claude Code. Inspired by Clean Code, Refactoring, DDD, Clean Architecture and DDIA programming books.",
     "license": "MIT",
-    "stars": 3473,
+    "stars": 3480,
     "topic": "coding",
     "url": "https://github.com/ciembor/agent-rules-books"
   },
@@ -1057,7 +1057,7 @@
     "by": "lackeyjb",
     "description": "General-purpose Playwright automation for coding agents",
     "license": "MIT",
-    "stars": 3358,
+    "stars": 3360,
     "topic": "coding",
     "url": "https://github.com/lackeyjb/playwright-skill"
   },
@@ -1066,7 +1066,7 @@
     "by": "microsoft",
     "description": "Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground Coding Agents",
     "license": "MIT",
-    "stars": 3327,
+    "stars": 3329,
     "topic": "coding",
     "url": "https://github.com/microsoft/skills"
   },
@@ -1084,7 +1084,7 @@
     "by": "signerlabs",
     "description": "Agent skills and an AI-native SwiftUI component library for iOS apps: animations, Metal shaders, charts, components and full-stack modules your coding agent can build from.",
     "license": "MIT",
-    "stars": 3296,
+    "stars": 3298,
     "topic": "coding",
     "url": "https://github.com/signerlabs/ShipSwift"
   },
@@ -1093,34 +1093,34 @@
     "by": "Forward-Future",
     "description": "A library of practical AI-agent loops and an installable skill for finding, adapting, and designing repeatable agent workflows.",
     "license": "MIT",
-    "stars": 3283,
+    "stars": 3286,
     "topic": "coding",
     "url": "https://github.com/Forward-Future/loopy"
-  },
-  {
-    "name": "aaron-marketing-skills",
-    "by": "aaron-he-zhu",
-    "description": "120 marketing skills as an AI marketing staff — plugin, portable skills, or an 8-bot team across 7 disciplines (narrative, SEO/GEO, social, email, paid, influencer, launch) on one contract, with 8 auditor gates: TALE · CORE-EEAT · CITE · ECHO · SEND · ROAS · STAR · RAMP.",
-    "license": "Apache-2.0",
-    "stars": 3253,
-    "topic": "marketing",
-    "url": "https://github.com/aaron-he-zhu/aaron-marketing-skills"
   },
   {
     "name": "skills",
     "by": "wondelai",
     "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
     "license": "MIT",
-    "stars": 3250,
+    "stars": 3280,
     "topic": "marketing",
     "url": "https://github.com/wondelai/skills"
+  },
+  {
+    "name": "aaron-marketing-skills",
+    "by": "aaron-he-zhu",
+    "description": "120 marketing skills as an AI marketing staff — plugin, portable skills, or an 8-bot team across 7 disciplines (narrative, SEO/GEO, social, email, paid, influencer, launch) on one contract, with 8 auditor gates: TALE · CORE-EEAT · CITE · ECHO · SEND · ROAS · STAR · RAMP.",
+    "license": "Apache-2.0",
+    "stars": 3255,
+    "topic": "marketing",
+    "url": "https://github.com/aaron-he-zhu/aaron-marketing-skills"
   },
   {
     "name": "agent-skills",
     "by": "supabase",
     "description": "Agent Skills to help developers using AI agents with Supabase",
     "license": "MIT",
-    "stars": 3219,
+    "stars": 3225,
     "topic": "coding",
     "url": "https://github.com/supabase/agent-skills"
   },
@@ -1129,7 +1129,7 @@
     "by": "addyosmani",
     "description": "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.",
     "license": "MIT",
-    "stars": 3190,
+    "stars": 3192,
     "topic": "coding",
     "url": "https://github.com/addyosmani/web-quality-skills"
   },
@@ -1138,7 +1138,7 @@
     "by": "caru-ini",
     "description": "Agent skill: describe your stack in a sentence, get an architecture diagram with official logos",
     "license": "MIT",
-    "stars": 3175,
+    "stars": 3189,
     "topic": "design",
     "url": "https://github.com/caru-ini/stack-diagram"
   },
@@ -1147,7 +1147,7 @@
     "by": "zubair-trabzada",
     "description": "AI Marketing Suite for Claude Code. 15 marketing skills with parallel subagents — audit any website, generate copy, email sequences, ad campaigns, content calendars, competitive intelligence, and client-ready PDF reports.",
     "license": "MIT",
-    "stars": 3009,
+    "stars": 3012,
     "topic": "marketing",
     "url": "https://github.com/zubair-trabzada/ai-marketing-claude"
   },
@@ -1156,7 +1156,7 @@
     "by": "Haojae",
     "description": "SciPilot Skills family - Publication-grade scientific figure copilot for Claude Code",
     "license": "MIT",
-    "stars": 3007,
+    "stars": 3008,
     "topic": "research",
     "url": "https://github.com/Haojae/scipilot-figure-skill"
   },
@@ -1165,7 +1165,7 @@
     "by": "digitalsamba",
     "description": "Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents",
     "license": "MIT",
-    "stars": 2993,
+    "stars": 2998,
     "topic": "motion",
     "url": "https://github.com/digitalsamba/agent-video-toolkit"
   },
@@ -1174,7 +1174,7 @@
     "by": "jeremylongshore",
     "description": "Model-agnostic agent-skills platform with a harness-free canonical layer, verified adapters, and the ccpi package manager. Explore at tonsofskills.com.",
     "license": "MIT",
-    "stars": 2988,
+    "stars": 2990,
     "topic": "more",
     "url": "https://github.com/jeremylongshore/tons-of-skills-marketplace"
   },
@@ -1183,16 +1183,25 @@
     "by": "dominikmartn",
     "description": "A Claude Code skill for generating UI in the Nothing design language. Monochrome, typographic, industrial.",
     "license": "MIT",
-    "stars": 2931,
+    "stars": 2933,
     "topic": "design",
     "url": "https://github.com/dominikmartn/nothing-design-skill"
+  },
+  {
+    "name": "Papermorph",
+    "by": "DozenTwelve",
+    "description": "An AI skill that turns books into animated, narrated, interactive web experiences",
+    "license": "MIT",
+    "stars": 2907,
+    "topic": "motion",
+    "url": "https://github.com/DozenTwelve/Papermorph"
   },
   {
     "name": "awesome-claude-code-toolkit",
     "by": "rohitg00",
     "description": "The most comprehensive toolkit for Claude Code -- 135 agents, 35 curated skills, 42 commands, 176+ plugins, 20 hooks, 15 rules, 7 templates, 14 MCP configs, 26 companion apps, 52 ecosystem entries, and more.",
     "license": "Apache-2.0",
-    "stars": 2903,
+    "stars": 2904,
     "topic": "more",
     "url": "https://github.com/rohitg00/awesome-claude-code-toolkit"
   },
@@ -1201,25 +1210,16 @@
     "by": "Astro-Han",
     "description": "Agent Skills-compatible LLM wiki for Claude Code, Cursor, and Codex. Build a Karpathy-style knowledge base from raw sources, citations, and linting.",
     "license": "MIT",
-    "stars": 2893,
+    "stars": 2902,
     "topic": "research",
     "url": "https://github.com/Astro-Han/karpathy-llm-wiki"
-  },
-  {
-    "name": "Papermorph",
-    "by": "DozenTwelve",
-    "description": "An AI skill that turns books into animated, narrated, interactive web experiences",
-    "license": "MIT",
-    "stars": 2883,
-    "topic": "motion",
-    "url": "https://github.com/DozenTwelve/Papermorph"
   },
   {
     "name": "pixel2motion",
     "by": "nolangz",
     "description": "AI logo animation skill: turn raster logos into smooth SVG animation, animated HTML demos, GIF/video previews, and motion QA evidence.",
     "license": "MIT",
-    "stars": 2782,
+    "stars": 2784,
     "topic": "motion",
     "url": "https://github.com/nolangz/pixel2motion"
   },
@@ -1228,7 +1228,7 @@
     "by": "softaworks",
     "description": "A curated collection of skills for AI coding agents. Skills are packaged instructions and scripts that extend agent capabilities across development, documentation, planning, and professional workflows.",
     "license": "MIT",
-    "stars": 2759,
+    "stars": 2761,
     "topic": "more",
     "url": "https://github.com/softaworks/agent-toolkit"
   },
@@ -1246,34 +1246,34 @@
     "by": "amElnagdy",
     "description": "Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.",
     "license": "MIT",
-    "stars": 2726,
+    "stars": 2737,
     "topic": "coding",
     "url": "https://github.com/amElnagdy/delegate-skills"
-  },
-  {
-    "name": "pi-skills",
-    "by": "badlogic",
-    "description": "Skills for pi coding agent (compatible with Claude Code and Codex CLI)",
-    "license": "MIT",
-    "stars": 2690,
-    "topic": "coding",
-    "url": "https://github.com/badlogic/pi-skills"
   },
   {
     "name": "Deep-Research-skills",
     "by": "Weizhena",
     "description": "Structured deep research skill for Claude Code/Open Code/Codex with human-in-the-loop control",
     "license": "MIT",
-    "stars": 2689,
+    "stars": 2695,
     "topic": "research",
     "url": "https://github.com/Weizhena/Deep-Research-skills"
+  },
+  {
+    "name": "pi-skills",
+    "by": "badlogic",
+    "description": "Skills for pi coding agent (compatible with Claude Code and Codex CLI)",
+    "license": "MIT",
+    "stars": 2691,
+    "topic": "coding",
+    "url": "https://github.com/badlogic/pi-skills"
   },
   {
     "name": "learning-opportunities",
     "by": "DrCatHicks",
     "description": "A Claude or Codex skill for deliberate skill development during AI-assisted coding",
     "license": "CC-BY-4.0",
-    "stars": 2628,
+    "stars": 2631,
     "topic": "research",
     "url": "https://github.com/DrCatHicks/learning-opportunities"
   },
@@ -1282,7 +1282,7 @@
     "by": "cbrock84",
     "description": "An agent organization structured as a company — 15+ departments, 125+ skills, each independently installable, citing the standards and regulators that settle the question. Runs in Claude Code and ChatGPT.",
     "license": "MIT",
-    "stars": 2617,
+    "stars": 2622,
     "topic": "more",
     "url": "https://github.com/cbrock84/headcount"
   },
@@ -1291,9 +1291,18 @@
     "by": "deusyu",
     "description": "An Agent Skill for Claude Code, Codex, Cursor, OpenClaw and other Agent Skills–compatible agents that translates entire books (PDF/DOCX/EPUB) into any language using parallel subagents.",
     "license": "MIT",
-    "stars": 2550,
+    "stars": 2553,
     "topic": "writing",
     "url": "https://github.com/deusyu/translate-book"
+  },
+  {
+    "name": "rederive",
+    "by": "EricJujianZou",
+    "description": "Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo, so you re-derive its design decisions yourself. It also works on open source repos you want to learn.",
+    "license": "MIT",
+    "stars": 2471,
+    "topic": "coding",
+    "url": "https://github.com/EricJujianZou/rederive"
   },
   {
     "name": "agents-best-practices",
@@ -1305,20 +1314,20 @@
     "url": "https://github.com/DenisSergeevitch/agents-best-practices"
   },
   {
-    "name": "rederive",
-    "by": "EricJujianZou",
-    "description": "Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo, so you re-derive its design decisions yourself. It also works on open source repos you want to learn.",
+    "name": "claude-animation-skills",
+    "by": "artemnovitckii",
+    "description": "Eleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoon explainer, Kurzgesagt-style space, Dan Koe line art, stick figure, minimal line art, 3D map route, exploded view, line graph.",
     "license": "MIT",
-    "stars": 2424,
-    "topic": "coding",
-    "url": "https://github.com/EricJujianZou/rederive"
+    "stars": 2408,
+    "topic": "motion",
+    "url": "https://github.com/artemnovitckii/claude-animation-skills"
   },
   {
     "name": "code-review-skill",
     "by": "awesome-skills",
     "description": "A comprehensive code review skill for Claude Code, covering React 19, Vue 3, Rust, TypeScript, TanStack Query v5, and more.",
     "license": "MIT",
-    "stars": 2392,
+    "stars": 2398,
     "topic": "coding",
     "url": "https://github.com/awesome-skills/code-review-skill"
   },
@@ -1327,7 +1336,7 @@
     "by": "appeeky",
     "description": "AI agent skills for App Store Optimization (ASO) and app marketing. Built for indie developers, app marketers, and growth teams who want Cursor, Claude Code, or any Agent Skills-compatible AI assistant to help with keyword research, metadata optimization, competitor analysis, and app growth.",
     "license": "MIT",
-    "stars": 2391,
+    "stars": 2398,
     "topic": "marketing",
     "url": "https://github.com/appeeky/aso-skills"
   },
@@ -1336,18 +1345,9 @@
     "by": "Illyism",
     "description": "30 open-source SEO skills (SKILL.md) for Claude Code, Cursor, Codex & AI agents: technical SEO roasts, Ahrefs & DataForSEO SERP workflows, first-hand proof KBs, backlinks & GEO.",
     "license": "MIT",
-    "stars": 2360,
+    "stars": 2362,
     "topic": "marketing",
     "url": "https://github.com/Illyism/seo-skills"
-  },
-  {
-    "name": "claude-animation-skills",
-    "by": "artemnovitckii",
-    "description": "Eleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoon explainer, Kurzgesagt-style space, Dan Koe line art, stick figure, minimal line art, 3D map route, exploded view, line graph.",
-    "license": "MIT",
-    "stars": 2346,
-    "topic": "motion",
-    "url": "https://github.com/artemnovitckii/claude-animation-skills"
   },
   {
     "name": "fable-method",
@@ -1372,34 +1372,34 @@
     "by": "DreambigOu",
     "description": "ELI5 — A Claude Code skill that explains anything to anyone: kids, managers, engineers, parents. Adapts tone, vocabulary, and analogies to match the audience.",
     "license": "MIT",
-    "stars": 2288,
+    "stars": 2294,
     "topic": "research",
     "url": "https://github.com/DreambigOu/ELI5"
-  },
-  {
-    "name": "agent-master-skills",
-    "by": "LeoYeAI",
-    "description": "🧠 Curated collection of 2700+ best agent skills — AI, coding, marketing, design, finance and more. Harness-agnostic: works with Claude Code, Codex, Cursor, Gemini CLI, OpenClaw, Hermes and any Agent Skills runtime. Refreshed daily by MyClaw.ai — Powered by MyClaw.ai",
-    "license": "MIT",
-    "stars": 2253,
-    "topic": "more",
-    "url": "https://github.com/LeoYeAI/agent-master-skills"
   },
   {
     "name": "BeautifulRust",
     "by": "morganlinton",
     "description": "Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini CLI.",
     "license": "MIT",
-    "stars": 2246,
+    "stars": 2257,
     "topic": "coding",
     "url": "https://github.com/morganlinton/BeautifulRust"
+  },
+  {
+    "name": "agent-master-skills",
+    "by": "LeoYeAI",
+    "description": "🧠 Curated collection of 2700+ best agent skills — AI, coding, marketing, design, finance and more. Harness-agnostic: works with Claude Code, Codex, Cursor, Gemini CLI, OpenClaw, Hermes and any Agent Skills runtime. Refreshed daily by MyClaw.ai — Powered by MyClaw.ai",
+    "license": "MIT",
+    "stars": 2255,
+    "topic": "more",
+    "url": "https://github.com/LeoYeAI/agent-master-skills"
   },
   {
     "name": "bama",
     "by": "daveebbelaar",
     "description": "BAMA: Build Any Mac App. Agent skills to research, clone, design, build, optimize, and test native macOS apps with Swift and SwiftUI.",
     "license": "MIT",
-    "stars": 2241,
+    "stars": 2249,
     "topic": "coding",
     "url": "https://github.com/daveebbelaar/bama"
   },
@@ -1408,9 +1408,18 @@
     "by": "danielwh2",
     "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
     "license": "MIT",
-    "stars": 2142,
+    "stars": 2187,
     "topic": "motion",
     "url": "https://github.com/danielwh2/sprite-stacking"
+  },
+  {
+    "name": "motionmaxxing",
+    "by": "Tejashmakwana",
+    "description": "Looksmaxxing for motion graphics. An agent skill that turns AI slop videos into films that look made by a motion designer.",
+    "license": "Apache-2.0",
+    "stars": 2078,
+    "topic": "motion",
+    "url": "https://github.com/Tejashmakwana/motionmaxxing"
   },
   {
     "name": "product-engineer-skills",
@@ -1422,20 +1431,11 @@
     "url": "https://github.com/Trystan-SA/product-engineer-skills"
   },
   {
-    "name": "motionmaxxing",
-    "by": "Tejashmakwana",
-    "description": "Looksmaxxing for motion graphics. An agent skill that turns AI slop videos into films that look made by a motion designer.",
-    "license": "Apache-2.0",
-    "stars": 2053,
-    "topic": "motion",
-    "url": "https://github.com/Tejashmakwana/motionmaxxing"
-  },
-  {
     "name": "kicad-happy",
     "by": "aklofas",
     "description": "AI coding agent skills for KiCad electronics design. Works with Claude Code and OpenAI Codex. Analyze schematics, review PCB layouts, EMC pre-compliance, SPICE simulation, download datasheets, source components, and prep boards for fabrication.",
     "license": "MIT",
-    "stars": 1970,
+    "stars": 1979,
     "topic": "coding",
     "url": "https://github.com/aklofas/kicad-happy"
   },
@@ -1453,7 +1453,7 @@
     "by": "juliobsz",
     "description": "An agent skill that builds award-caliber websites from one line",
     "license": "MIT",
-    "stars": 1887,
+    "stars": 1905,
     "topic": "design",
     "url": "https://github.com/juliobsz/skills"
   },
@@ -1462,27 +1462,27 @@
     "by": "Gabberflast",
     "description": "A Claude Skill for creating academic presentations (conference talks, seminar slides, thesis defenses, grant briefings). Enforces action titles, structured argument, exhibit discipline, citation standards, and communication-first design. Works alongside Anthropic's built-in PPTX skill.",
     "license": "MIT",
-    "stars": 1837,
+    "stars": 1839,
     "topic": "research",
     "url": "https://github.com/Gabberflast/academic-pptx-skill"
-  },
-  {
-    "name": "resume-template",
-    "by": "devcelio",
-    "description": "Agent skills plugin to write, tailor and compile ATS-friendly LaTeX resumes.",
-    "license": "Apache-2.0",
-    "stars": 1797,
-    "topic": "writing",
-    "url": "https://github.com/devcelio/resume-template"
   },
   {
     "name": "cc-thinking-skills",
     "by": "tjboudreaux",
     "description": "28 eval-informed mental models and critical-thinking skills for Claude Code, GitHub Copilot, Codex, Cursor, and other Agent Skills-compatible tools",
     "license": "MIT",
-    "stars": 1796,
+    "stars": 1805,
     "topic": "research",
     "url": "https://github.com/tjboudreaux/cc-thinking-skills"
+  },
+  {
+    "name": "resume-template",
+    "by": "devcelio",
+    "description": "Agent skills plugin to write, tailor and compile ATS-friendly LaTeX resumes.",
+    "license": "Apache-2.0",
+    "stars": 1801,
+    "topic": "writing",
+    "url": "https://github.com/devcelio/resume-template"
   },
   {
     "name": "video-podcast-maker",
@@ -1503,6 +1503,24 @@
     "url": "https://github.com/AvdLee/Swift-Concurrency-Agent-Skill"
   },
   {
+    "name": "claude-remotion-skill",
+    "by": "haidrrrry",
+    "description": "Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI video editing, B-roll, captions, sound design — from one prompt.",
+    "license": "MIT",
+    "stars": 1731,
+    "topic": "motion",
+    "url": "https://github.com/haidrrrry/claude-remotion-skill"
+  },
+  {
+    "name": "cinematic-skill",
+    "by": "Moh4696",
+    "description": "Agent skill for narrated cinematic films built entirely from code.",
+    "license": "MIT",
+    "stars": 1730,
+    "topic": "motion",
+    "url": "https://github.com/Moh4696/cinematic-skill"
+  },
+  {
     "name": "agent-skills",
     "by": "callstackincubator",
     "description": "A collection of agent-optimized React Native skills for AI coding assistants.",
@@ -1510,6 +1528,15 @@
     "stars": 1726,
     "topic": "coding",
     "url": "https://github.com/callstackincubator/agent-skills"
+  },
+  {
+    "name": "3dviz-pro-max",
+    "by": "viettranx",
+    "description": "Agent skill for creative 3D visualization: turn an idea into a Three.js/Blender scene worth exploring. Claude Code + Codex plugin, 223 recipes, 440 knowledge records, 22 proved kits, 37 runnable studies.",
+    "license": "MIT",
+    "stars": 1709,
+    "topic": "motion",
+    "url": "https://github.com/viettranx/3dviz-pro-max"
   },
   {
     "name": "azure-skills",
@@ -1521,47 +1548,20 @@
     "url": "https://github.com/microsoft/azure-skills"
   },
   {
-    "name": "3dviz-pro-max",
-    "by": "viettranx",
-    "description": "Agent skill for creative 3D visualization: turn an idea into a Three.js/Blender scene worth exploring. Claude Code + Codex plugin, 223 recipes, 440 knowledge records, 22 proved kits, 37 runnable studies.",
-    "license": "MIT",
-    "stars": 1697,
-    "topic": "motion",
-    "url": "https://github.com/viettranx/3dviz-pro-max"
-  },
-  {
-    "name": "claude-remotion-skill",
-    "by": "haidrrrry",
-    "description": "Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI video editing, B-roll, captions, sound design — from one prompt.",
-    "license": "MIT",
-    "stars": 1695,
-    "topic": "motion",
-    "url": "https://github.com/haidrrrry/claude-remotion-skill"
-  },
-  {
     "name": "claude-code-settings",
     "by": "feiskyer",
     "description": "Curated skills, sub-agents, and config templates that supercharge Claude Code — research, image gen, GitHub automation & more.",
     "license": "MIT",
-    "stars": 1694,
+    "stars": 1695,
     "topic": "more",
     "url": "https://github.com/feiskyer/claude-code-settings"
-  },
-  {
-    "name": "cinematic-skill",
-    "by": "Moh4696",
-    "description": "Agent skill for narrated cinematic films built entirely from code.",
-    "license": "MIT",
-    "stars": 1674,
-    "topic": "motion",
-    "url": "https://github.com/Moh4696/cinematic-skill"
   },
   {
     "name": "golive-skill",
     "by": "mikehasa",
     "description": "Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: detect → plan → approve → apply → verify. No GoLive account, backend or telemetry.",
     "license": "MIT",
-    "stars": 1674,
+    "stars": 1676,
     "topic": "coding",
     "url": "https://github.com/mikehasa/golive-skill"
   },
@@ -1570,16 +1570,25 @@
     "by": "nexscope-ai",
     "description": "E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics for online sellers across Amazon, Shopify, Etsy, TikTok Shop, and all platforms.",
     "license": "MIT",
-    "stars": 1668,
+    "stars": 1672,
     "topic": "marketing",
     "url": "https://github.com/nexscope-ai/eCommerce-Skills"
+  },
+  {
+    "name": "pm-claude-skills",
+    "by": "mohitagw15856",
+    "description": "1,310 professional Agent Skills for Claude, Claude Duet, ChatGPT, Gemini, Cursor & Codex: PRDs, postmortems, leases, medical bills, payroll checks, morning briefs. 21 skills built for always-on agents like Claude Duet. Plain markdown, MIT, in Anthropic's plugin directory. Free in-browser or npx pm-claude-skills add.",
+    "license": "MIT",
+    "stars": 1663,
+    "topic": "marketing",
+    "url": "https://github.com/mohitagw15856/pm-claude-skills"
   },
   {
     "name": "awesome-codex-plugins",
     "by": "hashgraph-online",
     "description": "A curated list of awesome OpenAI Codex / ChatGPT plugins, skills, and resources. The #1 Codex Marketplace. See live plugins at: https://hol.org/plugins/best-codex-plugins",
     "license": "Apache-2.0",
-    "stars": 1662,
+    "stars": 1663,
     "topic": "more",
     "url": "https://github.com/hashgraph-online/awesome-codex-plugins"
   },
@@ -1593,20 +1602,11 @@
     "url": "https://github.com/hamen/material-3-skill"
   },
   {
-    "name": "pm-claude-skills",
-    "by": "mohitagw15856",
-    "description": "1,310 professional Agent Skills for Claude, Claude Duet, ChatGPT, Gemini, Cursor & Codex: PRDs, postmortems, leases, medical bills, payroll checks, morning briefs. 21 skills built for always-on agents like Claude Duet. Plain markdown, MIT, in Anthropic's plugin directory. Free in-browser or npx pm-claude-skills add.",
-    "license": "MIT",
-    "stars": 1658,
-    "topic": "marketing",
-    "url": "https://github.com/mohitagw15856/pm-claude-skills"
-  },
-  {
     "name": "launch-your-agent",
     "by": "anthropics",
     "description": "Claude Code skills that take a founder from idea to a live Claude Managed Agent: interview, scope a v0, launch in their own account, grade it, iterate, and schedule it",
     "license": "Apache-2.0",
-    "stars": 1639,
+    "stars": 1643,
     "topic": "coding",
     "url": "https://github.com/anthropics/launch-your-agent"
   },
@@ -1615,16 +1615,25 @@
     "by": "RefoundAI",
     "description": "86 product management skills from Lenny's Podcast for Claude Code and AI agents. Hiring, user research, strategy, shipping, and more.",
     "license": "MIT",
-    "stars": 1620,
+    "stars": 1621,
     "topic": "marketing",
     "url": "https://github.com/RefoundAI/lenny-skills"
+  },
+  {
+    "name": "line-art-animation",
+    "by": "JDhruv14",
+    "description": "A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.",
+    "license": "MIT",
+    "stars": 1619,
+    "topic": "motion",
+    "url": "https://github.com/JDhruv14/line-art-animation"
   },
   {
     "name": "brooks-lint",
     "by": "hyhmrright",
     "description": "Portable AI code quality reviews for Codex, Cursor, Copilot and other coding agents: Agent Skills for architecture, technical debt, tests, remediation and optional Lean 4 proofs and counterexamples for supported contracts.",
     "license": "MIT",
-    "stars": 1612,
+    "stars": 1613,
     "topic": "coding",
     "url": "https://github.com/hyhmrright/brooks-lint"
   },
@@ -1638,20 +1647,11 @@
     "url": "https://github.com/imxv/Pretty-mermaid-skills"
   },
   {
-    "name": "line-art-animation",
-    "by": "JDhruv14",
-    "description": "A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.",
-    "license": "MIT",
-    "stars": 1603,
-    "topic": "motion",
-    "url": "https://github.com/JDhruv14/line-art-animation"
-  },
-  {
     "name": "COG-second-brain",
     "by": "huytieu",
     "description": "Self-evolving second brain with 35 AI skills, 10 agents, and people CRM. Closed-loop harness: a V-model verification lifecycle where the worker never grades its own homework. Plus paired anti-slop design skills for marketing and product UI. Works with Claude Code, Cursor, Kiro, Gemini CLI, Codex.",
     "license": "MIT",
-    "stars": 1572,
+    "stars": 1573,
     "topic": "research",
     "url": "https://github.com/huytieu/COG-second-brain"
   },
@@ -1660,7 +1660,7 @@
     "by": "daymade",
     "description": "Professional Claude Code skills marketplace featuring production-ready skills for enhanced development workflows.",
     "license": "MIT",
-    "stars": 1567,
+    "stars": 1568,
     "topic": "more",
     "url": "https://github.com/daymade/claude-code-skills"
   },
@@ -1669,7 +1669,7 @@
     "by": "dzhng",
     "description": "Reusable AI agent skills for growing software farms: explore ideas, write specs, let agents build unattended, then curate what grew — weed, prune, and review. Works with Claude Code, Codex, and other skill-compatible agents.",
     "license": "MIT",
-    "stars": 1540,
+    "stars": 1541,
     "topic": "coding",
     "url": "https://github.com/dzhng/skills"
   },
@@ -1678,7 +1678,7 @@
     "by": "lishix520",
     "description": "Systematic framework for planning and writing academic papers using Claude Code. Includes strategist (planning) and composer (writing) skills with quality checkpoints.",
     "license": "MIT",
-    "stars": 1529,
+    "stars": 1530,
     "topic": "research",
     "url": "https://github.com/lishix520/academic-paper-skills"
   },
@@ -1687,7 +1687,7 @@
     "by": "freshtechbro",
     "description": "A comprehensive collection of Claude Code skills for modern web development, specializing in 3D graphics, animation, and interactive web experiences.",
     "license": "MIT",
-    "stars": 1523,
+    "stars": 1529,
     "topic": "design",
     "url": "https://github.com/freshtechbro/claudedesignskills"
   },
@@ -1696,7 +1696,7 @@
     "by": "echris6",
     "description": "Claude Code skill kit for premium AI-assisted business videos: independent critic loop, motion principles from 28 launch films, quality bar, sound design, business offers, Three.js patterns, scripts",
     "license": "MIT",
-    "stars": 1509,
+    "stars": 1510,
     "topic": "motion",
     "url": "https://github.com/echris6/motion-video-kit"
   },
@@ -1714,7 +1714,7 @@
     "by": "adithya-s-k",
     "description": "Agent skills for Manim to create 3Blue1Brown style animations.",
     "license": "MIT",
-    "stars": 1429,
+    "stars": 1431,
     "topic": "motion",
     "url": "https://github.com/adithya-s-k/manim_skill"
   },
@@ -1732,7 +1732,7 @@
     "by": "rossark0",
     "description": "Turn any SVG into a professional 60 fps animation. A Claude Code skill that brings anything drawn to life: live faces, full-body acting and whole scenes, in React Native and SwiftUI.",
     "license": "MIT",
-    "stars": 1038,
+    "stars": 1039,
     "topic": "motion",
     "url": "https://github.com/rossark0/rossark-motion-skill"
   },
@@ -1741,7 +1741,7 @@
     "by": "hetpatel-11",
     "description": "Adobe Premiere Pro MCP. Tools for AI-driven video editing via MCP, for Codex, Claude, and other MCP clients.",
     "license": "MIT",
-    "stars": 1031,
+    "stars": 1032,
     "topic": "motion",
     "url": "https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP"
   },
@@ -1750,7 +1750,7 @@
     "by": "Dakkshin",
     "description": "MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Model Context Protocol using ExtendScript.",
     "license": "MIT",
-    "stars": 997,
+    "stars": 1001,
     "topic": "motion",
     "url": "https://github.com/Dakkshin/after-effects-mcp"
   },
@@ -1759,7 +1759,7 @@
     "by": "howseen-ai",
     "description": "A Claude Code skill to make motion design videos in pure code: HTML + Playwright + ffmpeg. No After Effects, no Remotion license.",
     "license": "MIT",
-    "stars": 942,
+    "stars": 944,
     "topic": "motion",
     "url": "https://github.com/howseen-ai/claude-motion-design"
   },
@@ -1768,7 +1768,7 @@
     "by": "leancoderkavy",
     "description": "Adobe Premiere Pro MCP — independent, local-first server for supported workflows. Connect Claude, Codex, or Cursor through a local CEP bridge.",
     "license": "MIT",
-    "stars": 642,
+    "stars": 644,
     "topic": "motion",
     "url": "https://github.com/leancoderkavy/premiere-pro-mcp"
   },
@@ -1777,7 +1777,7 @@
     "by": "Moessif",
     "description": "A pure-code beat-synced showcase-video Agent Skill: HTML/Canvas/SVG/Three.js frame-by-frame + Python numpy/scipy score + FFmpeg. No generative models.",
     "license": "MIT",
-    "stars": 629,
+    "stars": 630,
     "topic": "motion",
     "url": "https://github.com/Moessif/code-video-showcase"
   },
@@ -1786,7 +1786,7 @@
     "by": "jnMetaCode",
     "description": "Claude Code Skill that turns any idea into a cinematic, model-ready video prompt — Sora · Kling · Veo · Seedance. 21 genre templates, 5-stage structure, eval-tested. Distilled from the AI short Hollywood director PJ Ace called \"one of the best short films I've seen in years.\"",
     "license": "MIT",
-    "stars": 600,
+    "stars": 601,
     "topic": "motion",
     "url": "https://github.com/jnMetaCode/ai-shortfilm-prompts"
   },
@@ -1804,7 +1804,7 @@
     "by": "lovisdotio",
     "description": "Skills for coding agents: rebuild a motion design video as looping SVG + GSAP code, checked frame by frame against the source",
     "license": "MIT",
-    "stars": 378,
+    "stars": 379,
     "topic": "motion",
     "url": "https://github.com/lovisdotio/motion2code"
   },
@@ -1831,7 +1831,7 @@
     "by": "frankxai",
     "description": "Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for web animation, programmatic video and motion QA. Installable in Claude Code, Codex, Copilot.",
     "license": "CC0-1.0",
-    "stars": 346,
+    "stars": 347,
     "topic": "motion",
     "url": "https://github.com/frankxai/awesome-motion-design-agent-skills"
   },
@@ -1849,16 +1849,16 @@
     "by": "NVIDIA",
     "description": "The GeoNeMo Toolkit turns general-purpose AI agents into Geospatial Agents. It gives them the skills, knowledge, tools and agent designs to understand and act on geospatial data.",
     "license": "Apache-2.0",
-    "stars": 290,
+    "stars": 300,
     "topic": "research",
     "url": "https://github.com/NVIDIA/GeoNeMo"
   },
   {
     "name": "video-agent-skills",
     "by": "Melvynx",
-    "description": "Free Claude Code skills to script, research and edit short-form videos. Markdown only.",
+    "description": "Free Claude Code skills to script, edit and publish your videos: Shorts, Reels, TikTok and YouTube. Own render engine, runs on your computer.",
     "license": "MIT",
-    "stars": 277,
+    "stars": 281,
     "topic": "motion",
     "url": "https://github.com/Melvynx/video-agent-skills"
   },
@@ -1867,7 +1867,7 @@
     "by": "Rylaispirit",
     "description": "AI video prompt cheat sheet & Claude Skill: cinematic camera angles, camera movement, lighting, composition, color grading for Veo 3, Kling, Sora, Runway, Midjourney. 700+ terms with Vietnamese explanations.",
     "license": "MIT",
-    "stars": 237,
+    "stars": 238,
     "topic": "motion",
     "url": "https://github.com/Rylaispirit/cinematic-video-prompt-skill"
   },
@@ -1876,7 +1876,7 @@
     "by": "Yusuke710",
     "description": "SKILL.md for creating animations with Manim.",
     "license": "MIT",
-    "stars": 235,
+    "stars": 238,
     "topic": "motion",
     "url": "https://github.com/Yusuke710/manim-skill"
   },
@@ -1912,7 +1912,7 @@
     "by": "iart-ai",
     "description": "Web animation skills for Claude Code — GSAP, SVG, Lottie, micro-interactions, page transitions, and 60fps performance, installed straight into your agent.",
     "license": "MIT",
-    "stars": 133,
+    "stars": 134,
     "topic": "motion",
     "url": "https://github.com/iart-ai/web-animation-skills"
   },

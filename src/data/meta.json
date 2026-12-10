@@ -322,6 +322,13 @@
       "license": "Apache 2.0",
       "licenseUrl": "https://github.com/AICMO/AiCMO-Marketing-Prompt-Collection/blob/main/LICENSE"
     },
+    "copilot": {
+      "name": "Awesome GitHub Copilot",
+      "by": "GitHub",
+      "url": "https://github.com/github/awesome-copilot",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/github/awesome-copilot/blob/main/LICENSE"
+    },
     "cursorrules": {
       "name": "Awesome Cursor Rules (MDC)",
       "by": "sanjeed5",

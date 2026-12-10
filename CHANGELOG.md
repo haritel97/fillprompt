@@ -4,6 +4,7 @@ Notable changes to [fillprompt.com](https://fillprompt.com) and this repository.
 
 ## Unreleased
 
+- **GitHub Copilot:** 417 text prompts from GitHub's [awesome-copilot](https://github.com/github/awesome-copilot) (MIT): 191 custom instructions (coding rules for a language, framework or task) and 226 custom agents.
 - **Plugins:** 606 Claude Code plugins (from 320) from seven marketplaces: the official one, NVIDIA, wshobson/agents, alirezarezvani/claude-skills, Trail of Bits, karanb192/claude-code-hooks and obra/superpowers-marketplace.
 - **Companies:** a Trail of Bits page with its security plugins and skills.
 - **Skills:** Trail of Bits skills and Every's Compound Engineering plugin in the community skills.

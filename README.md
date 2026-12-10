@@ -24,9 +24,9 @@ Pick one, fill in the blanks, paste it into ChatGPT, Gemini, Claude or your vide
 
 | | Count | Written for |
 |---|---:|---|
-| Image prompts | 6,318 | Nano Banana, Nano Banana Pro, GPT Image, GPT Image 1.5, GPT Image 2, GPT Image 2.5, Seedream 4.5, Seedream 5.0 Pro and any image model |
-| Video prompts | 1,894 | Seedance, Seedance 2.0 and 2.5, Wan 3.0, HappyHorse, Gemini Omni, MiniMax Hailuo 3, Grok Imagine |
-| Text prompts | 9,667 | ChatGPT, Claude, Gemini, any model (roles, system prompts, agents), sorted into 11 topics such as coding, marketing, writing and career |
+| Image prompts | 6,319 | Nano Banana, Nano Banana Pro, GPT Image, GPT Image 1.5, GPT Image 2, GPT Image 2.5, Seedream 4.5, Seedream 5.0 Pro and any image model |
+| Video prompts | 1,913 | Seedance, Seedance 2.0 and 2.5, Wan 3.0, HappyHorse, Gemini Omni, MiniMax Hailuo 3, Grok Imagine |
+| Text prompts | 10,084 | ChatGPT, Claude, Gemini, any model (roles, system prompts, agents), sorted into 11 topics such as coding, marketing, writing and career |
 | Website templates | 1,271 | Hugo, Jekyll, Astro, Next.js, Gatsby, HTML and more (links to their own repositories) |
 | MCP servers | 1,050 | Claude, Cursor, ChatGPT and other MCP clients, in 49 categories (links to their own repositories) |
 | Claude Code plugins | 606 | Claude Code, from the official marketplace, NVIDIA, Trail of Bits and four more open-source marketplaces, with install commands |
@@ -195,6 +195,7 @@ Defined in `scripts/import.mjs` (`SOURCES`) and listed on the site's Credits pag
 | [adedayoagarau/content-design-prompt-library](https://github.com/adedayoagarau/content-design-prompt-library) | MIT | text prompts (content design, UX writing) |
 | [AICMO/AiCMO-Marketing-Prompt-Collection](https://github.com/AICMO/AiCMO-Marketing-Prompt-Collection) | Apache 2.0 | text prompts (marketing) |
 | [sanjeed5/awesome-cursor-rules-mdc](https://github.com/sanjeed5/awesome-cursor-rules-mdc) | CC0 1.0 | Cursor rules (one per library or framework) |
+| [github/awesome-copilot](https://github.com/github/awesome-copilot) | MIT | GitHub Copilot custom instructions (coding rules) and custom agents |
 | [anthropics/skills](https://github.com/anthropics/skills) | per skill | links only |
 
 The Skills page also links to community skill repositories; only their names, descriptions and licenses are shown.
