@@ -6,7 +6,7 @@
     {
       "name": "fillprompt",
       "source": "./plugins/fillprompt",
-      "description": "Search 18,400+ free image, video and text prompts on fillprompt.com and fill them in for your task.",
+      "description": "Search 18,500+ free image, video and text prompts on fillprompt.com and fill them in for your task.",
       "category": "productivity",
       "homepage": "https://fillprompt.com/mcp"
     }

@@ -21,6 +21,27 @@
       "license": "Apache 2.0",
       "licenseUrl": "https://github.com/PicoTrex/Awesome-Nano-Banana-images/blob/main/LICENSE"
     },
+    "zerolugptimage": {
+      "name": "Awesome GPT Image",
+      "by": "ZeroLu",
+      "url": "https://github.com/ZeroLu/awesome-gpt-image",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/ZeroLu/awesome-gpt-image/blob/main/LICENSE"
+    },
+    "zeroluseedance": {
+      "name": "Awesome Seedance",
+      "by": "ZeroLu",
+      "url": "https://github.com/ZeroLu/awesome-seedance",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/ZeroLu/awesome-seedance/blob/main/LICENSE"
+    },
+    "zeroluseedance25": {
+      "name": "Awesome Seedance 2.5",
+      "by": "ZeroLu",
+      "url": "https://github.com/ZeroLu/awesome-seedance-2.5",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/ZeroLu/awesome-seedance-2.5/blob/main/LICENSE"
+    },
     "zerolu": {
       "name": "Awesome Nano Banana Pro",
       "by": "ZeroLu",

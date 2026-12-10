@@ -4,6 +4,7 @@ Notable changes to [fillprompt.com](https://fillprompt.com) and this repository.
 
 ## Unreleased
 
+- **ZeroLu:** 45 GPT Image 2 prompts from [awesome-gpt-image](https://github.com/ZeroLu/awesome-gpt-image) and 32 Seedance videos from [awesome-seedance](https://github.com/ZeroLu/awesome-seedance) and [awesome-seedance-2.5](https://github.com/ZeroLu/awesome-seedance-2.5) (MIT); prompts already listed from another collection are skipped.
 - **Nano Banana:** 130 image prompts from [PicoTrex/Awesome-Nano-Banana-images](https://github.com/PicoTrex/Awesome-Nano-Banana-images) (Apache 2.0), each with its result picture and credit to the X post it came from.
 - **GitHub Copilot:** 417 text prompts from GitHub's [awesome-copilot](https://github.com/github/awesome-copilot) (MIT): 191 custom instructions (coding rules for a language, framework or task) and 226 custom agents.
 - **Plugins:** 606 Claude Code plugins (from 320) from seven marketplaces: the official one, NVIDIA, wshobson/agents, alirezarezvani/claude-skills, Trail of Bits, karanb192/claude-code-hooks and obra/superpowers-marketplace.
