@@ -77,6 +77,15 @@ test('search_prompts honours model and category filters', async () => {
   for (const x of agents.results) assert.ok(x.tags.includes('agent'));
 });
 
+test('search_prompts filters text prompts by topic, and list_filters lists the topics', async () => {
+  const r = (await call('search_prompts', { type: 'text', topic: 'career', limit: 20 })).structuredContent;
+  assert.ok(r.total > 0, 'there are career prompts');
+  for (const x of r.results) assert.equal(x.topic, 'career');
+
+  const filters = (await call('list_filters', {})).structuredContent;
+  assert.ok(filters.text.topics.career > 0, 'career is listed under text topics');
+});
+
 test('get_prompt returns the full prompt, slots and credit', async () => {
   const first = (await call('search_prompts', { query: 'stickers', type: 'image', limit: 1 })).structuredContent.results[0];
   const p = (await call('get_prompt', { ref: first.url })).structuredContent;
