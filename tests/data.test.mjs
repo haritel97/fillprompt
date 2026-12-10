@@ -74,3 +74,18 @@ test('PicoTrex Nano Banana prompts have a result picture from the repository and
   }
   assert.ok(meta.sources.picotrex?.license);
 });
+
+test('ZeroLu GPT Image and Seedance prompts have a picture or clip and their source', () => {
+  const gpt = images.filter((p) => p.source === 'zerolugptimage');
+  const clips = videos.filter((v) => v.source === 'zeroluseedance' || v.source === 'zeroluseedance25');
+  assert.ok(gpt.length >= 30 && clips.length >= 20, `gpt ${gpt.length}, clips ${clips.length}`);
+  for (const p of gpt) {
+    assert.equal(p.model, 'GPT Image 2', p.slug);
+    assert.match(p.images[0], /^https:\/\//, p.slug);
+  }
+  for (const v of clips) {
+    assert.match(v.model, /^Seedance 2\.[05]$/, v.slug);
+    assert.match(v.video, /^https:\/\/github\.com\/user-attachments\/assets\/[\w-]+$/, v.slug);
+    assert.ok(v.author && v.sourceUrl, `${v.slug}: credit`);
+  }
+});

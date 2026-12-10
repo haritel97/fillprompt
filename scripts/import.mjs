@@ -43,6 +43,9 @@ const FILES = {
   'youmind.md': `${RAW}/YouMind-OpenLab/awesome-nano-banana-pro-prompts/main/README.md`,
   'zerolu.md': `${RAW}/ZeroLu/awesome-nanobanana-pro/main/README.md`,
   'picotrex.md': `${RAW}/PicoTrex/Awesome-Nano-Banana-images/main/README_en.md`,
+  'zerolu-gpt-image.md': `${RAW}/ZeroLu/awesome-gpt-image/main/README.md`,
+  'zerolu-seedance.md': `${RAW}/ZeroLu/awesome-seedance/main/README.md`,
+  'zerolu-seedance-2.5.md': `${RAW}/ZeroLu/awesome-seedance-2.5/main/README.md`,
   'freestylefly.json': `${RAW}/freestylefly/awesome-gpt-image-2/main/data/cases.json`,
   'evolink.md': `${RAW}/Evolink-AI/awesome-gpt-image-2-API-Prompts/main/README.md`,
   'learnprompt-seedance.json': `${RAW}/LearnPrompt/awesome-seedance/main/data/cases.json`,
@@ -334,6 +337,27 @@ export const SOURCES = {
     url: 'https://github.com/PicoTrex/Awesome-Nano-Banana-images',
     license: 'Apache 2.0',
     licenseUrl: 'https://github.com/PicoTrex/Awesome-Nano-Banana-images/blob/main/LICENSE',
+  },
+  zerolugptimage: {
+    name: 'Awesome GPT Image',
+    by: 'ZeroLu',
+    url: 'https://github.com/ZeroLu/awesome-gpt-image',
+    license: 'MIT',
+    licenseUrl: 'https://github.com/ZeroLu/awesome-gpt-image/blob/main/LICENSE',
+  },
+  zeroluseedance: {
+    name: 'Awesome Seedance',
+    by: 'ZeroLu',
+    url: 'https://github.com/ZeroLu/awesome-seedance',
+    license: 'MIT',
+    licenseUrl: 'https://github.com/ZeroLu/awesome-seedance/blob/main/LICENSE',
+  },
+  zeroluseedance25: {
+    name: 'Awesome Seedance 2.5',
+    by: 'ZeroLu',
+    url: 'https://github.com/ZeroLu/awesome-seedance-2.5',
+    license: 'MIT',
+    licenseUrl: 'https://github.com/ZeroLu/awesome-seedance-2.5/blob/main/LICENSE',
   },
   zerolu: {
     name: 'Awesome Nano Banana Pro',
@@ -841,6 +865,92 @@ function importPicotrex(md) {
       likes: 0,
       source: 'picotrex',
     });
+  }
+  return out;
+}
+
+/** Credit from a "Source" line in ZeroLu's READMEs: the X post and @handle, or else the name and link it gives (a blog or an article). */
+function zeroluCredit(text) {
+  const post = (text.match(/https:\/\/(?:x|twitter)\.com\/\w+\/status\/\d+[^\s)]*/) || [])[0] || '';
+  const handle = (text.match(/\[@(\w+)\]/) || [])[1] || (post.match(/(?:x|twitter)\.com\/(\w+)\/status/) || [])[1] || '';
+  if (handle) return { post, author: `@${handle}`, authorUrl: `https://x.com/${handle}` };
+  const link = text.match(/\[([^\]]+)\]\((https?:[^)\s]+)\)/);
+  const name = (text.match(/Source:\**\s*([^[*]+?)\s+-\s+\[/) || [])[1] || link?.[1] || '';
+  return { post: link?.[2] || '', author: name.trim(), authorUrl: link?.[2] || '' };
+}
+
+/**
+ * ZeroLu's GPT Image gallery: "## Section" headings, "### Title" items with the picture (alone, or the
+ * last column of a "Nano Banana 2 | GPT-Image" comparison), a ```text prompt and a Source line.
+ */
+function importZeroluGptImage(md) {
+  const repo = 'ZeroLu/awesome-gpt-image';
+  const out = [];
+  for (const sec of md.split(/^## /m).slice(1)) {
+    const secTitle = sec.slice(0, sec.indexOf('\n')).replace(/^[^\w]+/, '').trim();
+    for (const p of sec.split(/^### /m).slice(1)) {
+      const title = p.slice(0, p.indexOf('\n')).trim();
+      const prompt = (p.match(/\*\*Prompt:\*\*\s*\n```[^\n]*\n([\s\S]*?)\n```/) || [])[1]?.trim() || '';
+      const pics = [...p.matchAll(/<img[^>]*\ssrc="([^"]+)"|!\[[^\]]*\]\(([^)\s]+)\)/g)].map((m) => m[1] || m[2]);
+      // In a comparison table the GPT Image picture is the last one.
+      const pic = pics.at(-1);
+      if (!pic || !prompt) continue;
+      const sourceLine = (p.match(/^\*{0,2}Source:?\*{0,2}.*$/m) || [''])[0];
+      const { post, author, authorUrl } = zeroluCredit(sourceLine);
+      out.push({
+        id: `zg${tweetId(post) || slugify(title)}`,
+        title,
+        desc: '',
+        prompt,
+        images: [/^https?:/.test(pic) ? pic : `${RAW}/${repo}/main/${pic.replace(/^\.?\//, '')}`],
+        cats: [catFor(`${secTitle} ${title}`)],
+        model: 'GPT Image 2',
+        author,
+        authorUrl,
+        sourceUrl: post,
+        date: '',
+        likes: 0,
+        source: 'zerolugptimage',
+      });
+    }
+  }
+  return out;
+}
+
+/**
+ * ZeroLu's Seedance libraries. 2.0: "### 1.1. Title", an italic summary, the prompt, the clip's
+ * user-attachments link and a Source line. 2.5: "### Title" with "#### Result Video", "#### Source" and
+ * "#### Prompt (Original English)" parts.
+ */
+function importZeroluSeedance(md, { model, source, prefix }) {
+  const out = [];
+  for (const sec of md.split(/^## (?=\d+\. )/m).slice(1)) {
+    for (const p of sec.split(/^### (?:\d+\.\d+\.? )?/m).slice(1)) {
+      const title = p.slice(0, p.indexOf('\n')).trim();
+      const desc = (p.match(/^\*([^*\n][^\n]*?)\*\s*$/m) || [])[1] || '';
+      // The English prompt: the block under "Prompt (Original English)" when there is one, else the first.
+      const english = p.split(/^#### Prompt \(Original English\)/m)[1] ?? p;
+      const prompt = (english.match(/```[^\n]*\n([\s\S]*?)\n```/) || [])[1]?.trim() || '';
+      const video = (p.match(/^https:\/\/github\.com\/user-attachments\/assets\/[\w-]+$/m) || [])[0] || '';
+      const sourceLine = (p.match(/^\*?Source:.*$|^#### Source\s*\n+(.+)$/m) || [''])[0];
+      const { post, author, authorUrl } = zeroluCredit(sourceLine);
+      out.push({
+        id: `${prefix}${tweetId(post) || slugify(title)}`,
+        title,
+        desc: /^Source:/.test(desc) ? '' : desc,
+        prompt,
+        cats: [videoCatFor(title, desc, prompt)],
+        poster: '',
+        video,
+        model,
+        author,
+        authorUrl,
+        sourceUrl: post,
+        date: '',
+        likes: 0,
+        source,
+      });
+    }
   }
   return out;
 }
@@ -2197,6 +2307,7 @@ let images = [
   ...(await importImgedify()),
   ...(await importVigoCookbook()),
   ...importPicotrex(await read('picotrex.md')),
+  ...importZeroluGptImage(await read('zerolu-gpt-image.md')),
 ];
 // Sample images that no longer load (checked by hand when the collection was added); those prompts are left out.
 const DEAD_IMAGES = new Set([
@@ -2216,7 +2327,7 @@ const seenKey = new Set();
 const promptKey = (p) => p.replace(/\s+/g, ' ').trim().slice(0, 300).toLowerCase();
 const seenPrompt = new Set();
 // Collections that repeat prompts already listed above (under another post, or none): match those on the text too.
-const REPOSTS = new Set([...ATLAS_SOURCES, 'wuyoscar', 'songtianlun', 'imgedify', 'picotrex']);
+const REPOSTS = new Set([...ATLAS_SOURCES, 'wuyoscar', 'songtianlun', 'imgedify', 'picotrex', 'zerolugptimage']);
 images = images.filter((x) => {
   if (!x.prompt || x.prompt.length < 20 || !x.images.length || x.images.every((u) => DEAD_IMAGES.has(u) || ATLAS_DEAD.has(u))) return false;
   if (BLOCK.test(x.prompt) || BLOCK.test(x.title)) return false;
@@ -2281,6 +2392,8 @@ let videos = [
   ...importEvolinkVideos(await read('evolink-h3.md'), { model: 'MiniMax Hailuo 3', source: 'evolinkh3', prefix: 'h', only: /Text→Video/ }),
   ...importAtlasOmni(await read('atlas-omni.json')),
   ...(await atlas('video')),
+  ...importZeroluSeedance(await read('zerolu-seedance.md'), { model: 'Seedance 2.0', source: 'zeroluseedance', prefix: 'za' }),
+  ...importZeroluSeedance(await read('zerolu-seedance-2.5.md'), { model: 'Seedance 2.5', source: 'zeroluseedance25', prefix: 'zb' }),
 ];
 // Clips that no longer load from the collection's server (checked by hand); their prompts are left out.
 const DEAD_CLIPS = new Set([
@@ -2290,8 +2403,9 @@ const DEAD_CLIPS = new Set([
 const rawVideos = videos.length;
 const seenVideo = new Set();
 // Atlas Cloud re-runs one prompt on several models and repeats prompts from the collections above
-// without their post: an Atlas entry whose prompt is already listed is left out.
+// without their post, and ZeroLu repeats some under a blog link: such an entry whose prompt is already listed is left out.
 const seenVideoPrompt = new Set();
+const VIDEO_REPOSTS = new Set([...ATLAS_SOURCES, 'zeroluseedance', 'zeroluseedance25']);
 videos = videos.filter((x) => {
   // A video prompt is listed only when it has both a playable clip and its prompt.
   if (!x.title || x.prompt.length < 20 || !x.video || DEAD_CLIPS.has(x.video) || ATLAS_DEAD.has(x.video)) return false;
@@ -2299,7 +2413,7 @@ videos = videos.filter((x) => {
   const key = tweetId(x.sourceUrl) || x.id;
   if (seenVideo.has(key)) return false;
   const pk = promptKey(x.prompt);
-  if (ATLAS_SOURCES.has(x.source) && seenVideoPrompt.has(pk)) return false;
+  if (VIDEO_REPOSTS.has(x.source) && seenVideoPrompt.has(pk)) return false;
   seenVideo.add(key);
   seenVideoPrompt.add(pk);
   return true;
