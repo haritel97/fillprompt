@@ -89,3 +89,16 @@ test('ZeroLu GPT Image and Seedance prompts have a picture or clip and their sou
     assert.ok(v.author && v.sourceUrl, `${v.slug}: credit`);
   }
 });
+
+test('PatrickJS Cursor rules are rules for developers with a clean title and their source file', () => {
+  const rules = texts.filter((p) => p.source === 'patrickjs');
+  assert.ok(rules.length >= 200, `only ${rules.length}`);
+  for (const p of rules) {
+    assert.equal(p.type, 'rules', p.slug);
+    assert.ok(p.forDevs, p.slug);
+    assert.match(p.title, / Cursor rules( \(stack\))?( #\d+)?$/, p.slug);
+    assert.doesNotMatch(p.title, /cursorrules|prompt file|\bPromp?\b/i, p.slug);
+    assert.match(p.sourceUrl, /^https:\/\/github\.com\/PatrickJS\/awesome-cursorrules\/blob\/main\/rules\/[^/]+\.mdc$/, p.slug);
+  }
+  assert.ok(meta.sources.patrickjs?.license);
+});

@@ -357,6 +357,13 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/github/awesome-copilot/blob/main/LICENSE"
     },
+    "patrickjs": {
+      "name": "Awesome CursorRules",
+      "by": "PatrickJS",
+      "url": "https://github.com/PatrickJS/awesome-cursorrules",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/LICENSE"
+    },
     "cursorrules": {
       "name": "Awesome Cursor Rules (MDC)",
       "by": "sanjeed5",
