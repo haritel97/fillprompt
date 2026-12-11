@@ -141,7 +141,8 @@ const cfg = {
       a.append(frame, cap);
       return a;
     };
-    const run = async () => {
+    let inputRevision = 0;
+    const run = async (revision) => {
       const { words, sources } = parseQuery(input.value.trim().toLowerCase());
       if (!words.length && !sources.length) {
         results.classList.add('hidden');
@@ -153,6 +154,7 @@ const cfg = {
       try {
         all = await load();
       } catch {
+        if (revision !== inputRevision) return;
         results.classList.remove('hidden');
         results.className = 'mt-8 border-t border-ink pt-6';
         fixedList()?.classList.add('hidden');
@@ -160,6 +162,7 @@ const cfg = {
         results.replaceChildren(el('p', 'py-6 text-muted', cfg.loadFailed));
         return;
       }
+      if (revision !== inputRevision) return;
       const hits = all.filter((r) => {
         if (sources.length && !sources.includes(String(sourceOf(r) || '').toLowerCase())) return false;
         if (!words.length) return true;
@@ -186,7 +189,8 @@ const cfg = {
     let timer;
     input.addEventListener('input', () => {
       clearTimeout(timer);
-      timer = setTimeout(run, 140);
+      const revision = ++inputRevision;
+      timer = setTimeout(() => run(revision), 140);
     });
   })();
 </script>
