@@ -25,7 +25,7 @@
    "install": "/plugin install a11y-audit@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -39,7 +39,7 @@
    "install": "/plugin install access-lifecycle@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -53,7 +53,7 @@
    "install": "/plugin install accessibility-compliance@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -67,7 +67,7 @@
    "install": "/plugin install activecampaign@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 6,
+   "stars": 7,
    "license": "MIT"
   },
   {
@@ -81,7 +81,7 @@
    "install": "/plugin install adobe-for-creativity@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 348,
+   "stars": 353,
    "license": "Apache-2.0"
   },
   {
@@ -95,7 +95,7 @@
    "install": "/plugin install aeo@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -109,7 +109,7 @@
    "install": "/plugin install agent-harness@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -123,7 +123,7 @@
    "install": "/plugin install agent-launcher-skills@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -137,7 +137,7 @@
    "install": "/plugin install agent-memory@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -151,7 +151,7 @@
    "install": "/plugin install agent-orchestration@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -165,7 +165,7 @@
    "install": "/plugin install agent-regression-evals@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -179,7 +179,7 @@
    "install": "/plugin install agent-run-forensics@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -193,7 +193,7 @@
    "install": "/plugin install agent-sdk-dev@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -207,7 +207,7 @@
    "install": "/plugin install agent-teams@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -221,7 +221,7 @@
    "install": "/plugin install agentforce-adlc@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 1294,
+   "stars": 1794,
    "license": "Apache-2.0"
   },
   {
@@ -235,7 +235,7 @@
    "install": "/plugin install agenthub@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -249,7 +249,7 @@
    "install": "/plugin install agentic-actions-auditor@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -263,7 +263,7 @@
    "install": "/plugin install agile-product-owner@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -291,7 +291,7 @@
    "install": "/plugin install aikido@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 17,
+   "stars": 19,
    "license": ""
   },
   {
@@ -305,7 +305,7 @@
    "install": "/plugin install airtable@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 56,
+   "stars": 57,
    "license": "MIT"
   },
   {
@@ -375,7 +375,7 @@
    "install": "/plugin install altimate-code@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 5,
+   "stars": 7,
    "license": "MIT"
   },
   {
@@ -389,7 +389,7 @@
    "install": "/plugin install amazon-location-service@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 964,
+   "stars": 971,
    "license": "Apache-2.0"
   },
   {
@@ -403,7 +403,7 @@
    "install": "/plugin install amazon-selling-partner@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 63,
+   "stars": 68,
    "license": ""
   },
   {
@@ -417,7 +417,7 @@
    "install": "/plugin install amd-skills@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 530,
+   "stars": 542,
    "license": "MIT"
   },
   {
@@ -445,7 +445,7 @@
    "install": "/plugin install andreessen@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -459,7 +459,7 @@
    "install": "/plugin install api-scaffolding@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -473,7 +473,7 @@
    "install": "/plugin install api-testing-observability@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -501,7 +501,7 @@
    "install": "/plugin install apollo-skills@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 140,
+   "stars": 146,
    "license": "MIT"
   },
   {
@@ -515,7 +515,7 @@
    "install": "/plugin install apple-hig-expert@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -529,7 +529,7 @@
    "install": "/plugin install application-performance@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -557,7 +557,7 @@
    "install": "/plugin install arm-cortex-microcontrollers@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -571,7 +571,7 @@
    "install": "/plugin install arquiteto-de-empresa@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -585,7 +585,7 @@
    "install": "/plugin install asana@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -599,7 +599,7 @@
    "install": "/plugin install astronomer-data-agents@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 466,
+   "stars": 471,
    "license": "Apache-2.0"
   },
   {
@@ -627,7 +627,7 @@
    "install": "/plugin install atlassian@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 1212,
+   "stars": 1223,
    "license": "Apache-2.0"
   },
   {
@@ -641,7 +641,7 @@
    "install": "/plugin install atlassian-twg-cli@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 5,
+   "stars": 7,
    "license": "Apache-2.0"
   },
   {
@@ -655,7 +655,7 @@
    "install": "/plugin install atomic-agents@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 6357,
+   "stars": 6375,
    "license": "MIT"
   },
   {
@@ -669,7 +669,7 @@
    "install": "/plugin install audit-context-building@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -683,7 +683,7 @@
    "install": "/plugin install auth0@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 60,
+   "stars": 61,
    "license": "Apache-2.0"
   },
   {
@@ -697,7 +697,7 @@
    "install": "/plugin install auto-stage@claude-code-hooks",
    "marketplace": "claude-code-hooks",
    "addMarketplace": "/plugin marketplace add karanb192/claude-code-hooks",
-   "stars": 596,
+   "stars": 608,
    "license": "MIT"
   },
   {
@@ -711,7 +711,7 @@
    "install": "/plugin install autoresearch-agent@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -725,7 +725,7 @@
    "install": "/plugin install avoid-ai-writing@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -739,7 +739,7 @@
    "install": "/plugin install aws-agents@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 3803,
+   "stars": 3862,
    "license": "Apache-2.0"
   },
   {
@@ -753,7 +753,7 @@
    "install": "/plugin install aws-agents-for-devsecops@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 3803,
+   "stars": 3862,
    "license": "Apache-2.0"
   },
   {
@@ -767,7 +767,7 @@
    "install": "/plugin install aws-amplify@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 964,
+   "stars": 971,
    "license": "Apache-2.0"
   },
   {
@@ -781,7 +781,7 @@
    "install": "/plugin install aws-core@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 3803,
+   "stars": 3862,
    "license": "Apache-2.0"
   },
   {
@@ -795,7 +795,7 @@
    "install": "/plugin install aws-data-analytics@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 3803,
+   "stars": 3862,
    "license": "Apache-2.0"
   },
   {
@@ -809,7 +809,7 @@
    "install": "/plugin install aws-serverless@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 964,
+   "stars": 971,
    "license": "Apache-2.0"
   },
   {
@@ -823,7 +823,7 @@
    "install": "/plugin install aws-startup-advisor@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 3803,
+   "stars": 3862,
    "license": "Apache-2.0"
   },
   {
@@ -837,7 +837,7 @@
    "install": "/plugin install aws-transform@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 964,
+   "stars": 971,
    "license": "Apache-2.0"
   },
   {
@@ -851,7 +851,7 @@
    "install": "/plugin install azure@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 1705,
+   "stars": 1728,
    "license": "MIT"
   },
   {
@@ -879,7 +879,7 @@
    "install": "/plugin install azure-sql-developer@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 37,
+   "stars": 39,
    "license": ""
   },
   {
@@ -893,7 +893,7 @@
    "install": "/plugin install backend-api-security@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -907,7 +907,7 @@
    "install": "/plugin install backend-development@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -921,7 +921,7 @@
    "install": "/plugin install base44@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 99,
+   "stars": 101,
    "license": "MIT"
   },
   {
@@ -935,7 +935,7 @@
    "install": "/plugin install before-you-build@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -949,7 +949,7 @@
    "install": "/plugin install behuman@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -977,7 +977,7 @@
    "install": "/plugin install bigquery-data-analytics@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 55,
+   "stars": 56,
    "license": "Apache-2.0"
   },
   {
@@ -1005,7 +1005,7 @@
    "install": "/plugin install block-dangerous-commands@claude-code-hooks",
    "marketplace": "claude-code-hooks",
    "addMarketplace": "/plugin marketplace add karanb192/claude-code-hooks",
-   "stars": 596,
+   "stars": 608,
    "license": "MIT"
   },
   {
@@ -1019,7 +1019,7 @@
    "install": "/plugin install block-no-verify@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -1033,7 +1033,7 @@
    "install": "/plugin install blockchain-web3@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -1047,7 +1047,7 @@
    "install": "/plugin install boltz@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 5,
+   "stars": 6,
    "license": "MIT"
   },
   {
@@ -1061,7 +1061,7 @@
    "install": "/plugin install book-to-skill@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -1075,7 +1075,7 @@
    "install": "/plugin install bounty-board@claude-code-hooks",
    "marketplace": "claude-code-hooks",
    "addMarketplace": "/plugin marketplace add karanb192/claude-code-hooks",
-   "stars": 596,
+   "stars": 608,
    "license": "MIT"
   },
   {
@@ -1089,21 +1089,7 @@
    "install": "/plugin install box@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 11,
-   "license": "MIT"
-  },
-  {
-   "slug": "brand-landingpage",
-   "name": "brand-landingpage",
-   "by": "Travis D. Elliott",
-   "desc": "Guides developers from brand discovery through iterative design to deployment-ready HTML via Stitch.",
-   "category": "creative",
-   "url": "https://github.com/wshobson/agents/tree/HEAD/plugins/brand-landingpage",
-   "homepage": "",
-   "install": "/plugin install brand-landingpage@claude-code-workflows",
-   "marketplace": "claude-code-workflows",
-   "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 12,
    "license": "MIT"
   },
   {
@@ -1117,7 +1103,7 @@
    "install": "/plugin install brightdata-plugin@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 273,
+   "stars": 275,
    "license": "MIT"
   },
   {
@@ -1131,7 +1117,7 @@
    "install": "/plugin install browser-use@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 37,
+   "stars": 39,
    "license": ""
   },
   {
@@ -1159,7 +1145,7 @@
    "install": "/plugin install building-secure-contracts@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -1187,7 +1173,7 @@
    "install": "/plugin install burpsuite-project-parser@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -1201,7 +1187,7 @@
    "install": "/plugin install business-analytics@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -1215,7 +1201,7 @@
    "install": "/plugin install business-growth-skills@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -1229,7 +1215,7 @@
    "install": "/plugin install business-investment-advisor@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -1243,7 +1229,7 @@
    "install": "/plugin install business-operations-skills@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -1257,7 +1243,7 @@
    "install": "/plugin install c-level-agents@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -1271,7 +1257,7 @@
    "install": "/plugin install c-level-skills@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -1285,7 +1271,7 @@
    "install": "/plugin install c-review@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -1299,7 +1285,7 @@
    "install": "/plugin install c4-architecture@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -1313,7 +1299,7 @@
    "install": "/plugin install cache-tax@claude-code-hooks",
    "marketplace": "claude-code-hooks",
    "addMarketplace": "/plugin marketplace add karanb192/claude-code-hooks",
-   "stars": 596,
+   "stars": 608,
    "license": "MIT"
   },
   {
@@ -1327,7 +1313,7 @@
    "install": "/plugin install canva@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 195,
+   "stars": 216,
    "license": "Apache-2.0"
   },
   {
@@ -1341,7 +1327,7 @@
    "install": "/plugin install capture-skill@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -1355,7 +1341,7 @@
    "install": "/plugin install carbone-skill@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 6,
+   "stars": 7,
    "license": "Apache-2.0"
   },
   {
@@ -1369,7 +1355,7 @@
    "install": "/plugin install carta-cap-table@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 16,
+   "stars": 17,
    "license": "Apache-2.0"
   },
   {
@@ -1383,7 +1369,7 @@
    "install": "/plugin install carta-crm@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 16,
+   "stars": 17,
    "license": "Apache-2.0"
   },
   {
@@ -1397,7 +1383,7 @@
    "install": "/plugin install carta-investors@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 16,
+   "stars": 17,
    "license": "Apache-2.0"
   },
   {
@@ -1411,7 +1397,7 @@
    "install": "/plugin install case-insensitive-guard@claude-code-hooks",
    "marketplace": "claude-code-hooks",
    "addMarketplace": "/plugin marketplace add karanb192/claude-code-hooks",
-   "stars": 596,
+   "stars": 608,
    "license": "MIT"
   },
   {
@@ -1439,7 +1425,7 @@
    "install": "/plugin install caveman@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -1453,7 +1439,7 @@
    "install": "/plugin install cds-mcp@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 120,
+   "stars": 121,
    "license": "Apache-2.0"
   },
   {
@@ -1467,7 +1453,7 @@
    "install": "/plugin install champion-kit@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -1481,7 +1467,7 @@
    "install": "/plugin install chaos-engineering@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -1495,7 +1481,7 @@
    "install": "/plugin install chief-ai-officer-advisor@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -1509,7 +1495,7 @@
    "install": "/plugin install chief-customer-officer-advisor@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -1523,7 +1509,7 @@
    "install": "/plugin install chief-data-officer-advisor@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -1537,8 +1523,8 @@
    "install": "/plugin install chrome-devtools-mcp@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 63269,
-   "license": "Apache-2.0"
+   "stars": 64196,
+   "license": "BSD-3-Clause"
   },
   {
    "slug": "chrome-mcp-troubleshooting",
@@ -1551,7 +1537,7 @@
    "install": "/plugin install chrome-mcp-troubleshooting@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -1565,7 +1551,7 @@
    "install": "/plugin install chronograph-gp@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 0,
+   "stars": 1,
    "license": "Apache-2.0"
   },
   {
@@ -1593,7 +1579,7 @@
    "install": "/plugin install cicd-automation@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -1607,7 +1593,7 @@
    "install": "/plugin install cinematic-shot-prompting@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -1621,7 +1607,7 @@
    "install": "/plugin install circle-skills@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 173,
+   "stars": 174,
    "license": "Apache-2.0"
   },
   {
@@ -1663,7 +1649,7 @@
    "install": "/plugin install clangd-lsp@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -1677,7 +1663,7 @@
    "install": "/plugin install claude-code-setup@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -1691,7 +1677,7 @@
    "install": "/plugin install claude-md-management@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -1705,7 +1691,7 @@
    "install": "/plugin install claude-security@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -1719,7 +1705,7 @@
    "install": "/plugin install claude-session-driver@superpowers-marketplace",
    "marketplace": "superpowers-marketplace",
    "addMarketplace": "/plugin marketplace add obra/superpowers-marketplace",
-   "stars": 117,
+   "stars": 118,
    "license": "MIT"
   },
   {
@@ -1733,7 +1719,7 @@
    "install": "/plugin install clay@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 162,
+   "stars": 163,
    "license": ""
   },
   {
@@ -1747,7 +1733,7 @@
    "install": "/plugin install clickhouse@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 8,
+   "stars": 9,
    "license": "Apache-2.0"
   },
   {
@@ -1761,7 +1747,7 @@
    "install": "/plugin install clickhouse-best-practices@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 583,
+   "stars": 588,
    "license": "Apache-2.0"
   },
   {
@@ -1775,7 +1761,7 @@
    "install": "/plugin install cloud-finops@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -1789,7 +1775,7 @@
    "install": "/plugin install cloud-infrastructure@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -1845,7 +1831,7 @@
    "install": "/plugin install cloudflare@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 3649,
+   "stars": 3764,
    "license": "Apache-2.0"
   },
   {
@@ -1873,7 +1859,7 @@
    "install": "/plugin install cmmc-readiness@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -1901,7 +1887,7 @@
    "install": "/plugin install code-documentation@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -1915,7 +1901,7 @@
    "install": "/plugin install code-improver@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -1929,7 +1915,7 @@
    "install": "/plugin install code-modernization@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -1943,7 +1929,7 @@
    "install": "/plugin install code-refactoring@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -1957,7 +1943,7 @@
    "install": "/plugin install code-review@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -1971,7 +1957,7 @@
    "install": "/plugin install code-simplifier@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -1985,7 +1971,7 @@
    "install": "/plugin install code-to-prd@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -1999,7 +1985,7 @@
    "install": "/plugin install code-tour@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -2013,7 +1999,7 @@
    "install": "/plugin install codebase-cleanup@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -2027,7 +2013,7 @@
    "install": "/plugin install coderabbit@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 243,
+   "stars": 264,
    "license": "MIT"
   },
   {
@@ -2041,7 +2027,7 @@
    "install": "/plugin install coding-agent-rollout@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -2055,7 +2041,7 @@
    "install": "/plugin install codspeed@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 506,
+   "stars": 514,
    "license": "Apache-2.0"
   },
   {
@@ -2069,7 +2055,7 @@
    "install": "/plugin install collab-proof@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -2083,7 +2069,7 @@
    "install": "/plugin install commercial-skills@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -2097,7 +2083,7 @@
    "install": "/plugin install commit-commands@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -2111,7 +2097,7 @@
    "install": "/plugin install commit-craft@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -2125,7 +2111,7 @@
    "install": "/plugin install compliance-os@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -2139,7 +2125,7 @@
    "install": "/plugin install compliance-team-eu-ai-act@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -2153,7 +2139,7 @@
    "install": "/plugin install compliance-team-iso42001@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -2167,7 +2153,7 @@
    "install": "/plugin install comprehensive-review@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -2181,7 +2167,7 @@
    "install": "/plugin install conductor@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -2209,7 +2195,7 @@
    "install": "/plugin install config-guard@claude-code-hooks",
    "marketplace": "claude-code-hooks",
    "addMarketplace": "/plugin marketplace add karanb192/claude-code-hooks",
-   "stars": 596,
+   "stars": 608,
    "license": "MIT"
   },
   {
@@ -2223,7 +2209,7 @@
    "install": "/plugin install config-watch@claude-code-hooks",
    "marketplace": "claude-code-hooks",
    "addMarketplace": "/plugin marketplace add karanb192/claude-code-hooks",
-   "stars": 596,
+   "stars": 608,
    "license": "MIT"
   },
   {
@@ -2237,7 +2223,7 @@
    "install": "/plugin install constant-time-analysis@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -2251,7 +2237,7 @@
    "install": "/plugin install content-marketing@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -2265,7 +2251,7 @@
    "install": "/plugin install context-hogs@claude-code-hooks",
    "marketplace": "claude-code-hooks",
    "addMarketplace": "/plugin marketplace add karanb192/claude-code-hooks",
-   "stars": 596,
+   "stars": 608,
    "license": "MIT"
   },
   {
@@ -2279,7 +2265,7 @@
    "install": "/plugin install context-management@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -2293,7 +2279,7 @@
    "install": "/plugin install context7@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -2307,7 +2293,7 @@
    "install": "/plugin install cra-readiness@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -2321,7 +2307,7 @@
    "install": "/plugin install crowdsec@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 36,
+   "stars": 37,
    "license": "MIT"
   },
   {
@@ -2349,7 +2335,7 @@
    "install": "/plugin install crowdstrike-falcon-fusion@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 35,
+   "stars": 36,
    "license": "MIT"
   },
   {
@@ -2363,7 +2349,7 @@
    "install": "/plugin install csharp-lsp@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -2377,7 +2363,7 @@
    "install": "/plugin install culture-index@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -2391,7 +2377,7 @@
    "install": "/plugin install customer-sales-automation@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -2405,7 +2391,7 @@
    "install": "/plugin install cvss-scoring@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -2419,7 +2405,7 @@
    "install": "/plugin install cwc-makers@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -2447,7 +2433,7 @@
    "install": "/plugin install data-agent-kit@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 262,
+   "stars": 269,
    "license": "Apache-2.0"
   },
   {
@@ -2461,7 +2447,7 @@
    "install": "/plugin install data-engineering@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -2475,7 +2461,7 @@
    "install": "/plugin install data-quality-auditor@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -2489,7 +2475,7 @@
    "install": "/plugin install data-validation-suite@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -2503,7 +2489,7 @@
    "install": "/plugin install database-cloud-optimization@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -2517,7 +2503,7 @@
    "install": "/plugin install database-design@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -2531,7 +2517,7 @@
    "install": "/plugin install database-migrations@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -2545,7 +2531,7 @@
    "install": "/plugin install databases-on-aws@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 964,
+   "stars": 971,
    "license": "Apache-2.0"
   },
   {
@@ -2559,7 +2545,7 @@
    "install": "/plugin install databricks@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 430,
+   "stars": 448,
    "license": ""
   },
   {
@@ -2573,7 +2559,7 @@
    "install": "/plugin install datadog@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 23,
+   "stars": 24,
    "license": "Apache-2.0"
   },
   {
@@ -2587,7 +2573,7 @@
    "install": "/plugin install datahub-skills@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 46,
+   "stars": 48,
    "license": "Apache-2.0"
   },
   {
@@ -2629,7 +2615,7 @@
    "install": "/plugin install dataverse@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 271,
+   "stars": 276,
    "license": "MIT"
   },
   {
@@ -2643,7 +2629,7 @@
    "install": "/plugin install dead-end-registry@claude-code-hooks",
    "marketplace": "claude-code-hooks",
    "addMarketplace": "/plugin marketplace add karanb192/claude-code-hooks",
-   "stars": 596,
+   "stars": 608,
    "license": "MIT"
   },
   {
@@ -2657,7 +2643,7 @@
    "install": "/plugin install dead-rules-audit@claude-code-hooks",
    "marketplace": "claude-code-hooks",
    "addMarketplace": "/plugin marketplace add karanb192/claude-code-hooks",
-   "stars": 596,
+   "stars": 608,
    "license": "MIT"
   },
   {
@@ -2671,7 +2657,7 @@
    "install": "/plugin install debugging-toolkit@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -2685,7 +2671,7 @@
    "install": "/plugin install deep-learning-book@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -2699,7 +2685,7 @@
    "install": "/plugin install deep-work@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -2713,7 +2699,7 @@
    "install": "/plugin install deepeval@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 20177,
+   "stars": 20442,
    "license": "Apache-2.0"
   },
   {
@@ -2727,7 +2713,7 @@
    "install": "/plugin install deepread@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -2741,7 +2727,7 @@
    "install": "/plugin install deja-vu@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 1781,
+   "stars": 1977,
    "license": "MIT"
   },
   {
@@ -2755,7 +2741,7 @@
    "install": "/plugin install demo-video@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -2769,7 +2755,7 @@
    "install": "/plugin install dependency-management@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -2783,7 +2769,7 @@
    "install": "/plugin install deploy-on-aws@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 964,
+   "stars": 971,
    "license": "Apache-2.0"
   },
   {
@@ -2797,7 +2783,7 @@
    "install": "/plugin install deployment-strategies@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -2811,7 +2797,7 @@
    "install": "/plugin install deployment-validation@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -2825,7 +2811,7 @@
    "install": "/plugin install design-qa@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -2839,7 +2825,7 @@
    "install": "/plugin install desktop-commander@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 10597,
+   "stars": 10684,
    "license": "MIT"
   },
   {
@@ -2853,7 +2839,7 @@
    "install": "/plugin install devcontainer-setup@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -2867,7 +2853,7 @@
    "install": "/plugin install developer-essentials@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -2881,7 +2867,7 @@
    "install": "/plugin install dgx-spark-ops@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -2895,7 +2881,7 @@
    "install": "/plugin install differential-review@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -2909,7 +2895,7 @@
    "install": "/plugin install dimensional-analysis@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -2923,7 +2909,7 @@
    "install": "/plugin install discord@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -2937,7 +2923,7 @@
    "install": "/plugin install distributed-debugging@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -2951,7 +2937,7 @@
    "install": "/plugin install docker-development@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -2965,7 +2951,7 @@
    "install": "/plugin install documentation-generation@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -2979,7 +2965,7 @@
    "install": "/plugin install documentation-standards@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -3007,7 +2993,7 @@
    "install": "/plugin install dora-readiness@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -3021,7 +3007,7 @@
    "install": "/plugin install dossier@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -3035,7 +3021,7 @@
    "install": "/plugin install dotnet-contribution@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -3049,7 +3035,7 @@
    "install": "/plugin install double-shot-latte@superpowers-marketplace",
    "marketplace": "superpowers-marketplace",
    "addMarketplace": "/plugin marketplace add obra/superpowers-marketplace",
-   "stars": 117,
+   "stars": 118,
    "license": "MIT"
   },
   {
@@ -3063,7 +3049,7 @@
    "install": "/plugin install dropbox@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 14,
+   "stars": 16,
    "license": "Apache-2.0"
   },
   {
@@ -3077,7 +3063,7 @@
    "install": "/plugin install duckdb-skills@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 630,
+   "stars": 634,
    "license": "MIT"
   },
   {
@@ -3091,7 +3077,7 @@
    "install": "/plugin install duende-skills@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 9,
+   "stars": 10,
    "license": ""
   },
   {
@@ -3105,7 +3091,7 @@
    "install": "/plugin install dwarf-expert@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -3119,7 +3105,7 @@
    "install": "/plugin install dynatrace@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 191,
+   "stars": 194,
    "license": "Apache-2.0"
   },
   {
@@ -3133,7 +3119,7 @@
    "install": "/plugin install elements-of-style@superpowers-marketplace",
    "marketplace": "superpowers-marketplace",
    "addMarketplace": "/plugin marketplace add obra/superpowers-marketplace",
-   "stars": 651,
+   "stars": 655,
    "license": ""
   },
   {
@@ -3147,7 +3133,7 @@
    "install": "/plugin install email-pair@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -3161,7 +3147,7 @@
    "install": "/plugin install engineering-advanced-skills@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -3175,7 +3161,7 @@
    "install": "/plugin install engineering-skills@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -3189,7 +3175,7 @@
    "install": "/plugin install entry-point-analyzer@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -3203,7 +3189,7 @@
    "install": "/plugin install episodic-memory@superpowers-marketplace",
    "marketplace": "superpowers-marketplace",
    "addMarketplace": "/plugin marketplace add obra/superpowers-marketplace",
-   "stars": 514,
+   "stars": 517,
    "license": "MIT"
   },
   {
@@ -3217,7 +3203,7 @@
    "install": "/plugin install error-debugging@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -3231,7 +3217,7 @@
    "install": "/plugin install error-diagnostics@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -3245,7 +3231,7 @@
    "install": "/plugin install exa@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 5318,
+   "stars": 5365,
    "license": "MIT"
   },
   {
@@ -3259,7 +3245,7 @@
    "install": "/plugin install executive-mentor@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -3273,7 +3259,7 @@
    "install": "/plugin install explanatory-output-style@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -3287,7 +3273,7 @@
    "install": "/plugin install expo@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 4378,
+   "stars": 4445,
    "license": "MIT"
   },
   {
@@ -3301,7 +3287,7 @@
    "install": "/plugin install fable-goal@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -3315,7 +3301,7 @@
    "install": "/plugin install fakechat@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -3329,7 +3315,7 @@
    "install": "/plugin install fastly-agent-toolkit@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 38,
+   "stars": 42,
    "license": "MIT"
   },
   {
@@ -3343,7 +3329,7 @@
    "install": "/plugin install feature-dev@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -3357,7 +3343,7 @@
    "install": "/plugin install feature-flags-architect@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -3385,7 +3371,7 @@
    "install": "/plugin install figma@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 2557,
+   "stars": 2654,
    "license": ""
   },
   {
@@ -3399,7 +3385,7 @@
    "install": "/plugin install file-conversion@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -3413,7 +3399,7 @@
    "install": "/plugin install finance-skills@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -3427,7 +3413,7 @@
    "install": "/plugin install firebase@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -3441,7 +3427,7 @@
    "install": "/plugin install firebase-apk-scanner@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -3455,7 +3441,7 @@
    "install": "/plugin install firecrawl@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 280,
+   "stars": 286,
    "license": "MIT"
   },
   {
@@ -3483,7 +3469,7 @@
    "install": "/plugin install forge-skills@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 39,
+   "stars": 40,
    "license": "Apache-2.0"
   },
   {
@@ -3497,7 +3483,7 @@
    "install": "/plugin install format-code@claude-code-hooks",
    "marketplace": "claude-code-hooks",
    "addMarketplace": "/plugin marketplace add karanb192/claude-code-hooks",
-   "stars": 596,
+   "stars": 608,
    "license": "MIT"
   },
   {
@@ -3511,7 +3497,7 @@
    "install": "/plugin install fp-check@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -3525,7 +3511,7 @@
    "install": "/plugin install framework-migration@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -3539,7 +3525,7 @@
    "install": "/plugin install frontend-design@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -3553,7 +3539,7 @@
    "install": "/plugin install frontend-mobile-development@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -3567,7 +3553,7 @@
    "install": "/plugin install frontend-mobile-security@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -3581,7 +3567,7 @@
    "install": "/plugin install full-stack-orchestration@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -3609,7 +3595,7 @@
    "install": "/plugin install functional-programming@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -3623,7 +3609,7 @@
    "install": "/plugin install game-development@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -3651,7 +3637,7 @@
    "install": "/plugin install general-counsel-advisor@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -3665,7 +3651,7 @@
    "install": "/plugin install gh-cli@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -3679,7 +3665,7 @@
    "install": "/plugin install git-cleanup@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -3693,7 +3679,7 @@
    "install": "/plugin install git-pr-workflows@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -3707,7 +3693,7 @@
    "install": "/plugin install git-safety@claude-code-hooks",
    "marketplace": "claude-code-hooks",
    "addMarketplace": "/plugin marketplace add karanb192/claude-code-hooks",
-   "stars": 596,
+   "stars": 608,
    "license": "MIT"
   },
   {
@@ -3721,7 +3707,7 @@
    "install": "/plugin install github@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -3735,7 +3721,7 @@
    "install": "/plugin install github-triage@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -3763,7 +3749,7 @@
    "install": "/plugin install gitlab@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -3777,7 +3763,7 @@
    "install": "/plugin install goal-prompt@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -3791,7 +3777,7 @@
    "install": "/plugin install google-cloud-storage@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 36,
+   "stars": 38,
    "license": "Apache-2.0"
   },
   {
@@ -3805,7 +3791,7 @@
    "install": "/plugin install google-workspace-cli@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -3819,7 +3805,7 @@
    "install": "/plugin install gopls-lsp@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -3847,7 +3833,7 @@
    "install": "/plugin install grafana-assistant@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 21,
+   "stars": 22,
    "license": "Apache-2.0"
   },
   {
@@ -3861,7 +3847,7 @@
    "install": "/plugin install grafana-cloud-mcp@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 21,
+   "stars": 22,
    "license": "Apache-2.0"
   },
   {
@@ -3875,7 +3861,7 @@
    "install": "/plugin install grafana-mcp@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 21,
+   "stars": 22,
    "license": "Apache-2.0"
   },
   {
@@ -3889,7 +3875,7 @@
    "install": "/plugin install grants@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -3903,7 +3889,7 @@
    "install": "/plugin install greptile@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 450,
+   "stars": 454,
    "license": "MIT"
   },
   {
@@ -3917,7 +3903,7 @@
    "install": "/plugin install grill-me@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -3931,7 +3917,7 @@
    "install": "/plugin install grill-with-docs@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -3945,7 +3931,7 @@
    "install": "/plugin install growthbook@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 31,
+   "stars": 33,
    "license": "MIT"
   },
   {
@@ -3959,7 +3945,7 @@
    "install": "/plugin install guard-pack@claude-code-hooks",
    "marketplace": "claude-code-hooks",
    "addMarketplace": "/plugin marketplace add karanb192/claude-code-hooks",
-   "stars": 596,
+   "stars": 608,
    "license": "MIT"
   },
   {
@@ -3973,7 +3959,7 @@
    "install": "/plugin install handoff-engineering@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -3987,7 +3973,7 @@
    "install": "/plugin install handoff-productivity@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -4001,7 +3987,7 @@
    "install": "/plugin install helm-chart-builder@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -4015,7 +4001,7 @@
    "install": "/plugin install hermes-tweet@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -4029,7 +4015,7 @@
    "install": "/plugin install hivemind@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -4057,7 +4043,7 @@
    "install": "/plugin install hookify@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -4085,7 +4071,7 @@
    "install": "/plugin install hr-legal-compliance@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -4113,7 +4099,7 @@
    "install": "/plugin install huggingface-skills@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 11495,
+   "stars": 11556,
    "license": "Apache-2.0"
   },
   {
@@ -4127,7 +4113,7 @@
    "install": "/plugin install human-gate@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -4155,7 +4141,7 @@
    "install": "/plugin install hyperframes@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 98278,
+   "stars": 112716,
    "license": "Apache-2.0"
   },
   {
@@ -4169,7 +4155,7 @@
    "install": "/plugin install i18n-localization@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -4197,7 +4183,7 @@
    "install": "/plugin install imessage@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -4225,7 +4211,7 @@
    "install": "/plugin install incident-response@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -4253,7 +4239,7 @@
    "install": "/plugin install insecure-defaults@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -4267,7 +4253,7 @@
    "install": "/plugin install instructions-audit@claude-code-hooks",
    "marketplace": "claude-code-hooks",
    "addMarketplace": "/plugin marketplace add karanb192/claude-code-hooks",
-   "stars": 596,
+   "stars": 608,
    "license": "MIT"
   },
   {
@@ -4295,7 +4281,7 @@
    "install": "/plugin install intuit-quickbooks@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 3,
+   "stars": 5,
    "license": "Apache-2.0"
   },
   {
@@ -4309,7 +4295,7 @@
    "install": "/plugin install javascript-typescript@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -4323,7 +4309,7 @@
    "install": "/plugin install jdtls-lsp@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -4337,7 +4323,7 @@
    "install": "/plugin install jfrog@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 6,
+   "stars": 7,
    "license": "Apache-2.0"
   },
   {
@@ -4351,7 +4337,7 @@
    "install": "/plugin install julia-development@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -4365,7 +4351,7 @@
    "install": "/plugin install jvm-languages@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -4379,7 +4365,7 @@
    "install": "/plugin install karpathy-coder@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -4393,7 +4379,7 @@
    "install": "/plugin install knowledge-catalog@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 36,
+   "stars": 37,
    "license": "Apache-2.0"
   },
   {
@@ -4407,7 +4393,7 @@
    "install": "/plugin install kotlin-lsp@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -4421,7 +4407,7 @@
    "install": "/plugin install kubernetes-operations@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -4435,7 +4421,7 @@
    "install": "/plugin install kubernetes-operator@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -4449,7 +4435,7 @@
    "install": "/plugin install landing@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -4463,7 +4449,7 @@
    "install": "/plugin install langfuse@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 358,
+   "stars": 369,
    "license": "MIT"
   },
   {
@@ -4491,7 +4477,7 @@
    "install": "/plugin install laravel-boost@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -4533,7 +4519,7 @@
    "install": "/plugin install learning-output-style@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -4561,7 +4547,7 @@
    "install": "/plugin install let-fate-decide@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -4575,7 +4561,7 @@
    "install": "/plugin install linear@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -4589,7 +4575,7 @@
    "install": "/plugin install linkedin@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -4645,7 +4631,7 @@
    "install": "/plugin install litreview@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -4659,7 +4645,7 @@
    "install": "/plugin install llm-application-dev@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -4673,7 +4659,7 @@
    "install": "/plugin install llm-cost-optimizer@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -4687,7 +4673,7 @@
    "install": "/plugin install llm-finetuning@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -4701,7 +4687,7 @@
    "install": "/plugin install llm-wiki@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -4715,7 +4701,7 @@
    "install": "/plugin install logfire@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 164,
+   "stars": 167,
    "license": "MIT"
   },
   {
@@ -4757,7 +4743,7 @@
    "install": "/plugin install loop-library@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -4785,7 +4771,7 @@
    "install": "/plugin install lua-lsp@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -4799,7 +4785,7 @@
    "install": "/plugin install lumen@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 321,
+   "stars": 322,
    "license": ""
   },
   {
@@ -4827,7 +4813,7 @@
    "install": "/plugin install machine-learning-ops@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -4841,7 +4827,7 @@
    "install": "/plugin install mapbox@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 93,
+   "stars": 92,
    "license": "MIT"
   },
   {
@@ -4855,7 +4841,7 @@
    "install": "/plugin install markdown-html-skills@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -4869,7 +4855,7 @@
    "install": "/plugin install marketing-skills@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -4883,7 +4869,7 @@
    "install": "/plugin install math-olympiad@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -4897,7 +4883,7 @@
    "install": "/plugin install math-proof@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -4911,7 +4897,7 @@
    "install": "/plugin install mattpocock-skills@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 344247,
+   "stars": 356045,
    "license": "MIT"
   },
   {
@@ -4925,7 +4911,7 @@
    "install": "/plugin install mcp-apps@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 3227,
+   "stars": 3282,
    "license": ""
   },
   {
@@ -4939,7 +4925,7 @@
    "install": "/plugin install mcp-server-dev@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -4953,7 +4939,7 @@
    "install": "/plugin install mcp-tunnels@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -4967,7 +4953,7 @@
    "install": "/plugin install medical-device-software@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -4981,7 +4967,7 @@
    "install": "/plugin install meetings@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -4995,7 +4981,7 @@
    "install": "/plugin install memory-engineering@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -5009,7 +4995,7 @@
    "install": "/plugin install mercadopago@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 35,
+   "stars": 38,
    "license": "Apache-2.0"
   },
   {
@@ -5037,7 +5023,7 @@
    "install": "/plugin install meta-research@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -5051,7 +5037,7 @@
    "install": "/plugin install microsoft-docs@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 2040,
+   "stars": 2065,
    "license": "CC-BY-4.0"
   },
   {
@@ -5065,7 +5051,7 @@
    "install": "/plugin install migrate-orjson-to-meteorjson@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -5093,7 +5079,7 @@
    "install": "/plugin install mintlify@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 7,
+   "stars": 8,
    "license": "MIT"
   },
   {
@@ -5107,7 +5093,7 @@
    "install": "/plugin install miro@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 177,
+   "stars": 179,
    "license": "MIT"
   },
   {
@@ -5121,7 +5107,7 @@
    "install": "/plugin install mlflow@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 93,
+   "stars": 96,
    "license": "Apache-2.0"
   },
   {
@@ -5135,7 +5121,7 @@
    "install": "/plugin install mobile-release@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -5149,7 +5135,7 @@
    "install": "/plugin install modern-cpp@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -5163,7 +5149,7 @@
    "install": "/plugin install modern-python@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -5177,7 +5163,7 @@
    "install": "/plugin install modern-web-guidance@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 30061,
+   "stars": 31456,
    "license": "Apache-2.0"
   },
   {
@@ -5191,7 +5177,7 @@
    "install": "/plugin install monday-crm@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 440,
+   "stars": 442,
    "license": "MIT"
   },
   {
@@ -5205,7 +5191,7 @@
    "install": "/plugin install monetize@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -5219,7 +5205,7 @@
    "install": "/plugin install mongodb@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 215,
+   "stars": 222,
    "license": "Apache-2.0"
   },
   {
@@ -5233,7 +5219,7 @@
    "install": "/plugin install mongodb-atlas@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 215,
+   "stars": 222,
    "license": "Apache-2.0"
   },
   {
@@ -5247,7 +5233,21 @@
    "install": "/plugin install month-end-close@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
+   "license": "MIT"
+  },
+  {
+   "slug": "motion-design",
+   "name": "motion-design",
+   "by": "Oluwatoba Daniel",
+   "desc": "Plan video shots on a locked shot sheet and verify the finished render against it with a contact-sheet check before delivery.",
+   "category": "creative",
+   "url": "https://github.com/wshobson/agents/tree/HEAD/plugins/motion-design",
+   "homepage": "https://github.com/wshobson/agents/tree/main/plugins/motion-design",
+   "install": "/plugin install motion-design@claude-code-workflows",
+   "marketplace": "claude-code-workflows",
+   "addMarketplace": "/plugin marketplace add wshobson/agents",
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -5261,7 +5261,7 @@
    "install": "/plugin install multi-platform-apps@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -5275,7 +5275,7 @@
    "install": "/plugin install mutation-testing@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -5289,7 +5289,7 @@
    "install": "/plugin install neon@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 122,
+   "stars": 131,
    "license": "Apache-2.0"
   },
   {
@@ -5303,7 +5303,7 @@
    "install": "/plugin install nerf-receipts@claude-code-hooks",
    "marketplace": "claude-code-hooks",
    "addMarketplace": "/plugin marketplace add karanb192/claude-code-hooks",
-   "stars": 596,
+   "stars": 608,
    "license": "MIT"
   },
   {
@@ -5317,7 +5317,7 @@
    "install": "/plugin install netlify-skills@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 62,
+   "stars": 64,
    "license": "MIT"
   },
   {
@@ -5331,7 +5331,7 @@
    "install": "/plugin install netsuite-ai-companion@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 392,
+   "stars": 393,
    "license": "UPL-1.0"
   },
   {
@@ -5345,7 +5345,7 @@
    "install": "/plugin install netsuite-finance-analyst@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 392,
+   "stars": 393,
    "license": "UPL-1.0"
   },
   {
@@ -5359,7 +5359,7 @@
    "install": "/plugin install netsuite-suitecloud@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 392,
+   "stars": 393,
    "license": "UPL-1.0"
   },
   {
@@ -5373,7 +5373,7 @@
    "install": "/plugin install newrelic@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 7,
+   "stars": 8,
    "license": ""
   },
   {
@@ -5401,7 +5401,7 @@
    "install": "/plugin install nimble@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 79,
+   "stars": 83,
    "license": "MIT"
   },
   {
@@ -5415,7 +5415,7 @@
    "install": "/plugin install nis2-readiness@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -5429,7 +5429,7 @@
    "install": "/plugin install noibu@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 5,
+   "stars": 6,
    "license": "MIT"
   },
   {
@@ -5443,7 +5443,7 @@
    "install": "/plugin install notebooklm@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -5457,7 +5457,7 @@
    "install": "/plugin install notify-permission@claude-code-hooks",
    "marketplace": "claude-code-hooks",
    "addMarketplace": "/plugin marketplace add karanb192/claude-code-hooks",
-   "stars": 596,
+   "stars": 608,
    "license": "MIT"
   },
   {
@@ -5471,8 +5471,8 @@
    "install": "/plugin install notion@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 520,
-   "license": ""
+   "stars": 530,
+   "license": "MIT"
   },
   {
    "slug": "nvidia-bionemo",
@@ -5485,7 +5485,7 @@
    "install": "/plugin install nvidia-bionemo@nvidia-official",
    "marketplace": "nvidia-official",
    "addMarketplace": "/plugin marketplace add NVIDIA/skills",
-   "stars": 4418,
+   "stars": 4599,
    "license": "Apache-2.0"
   },
   {
@@ -5499,7 +5499,7 @@
    "install": "/plugin install nvidia-doca@nvidia-official",
    "marketplace": "nvidia-official",
    "addMarketplace": "/plugin marketplace add NVIDIA/skills",
-   "stars": 4418,
+   "stars": 4599,
    "license": "Apache-2.0"
   },
   {
@@ -5513,7 +5513,7 @@
    "install": "/plugin install nvidia-nvflare@nvidia-official",
    "marketplace": "nvidia-official",
    "addMarketplace": "/plugin marketplace add NVIDIA/skills",
-   "stars": 4418,
+   "stars": 4599,
    "license": "Apache-2.0"
   },
   {
@@ -5527,7 +5527,7 @@
    "install": "/plugin install nvidia-skills@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 4418,
+   "stars": 4599,
    "license": "Apache-2.0"
   },
   {
@@ -5541,7 +5541,7 @@
    "install": "/plugin install nvidia-tao-toolkit@nvidia-official",
    "marketplace": "nvidia-official",
    "addMarketplace": "/plugin marketplace add NVIDIA/skills",
-   "stars": 4418,
+   "stars": 4599,
    "license": "Apache-2.0"
   },
   {
@@ -5555,7 +5555,7 @@
    "install": "/plugin install observability-monitoring@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -5569,7 +5569,7 @@
    "install": "/plugin install open-sourcing@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -5583,7 +5583,7 @@
    "install": "/plugin install operating-kit@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -5597,7 +5597,7 @@
    "install": "/plugin install oracle-ai-data-platform-workbench-databricks-migrator@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 64,
+   "stars": 66,
    "license": "UPL-1.0"
   },
   {
@@ -5611,7 +5611,7 @@
    "install": "/plugin install oracle-ai-data-platform-workbench-engineer-agent@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 64,
+   "stars": 66,
    "license": "UPL-1.0"
   },
   {
@@ -5625,7 +5625,7 @@
    "install": "/plugin install oracle-ai-data-platform-workbench-spark-connectors@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 64,
+   "stars": 66,
    "license": "UPL-1.0"
   },
   {
@@ -5653,7 +5653,7 @@
    "install": "/plugin install outputai@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 445,
+   "stars": 448,
    "license": "Apache-2.0"
   },
   {
@@ -5681,7 +5681,7 @@
    "install": "/plugin install patching-bugs@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -5695,7 +5695,7 @@
    "install": "/plugin install patent@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -5709,7 +5709,7 @@
    "install": "/plugin install payment-processing@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -5723,7 +5723,7 @@
    "install": "/plugin install paypal@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 47,
+   "stars": 48,
    "license": "Apache-2.0"
   },
   {
@@ -5779,7 +5779,7 @@
    "install": "/plugin install pensyve@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 104,
+   "stars": 107,
    "license": "Apache-2.0"
   },
   {
@@ -5793,7 +5793,7 @@
    "install": "/plugin install performance-testing-review@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -5807,7 +5807,7 @@
    "install": "/plugin install php-lsp@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -5835,7 +5835,7 @@
    "install": "/plugin install pinecone@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 69,
+   "stars": 68,
    "license": "MIT"
   },
   {
@@ -5877,7 +5877,7 @@
    "install": "/plugin install playground@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -5891,7 +5891,7 @@
    "install": "/plugin install playwright@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -5905,7 +5905,7 @@
    "install": "/plugin install plugin-dev@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -5919,7 +5919,7 @@
    "install": "/plugin install plugin-eval@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -5933,7 +5933,7 @@
    "install": "/plugin install pm-skills@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -5947,7 +5947,7 @@
    "install": "/plugin install post-patch-validation@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -5961,7 +5961,7 @@
    "install": "/plugin install posthog@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 107,
+   "stars": 110,
    "license": "MIT"
   },
   {
@@ -5975,7 +5975,7 @@
    "install": "/plugin install postiz@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 614,
+   "stars": 632,
    "license": ""
   },
   {
@@ -5989,7 +5989,7 @@
    "install": "/plugin install postman@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 51,
+   "stars": 56,
    "license": "Apache-2.0"
   },
   {
@@ -6003,7 +6003,7 @@
    "install": "/plugin install power-user-coach@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -6017,7 +6017,7 @@
    "install": "/plugin install pptx-deck-creation@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -6031,7 +6031,7 @@
    "install": "/plugin install pr-provenance-stamp@claude-code-hooks",
    "marketplace": "claude-code-hooks",
    "addMarketplace": "/plugin marketplace add karanb192/claude-code-hooks",
-   "stars": 596,
+   "stars": 608,
    "license": "MIT"
   },
   {
@@ -6045,7 +6045,7 @@
    "install": "/plugin install pr-review-toolkit@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -6087,7 +6087,7 @@
    "install": "/plugin install private-journal-mcp@superpowers-marketplace",
    "marketplace": "superpowers-marketplace",
    "addMarketplace": "/plugin marketplace add obra/superpowers-marketplace",
-   "stars": 491,
+   "stars": 498,
    "license": "MIT"
   },
   {
@@ -6101,7 +6101,7 @@
    "install": "/plugin install product-skills@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -6115,7 +6115,7 @@
    "install": "/plugin install project-artifact@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -6129,7 +6129,7 @@
    "install": "/plugin install prompt-governance@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -6143,7 +6143,7 @@
    "install": "/plugin install property-based-testing@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -6157,7 +6157,7 @@
    "install": "/plugin install protect-mcp@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -6171,7 +6171,7 @@
    "install": "/plugin install protect-secrets@claude-code-hooks",
    "marketplace": "claude-code-hooks",
    "addMarketplace": "/plugin marketplace add karanb192/claude-code-hooks",
-   "stars": 596,
+   "stars": 608,
    "license": "MIT"
   },
   {
@@ -6185,7 +6185,7 @@
    "install": "/plugin install protect-tests@claude-code-hooks",
    "marketplace": "claude-code-hooks",
    "addMarketplace": "/plugin marketplace add karanb192/claude-code-hooks",
-   "stars": 596,
+   "stars": 608,
    "license": "MIT"
   },
   {
@@ -6199,7 +6199,7 @@
    "install": "/plugin install pulse@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -6213,7 +6213,7 @@
    "install": "/plugin install pw@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -6227,7 +6227,7 @@
    "install": "/plugin install pydantic-ai@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 164,
+   "stars": 167,
    "license": "MIT"
   },
   {
@@ -6241,7 +6241,7 @@
    "install": "/plugin install pyright-lsp@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -6255,7 +6255,7 @@
    "install": "/plugin install python-development@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -6269,7 +6269,7 @@
    "install": "/plugin install qdrant-skills@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 273,
+   "stars": 276,
    "license": "Apache-2.0"
   },
   {
@@ -6283,7 +6283,7 @@
    "install": "/plugin install qodo@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 61,
+   "stars": 63,
    "license": "MIT"
   },
   {
@@ -6297,7 +6297,7 @@
    "install": "/plugin install qodo-standards@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 61,
+   "stars": 63,
    "license": "MIT"
   },
   {
@@ -6311,7 +6311,7 @@
    "install": "/plugin install qt-development-skills@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 592,
+   "stars": 608,
    "license": ""
   },
   {
@@ -6325,7 +6325,7 @@
    "install": "/plugin install quantitative-trading@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -6339,7 +6339,7 @@
    "install": "/plugin install quarkus-agent@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 61,
+   "stars": 63,
    "license": "Apache-2.0"
   },
   {
@@ -6353,7 +6353,7 @@
    "install": "/plugin install ra-qm-skills@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -6381,7 +6381,7 @@
    "install": "/plugin install ralph-loop@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -6395,7 +6395,7 @@
    "install": "/plugin install rc@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 82,
+   "stars": 83,
    "license": "MIT"
   },
   {
@@ -6409,7 +6409,7 @@
    "install": "/plugin install readme-polish@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -6423,7 +6423,7 @@
    "install": "/plugin install receipts@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -6437,7 +6437,7 @@
    "install": "/plugin install redis-development@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 179,
+   "stars": 186,
    "license": "MIT"
   },
   {
@@ -6451,7 +6451,7 @@
    "install": "/plugin install reflect-skill@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -6465,7 +6465,7 @@
    "install": "/plugin install regression-hunt@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -6479,7 +6479,7 @@
    "install": "/plugin install remember@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 224,
+   "stars": 229,
    "license": ""
   },
   {
@@ -6507,7 +6507,7 @@
    "install": "/plugin install research-ops-skills@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -6521,7 +6521,7 @@
    "install": "/plugin install research-orchestrator@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -6535,7 +6535,7 @@
    "install": "/plugin install research-summarizer@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -6549,7 +6549,7 @@
    "install": "/plugin install resend@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 220,
+   "stars": 226,
    "license": "MIT"
   },
   {
@@ -6563,7 +6563,7 @@
    "install": "/plugin install reverse-engineering@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -6577,7 +6577,7 @@
    "install": "/plugin install review-agent-governance@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -6591,7 +6591,7 @@
    "install": "/plugin install review-walkthrough@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -6619,7 +6619,7 @@
    "install": "/plugin install roast@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -6647,7 +6647,7 @@
    "install": "/plugin install ruby-lsp@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -6661,7 +6661,7 @@
    "install": "/plugin install runway-api@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 80,
+   "stars": 84,
    "license": "MIT"
   },
   {
@@ -6675,7 +6675,7 @@
    "install": "/plugin install rust-analyzer-lsp@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -6689,7 +6689,7 @@
    "install": "/plugin install rust-review@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -6703,7 +6703,7 @@
    "install": "/plugin install sagemaker-ai@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 964,
+   "stars": 971,
    "license": "Apache-2.0"
   },
   {
@@ -6717,7 +6717,7 @@
    "install": "/plugin install salesforce-development@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 1294,
+   "stars": 1794,
    "license": "Apache-2.0"
   },
   {
@@ -6759,7 +6759,7 @@
    "install": "/plugin install sap-mdk-server@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 38,
+   "stars": 39,
    "license": "Apache-2.0"
   },
   {
@@ -6773,7 +6773,7 @@
    "install": "/plugin install sap-ux-fiori-tools@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 163,
+   "stars": 165,
    "license": "Apache-2.0"
   },
   {
@@ -6787,7 +6787,7 @@
    "install": "/plugin install save-to-spotify@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 413,
+   "stars": 414,
    "license": "Apache-2.0"
   },
   {
@@ -6815,7 +6815,7 @@
    "install": "/plugin install second-opinion@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -6829,7 +6829,7 @@
    "install": "/plugin install security-compliance@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -6843,7 +6843,7 @@
    "install": "/plugin install security-guidance@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -6857,7 +6857,7 @@
    "install": "/plugin install security-guidance@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -6871,7 +6871,7 @@
    "install": "/plugin install security-scanning@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -6885,7 +6885,7 @@
    "install": "/plugin install self-improving-agent@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -6899,7 +6899,7 @@
    "install": "/plugin install semgrep@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 24,
+   "stars": 25,
    "license": ""
   },
   {
@@ -6913,7 +6913,7 @@
    "install": "/plugin install semgrep-rule-creator@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -6927,7 +6927,7 @@
    "install": "/plugin install semgrep-rule-variant-creator@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -6969,7 +6969,7 @@
    "install": "/plugin install seo-analysis-monitoring@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -6983,7 +6983,7 @@
    "install": "/plugin install seo-content-creation@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -6997,7 +6997,7 @@
    "install": "/plugin install seo-technical-optimization@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -7011,7 +7011,7 @@
    "install": "/plugin install serena@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -7025,7 +7025,7 @@
    "install": "/plugin install servicenow-sdk@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 150,
+   "stars": 153,
    "license": ""
   },
   {
@@ -7039,7 +7039,7 @@
    "install": "/plugin install session-logger@claude-code-hooks",
    "marketplace": "claude-code-hooks",
    "addMarketplace": "/plugin marketplace add karanb192/claude-code-hooks",
-   "stars": 596,
+   "stars": 608,
    "license": "MIT"
   },
   {
@@ -7053,7 +7053,7 @@
    "install": "/plugin install session-report@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -7095,7 +7095,7 @@
    "install": "/plugin install sharp-edges@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -7109,7 +7109,7 @@
    "install": "/plugin install shell-scripting@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -7123,7 +7123,7 @@
    "install": "/plugin install ship-mate@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -7151,7 +7151,7 @@
    "install": "/plugin install shopify-ai-toolkit@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 666,
+   "stars": 677,
    "license": "MIT"
   },
   {
@@ -7165,7 +7165,7 @@
    "install": "/plugin install signed-audit-trails@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -7179,7 +7179,7 @@
    "install": "/plugin install skill-creator@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -7193,7 +7193,7 @@
    "install": "/plugin install skill-forge-essentials@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -7207,7 +7207,7 @@
    "install": "/plugin install skill-retro@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -7221,7 +7221,7 @@
    "install": "/plugin install skillopt-sleep@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -7235,7 +7235,7 @@
    "install": "/plugin install slack@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 179,
+   "stars": 186,
    "license": "MIT"
   },
   {
@@ -7249,7 +7249,7 @@
    "install": "/plugin install slo-architect@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -7263,7 +7263,7 @@
    "install": "/plugin install snowflake-cortex-code@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 50,
+   "stars": 51,
    "license": "Apache-2.0"
   },
   {
@@ -7277,7 +7277,7 @@
    "install": "/plugin install snowflake-development@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -7291,7 +7291,7 @@
    "install": "/plugin install social-publishing@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -7305,7 +7305,7 @@
    "install": "/plugin install sonarqube@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 119,
+   "stars": 120,
    "license": ""
   },
   {
@@ -7347,7 +7347,7 @@
    "install": "/plugin install spanner@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 20,
+   "stars": 21,
    "license": "Apache-2.0"
   },
   {
@@ -7361,7 +7361,7 @@
    "install": "/plugin install spec-to-code-compliance@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -7375,7 +7375,7 @@
    "install": "/plugin install spinning-up-deep-rl@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -7389,7 +7389,7 @@
    "install": "/plugin install spotify-ads-api@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 22,
+   "stars": 23,
    "license": ""
   },
   {
@@ -7431,7 +7431,7 @@
    "install": "/plugin install standup-autopilot@claude-code-hooks",
    "marketplace": "claude-code-hooks",
    "addMarketplace": "/plugin marketplace add karanb192/claude-code-hooks",
-   "stars": 596,
+   "stars": 608,
    "license": "MIT"
   },
   {
@@ -7445,7 +7445,7 @@
    "install": "/plugin install startup-business-analyst@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -7459,7 +7459,7 @@
    "install": "/plugin install static-analysis@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -7473,7 +7473,7 @@
    "install": "/plugin install statistical-analyst@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -7487,7 +7487,7 @@
    "install": "/plugin install streaming-skills-plugin@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 67,
+   "stars": 68,
    "license": "Apache-2.0"
   },
   {
@@ -7501,7 +7501,7 @@
    "install": "/plugin install stripe@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 2127,
+   "stars": 2157,
    "license": "MIT"
   },
   {
@@ -7515,7 +7515,7 @@
    "install": "/plugin install subagent-spawn-cap@claude-code-hooks",
    "marketplace": "claude-code-hooks",
    "addMarketplace": "/plugin marketplace add karanb192/claude-code-hooks",
-   "stars": 596,
+   "stars": 608,
    "license": "MIT"
   },
   {
@@ -7543,7 +7543,7 @@
    "install": "/plugin install supabase@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 68,
+   "stars": 75,
    "license": ""
   },
   {
@@ -7557,7 +7557,7 @@
    "install": "/plugin install superdesign@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 1132,
+   "stars": 1191,
    "license": "MIT"
   },
   {
@@ -7571,7 +7571,7 @@
    "install": "/plugin install superpowers@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 335875,
+   "stars": 342775,
    "license": "MIT"
   },
   {
@@ -7585,7 +7585,7 @@
    "install": "/plugin install superpowers-chrome@superpowers-marketplace",
    "marketplace": "superpowers-marketplace",
    "addMarketplace": "/plugin marketplace add obra/superpowers-marketplace",
-   "stars": 379,
+   "stars": 382,
    "license": "MIT"
   },
   {
@@ -7599,7 +7599,7 @@
    "install": "/plugin install superpowers-developing-for-claude-code@superpowers-marketplace",
    "marketplace": "superpowers-marketplace",
    "addMarketplace": "/plugin marketplace add obra/superpowers-marketplace",
-   "stars": 151,
+   "stars": 155,
    "license": ""
   },
   {
@@ -7613,7 +7613,7 @@
    "install": "/plugin install superpowers-lab@superpowers-marketplace",
    "marketplace": "superpowers-marketplace",
    "addMarketplace": "/plugin marketplace add obra/superpowers-marketplace",
-   "stars": 442,
+   "stars": 445,
    "license": "MIT"
   },
   {
@@ -7627,7 +7627,7 @@
    "install": "/plugin install superself@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -7641,7 +7641,7 @@
    "install": "/plugin install supply-chain-risk-auditor@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -7655,7 +7655,7 @@
    "install": "/plugin install support-ops@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -7669,7 +7669,7 @@
    "install": "/plugin install swedish-mentor@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -7683,7 +7683,7 @@
    "install": "/plugin install swift-lsp@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -7697,7 +7697,7 @@
    "install": "/plugin install syllabus@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -7725,7 +7725,7 @@
    "install": "/plugin install systems-programming@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -7739,7 +7739,7 @@
    "install": "/plugin install tavily@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 501,
+   "stars": 504,
    "license": "MIT"
   },
   {
@@ -7753,7 +7753,7 @@
    "install": "/plugin install tdd-workflows@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -7767,7 +7767,7 @@
    "install": "/plugin install team-collaboration@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -7781,7 +7781,7 @@
    "install": "/plugin install teamcity-cli@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 134,
+   "stars": 135,
    "license": "Apache-2.0"
   },
   {
@@ -7795,7 +7795,7 @@
    "install": "/plugin install telegram@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -7809,7 +7809,7 @@
    "install": "/plugin install terraform@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -7823,7 +7823,7 @@
    "install": "/plugin install terraform-patterns@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -7837,7 +7837,7 @@
    "install": "/plugin install testing-handbook-skills@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -7851,7 +7851,7 @@
    "install": "/plugin install theme-examples@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -7865,7 +7865,7 @@
    "install": "/plugin install togetherai-skills@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 43,
+   "stars": 46,
    "license": "MIT"
   },
   {
@@ -7879,7 +7879,7 @@
    "install": "/plugin install trailmark@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -7893,7 +7893,7 @@
    "install": "/plugin install twilio-developer-kit@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 45,
+   "stars": 46,
    "license": "MIT"
   },
   {
@@ -7907,7 +7907,7 @@
    "install": "/plugin install typescript-lsp@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 49569,
+   "stars": 50493,
    "license": "Apache-2.0"
   },
   {
@@ -7921,7 +7921,7 @@
    "install": "/plugin install ui-design@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -7991,7 +7991,7 @@
    "install": "/plugin install unit-testing@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -8005,7 +8005,7 @@
    "install": "/plugin install unity@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 726,
+   "stars": 762,
    "license": ""
   },
   {
@@ -8019,7 +8019,7 @@
    "install": "/plugin install universal-scraping-architect@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -8033,7 +8033,7 @@
    "install": "/plugin install unreal-engine-skills-for-claude-code@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 2139,
+   "stars": 2229,
    "license": "MIT"
   },
   {
@@ -8061,7 +8061,7 @@
    "install": "/plugin install vanguard-advisor-tools@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 0,
+   "stars": 1,
    "license": ""
   },
   {
@@ -8089,7 +8089,7 @@
    "install": "/plugin install variant-analysis@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -8103,7 +8103,7 @@
    "install": "/plugin install vercel@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 366,
+   "stars": 376,
    "license": ""
   },
   {
@@ -8117,8 +8117,8 @@
    "install": "/plugin install vibe-prospecting@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 303,
-   "license": "MIT"
+   "stars": 0,
+   "license": ""
   },
   {
    "slug": "video-content-strategist",
@@ -8131,7 +8131,7 @@
    "install": "/plugin install video-content-strategist@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -8145,7 +8145,7 @@
    "install": "/plugin install video-studio@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -8159,7 +8159,7 @@
    "install": "/plugin install vpe-advisor@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -8187,7 +8187,7 @@
    "install": "/plugin install vulnerability-triage-brocards@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -8201,7 +8201,7 @@
    "install": "/plugin install web-scripting@claude-code-workflows",
    "marketplace": "claude-code-workflows",
    "addMarketplace": "/plugin marketplace add wshobson/agents",
-   "stars": 43416,
+   "stars": 44061,
    "license": "MIT"
   },
   {
@@ -8215,7 +8215,7 @@
    "install": "/plugin install weekly-review@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -8257,7 +8257,7 @@
    "install": "/plugin install wix@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 40,
+   "stars": 43,
    "license": "MIT"
   },
   {
@@ -8271,7 +8271,7 @@
    "install": "/plugin install workflow-builder@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -8285,7 +8285,7 @@
    "install": "/plugin install workos@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 48,
+   "stars": 50,
    "license": "MIT"
   },
   {
@@ -8299,7 +8299,7 @@
    "install": "/plugin install write-a-skill@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -8313,7 +8313,7 @@
    "install": "/plugin install writing-lean-proofs@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -8327,7 +8327,7 @@
    "install": "/plugin install yara-authoring@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -8341,7 +8341,7 @@
    "install": "/plugin install youdotcom-agent-skills@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 113,
+   "stars": 114,
    "license": "MIT"
   },
   {
@@ -8355,7 +8355,7 @@
    "install": "/plugin install youtube-full@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -8369,7 +8369,7 @@
    "install": "/plugin install zapier@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 469,
+   "stars": 476,
    "license": "MIT"
   },
   {
@@ -8383,7 +8383,7 @@
    "install": "/plugin install zero-hallucination-coder@claude-code-skills",
    "marketplace": "claude-code-skills",
    "addMarketplace": "/plugin marketplace add alirezarezvani/claude-skills",
-   "stars": 31146,
+   "stars": 31575,
    "license": "MIT"
   },
   {
@@ -8397,7 +8397,7 @@
    "install": "/plugin install zeroize-audit@trailofbits",
    "marketplace": "trailofbits",
    "addMarketplace": "/plugin marketplace add trailofbits/skills",
-   "stars": 8755,
+   "stars": 9110,
    "license": "CC-BY-SA-4.0"
   },
   {
@@ -8439,7 +8439,7 @@
    "install": "/plugin install zoom-plugin@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 9,
+   "stars": 10,
    "license": "MIT"
   },
   {
@@ -8467,7 +8467,7 @@
    "install": "/plugin install zscaler@claude-plugins-official",
    "marketplace": "claude-plugins-official",
    "addMarketplace": "",
-   "stars": 56,
+   "stars": 57,
    "license": "MIT"
   },
   {
